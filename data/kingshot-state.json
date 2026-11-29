@@ -1004,8 +1004,8 @@
       "publication_result": {
         "id": "6b0881c9ce64081689e528b8",
         "status": "scheduled",
-        "dueAt": "2026-11-29T13:00:00.000Z",
-        "text": "今日もおつかれさまでした🌙\nキングショットも、休む時間を大切に。\n仲間との続きは、また明日。おやすみなさい。\n#キングショット #Kingshot",
+        "sentAt": null,
+        "externalLink": null,
         "assets": [
           {
             "mimeType": "image/jpeg",
