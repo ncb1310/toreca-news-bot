@@ -17897,7 +17897,7 @@
       "key": "guide-5951beb177dafde2e0f48d3cfb22fa23b5b274f7a9fd9c8e8d53b22920dd19fa",
       "guide_id": "poke-regulation",
       "kind": "guide",
-      "status": "sending",
+      "status": "accepted",
       "source": "guide",
       "title": "買う前にレギュレーション確認",
       "bullets": [
@@ -17912,7 +17912,21 @@
       "text": "🃏 買う前にレギュレーション確認\n\n欲しいカードが大会で使えるかは、参加する大会のレギュレーション次第。購入前に公式で確認しておこう。\n#トレカ #トレカ初心者\n参照先👇\nhttps://www.pokemon-card.com/rules/regulation/",
       "attempt_date": "2026-12-01",
       "attempted_at": "2026-11-29T16:13:44.928870+09:00",
-      "scheduled_at": "2026-12-01T14:00:00+09:00"
+      "scheduled_at": "2026-12-01T14:00:00+09:00",
+      "post_id": "6b0bd0ae1a50ad4050a04cee",
+      "publication_result": {
+        "id": "6b0bd0ae1a50ad4050a04cee",
+        "status": "scheduled",
+        "dueAt": "2026-12-01T05:00:00.000Z",
+        "text": "🃏 買う前にレギュレーション確認\n\n欲しいカードが大会で使えるかは、参加する大会のレギュレーション次第。購入前に公式で確認しておこう。\n#トレカ #トレカ初心者\n参照先👇\nhttps://www.pokemon-card.com/rules/regulation/",
+        "assets": [
+          {
+            "mimeType": "image/png",
+            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/f72ef78fa257161fa38f3b6916d26832a062973d/assets/generated/c531109b4c83e718519a3cb1.png"
+          }
+        ]
+      },
+      "buffer_post_id": "6b0bd0ae1a50ad4050a04cee"
     }
   },
   "last_checked_at": "2026-12-01T14:00:00+09:00",
