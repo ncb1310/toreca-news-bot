@@ -17827,7 +17827,7 @@
       "key": "guide-64aeacaff863bc2039745cd28bc7a6fda9722dfbf7385c4949dba02101eba6e6",
       "guide_id": "product-identity",
       "kind": "guide",
-      "status": "sending",
+      "status": "accepted",
       "source": "guide",
       "title": "同じシリーズでも商品を確認",
       "bullets": [
@@ -17842,7 +17842,21 @@
       "text": "🃏 同じシリーズでも商品を確認\n\n名前が似ている商品は、正式名称と内容を並べて確認。欲しいものと注文するものが同じか、最後に見直そう。\n#トレカ #トレカ初心者\n参照先👇\nhttps://www.pokemon-card.com/products/",
       "attempt_date": "2026-12-01",
       "attempted_at": "2026-11-29T10:09:42.933537+09:00",
-      "scheduled_at": "2026-12-01T10:00:00+09:00"
+      "scheduled_at": "2026-12-01T10:00:00+09:00",
+      "post_id": "6b0b7b5c5d4376bde3f1fc63",
+      "publication_result": {
+        "id": "6b0b7b5c5d4376bde3f1fc63",
+        "status": "scheduled",
+        "dueAt": "2026-12-01T01:00:00.000Z",
+        "text": "🃏 同じシリーズでも商品を確認\n\n名前が似ている商品は、正式名称と内容を並べて確認。欲しいものと注文するものが同じか、最後に見直そう。\n#トレカ #トレカ初心者\n参照先👇\nhttps://www.pokemon-card.com/products/",
+        "assets": [
+          {
+            "mimeType": "image/png",
+            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/4023b647f77ccda95e230ac69f4b0f2af621944e/assets/generated/2b351a8d98a44c2c87d9c8ae.png"
+          }
+        ]
+      },
+      "buffer_post_id": "6b0b7b5c5d4376bde3f1fc63"
     }
   },
   "last_checked_at": "2026-12-01T10:00:00+09:00",
