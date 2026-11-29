@@ -1207,9 +1207,9 @@
       "post_id": "6b098317658222306c168539",
       "publication_result": {
         "id": "6b098317658222306c168539",
-        "status": "scheduled",
-        "sentAt": null,
-        "externalLink": null,
+        "status": "sent",
+        "sentAt": "2026-11-29T13:01:39.555Z",
+        "externalLink": "https://x.com/2098199506550718464/status/2127025194732556405",
         "assets": [
           {
             "mimeType": "image/jpeg",
