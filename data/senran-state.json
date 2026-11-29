@@ -1309,9 +1309,19 @@
           }
         ]
       }
+    },
+    "2026-12-01-morning": {
+      "key": "2026-12-01-morning",
+      "kind": "morning",
+      "text": "おはようございます。\n遠くまで急がなくても、今日の一歩には意味がある。どうぞ、あなたらしい一日を。\n\n#おはようございます #創作 #小説",
+      "image_url": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/main/assets/senran/scene-2/morning.jpg",
+      "status": "sending",
+      "attempt_date": "2026-12-01",
+      "attempted_at": "2026-11-29T10:09:31.318246+09:00",
+      "scheduled_at": "2026-12-01T08:00:00+09:00"
     }
   },
-  "last_checked_at": "2026-11-29T03:52:55.538882+09:00",
+  "last_checked_at": "2026-12-01T08:00:00+09:00",
   "last_reservation_check": {
     "checked_at": "2026-11-29T03:52:51.111135+09:00",
     "queued": 8,
