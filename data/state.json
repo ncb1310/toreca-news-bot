@@ -17862,7 +17862,7 @@
       "key": "guide-078e1d6bc9f57ed1a2348de48b8e416ce00b0f3388cdc37e439d53622ce6d8e4",
       "guide_id": "poke-sixty",
       "kind": "guide",
-      "status": "sending",
+      "status": "accepted",
       "source": "guide",
       "title": "ポケカの60枚デッキ入門",
       "bullets": [
@@ -17877,7 +17877,21 @@
       "text": "🃏 ポケカの60枚デッキ入門\n\n60枚デッキを作るときは、枚数とレギュレーションをセットで確認。最初は公式の「あそびかた」が入口になるよ。\n#トレカ #ポケカ #トレカ初心者\n参照先👇\nhttps://www.pokemon-card.com/howtoplay/",
       "attempt_date": "2026-12-01",
       "attempted_at": "2026-11-29T10:09:42.933537+09:00",
-      "scheduled_at": "2026-12-01T12:00:00+09:00"
+      "scheduled_at": "2026-12-01T12:00:00+09:00",
+      "post_id": "6b0b7b636deb644351f38d2f",
+      "publication_result": {
+        "id": "6b0b7b636deb644351f38d2f",
+        "status": "scheduled",
+        "dueAt": "2026-12-01T03:00:00.000Z",
+        "text": "🃏 ポケカの60枚デッキ入門\n\n60枚デッキを作るときは、枚数とレギュレーションをセットで確認。最初は公式の「あそびかた」が入口になるよ。\n#トレカ #ポケカ #トレカ初心者\n参照先👇\nhttps://www.pokemon-card.com/howtoplay/",
+        "assets": [
+          {
+            "mimeType": "image/png",
+            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/43945454e38b2d31ddc0f594783837b4674dd848/assets/generated/229745f9b9d18d9605546b5c.png"
+          }
+        ]
+      },
+      "buffer_post_id": "6b0b7b636deb644351f38d2f"
     }
   },
   "last_checked_at": "2026-12-01T12:00:00+09:00",
