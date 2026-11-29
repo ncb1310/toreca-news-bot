@@ -1222,7 +1222,7 @@
     ],
     "publisher": []
   },
-  "last_checked_at": "2026-12-01T16:00:00+09:00",
+  "last_checked_at": "2026-11-30T03:54:10.016381+09:00",
   "source_errors": {},
   "image_errors": {
     "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/main/assets/kingshot/repertoire/previous-66.jpg": {
@@ -1231,7 +1231,7 @@
     }
   },
   "last_reservation_check": {
-    "checked_at": "2026-11-29T22:00:13.609772+09:00",
+    "checked_at": "2026-11-30T03:54:05.203356+09:00",
     "queued": 8,
     "target": 8,
     "posts": [
@@ -1320,14 +1320,14 @@
         ]
       },
       {
-        "id": "6b0881c9ce64081689e528b8",
-        "text": "今日もおつかれさまでした🌙\nキングショットも、休む時間を大切に。\n仲間との続きは、また明日。おやすみなさい。\n#キングショット #Kingshot",
-        "dueAt": "2026-11-29T13:00:00.000Z",
+        "id": "6b0c74d029c771e720ca7e24",
         "status": "scheduled",
+        "dueAt": "2026-12-01T07:00:00.000Z",
+        "text": "【既存機能メモ】\n同盟のお知らせ、下書きも活用📋\n\n予約したお知らせの編集では、確定せず画面を離れたときに最新の下書きを保存する機能が案内されています。公開済みとの取り違えには注意しよう。\n出典：米公式10/19更新説明\nhttps://apps.apple.com/us/app/kingshot/id6739554056\n#キングショット #Kingshot",
         "assets": [
           {
             "mimeType": "image/jpeg",
-            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/main/assets/kingshot/from-x/31-2108221095975453034.jpg"
+            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/main/assets/kingshot/repertoire/previous-21.jpg"
           }
         ]
       }
