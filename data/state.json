@@ -17892,9 +17892,30 @@
         ]
       },
       "buffer_post_id": "6b0b7b636deb644351f38d2f"
+    },
+    "guide-5951beb177dafde2e0f48d3cfb22fa23b5b274f7a9fd9c8e8d53b22920dd19fa": {
+      "key": "guide-5951beb177dafde2e0f48d3cfb22fa23b5b274f7a9fd9c8e8d53b22920dd19fa",
+      "guide_id": "poke-regulation",
+      "kind": "guide",
+      "status": "sending",
+      "source": "guide",
+      "title": "買う前にレギュレーション確認",
+      "bullets": [
+        "参加したい大会の形式",
+        "その形式で使えるカード",
+        "公式の最新案内"
+      ],
+      "body": "欲しいカードが大会で使えるかは、参加する大会のレギュレーション次第。購入前に公式で確認しておこう。",
+      "url": "https://www.pokemon-card.com/rules/regulation/",
+      "published": "2026-12-01",
+      "image_url": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/f72ef78fa257161fa38f3b6916d26832a062973d/assets/generated/c531109b4c83e718519a3cb1.png",
+      "text": "🃏 買う前にレギュレーション確認\n\n欲しいカードが大会で使えるかは、参加する大会のレギュレーション次第。購入前に公式で確認しておこう。\n#トレカ #トレカ初心者\n参照先👇\nhttps://www.pokemon-card.com/rules/regulation/",
+      "attempt_date": "2026-12-01",
+      "attempted_at": "2026-11-29T16:13:44.928870+09:00",
+      "scheduled_at": "2026-12-01T14:00:00+09:00"
     }
   },
-  "last_checked_at": "2026-11-29T10:09:56.679098+09:00",
+  "last_checked_at": "2026-12-01T14:00:00+09:00",
   "last_reservation_check": {
     "checked_at": "2026-11-29T10:09:42.933537+09:00",
     "queued": 8,
