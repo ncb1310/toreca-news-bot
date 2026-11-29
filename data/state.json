@@ -17929,12 +17929,36 @@
       "buffer_post_id": "6b0bd0ae1a50ad4050a04cee"
     }
   },
-  "last_checked_at": "2026-12-01T14:00:00+09:00",
+  "last_checked_at": "2026-11-29T16:13:51.770769+09:00",
   "last_reservation_check": {
-    "checked_at": "2026-11-29T10:09:42.933537+09:00",
+    "checked_at": "2026-11-29T16:13:44.928870+09:00",
     "queued": 8,
     "target": 8,
     "posts": [
+      {
+        "id": "6b0b7b636deb644351f38d2f",
+        "text": "🃏 ポケカの60枚デッキ入門\n\n60枚デッキを作るときは、枚数とレギュレーションをセットで確認。最初は公式の「あそびかた」が入口になるよ。\n#トレカ #ポケカ #トレカ初心者\n参照先👇\nhttps://www.pokemon-card.com/howtoplay/",
+        "dueAt": "2026-12-01T03:00:00.000Z",
+        "status": "scheduled",
+        "assets": [
+          {
+            "mimeType": "image/png",
+            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/43945454e38b2d31ddc0f594783837b4674dd848/assets/generated/229745f9b9d18d9605546b5c.png"
+          }
+        ]
+      },
+      {
+        "id": "6b0b7b5c5d4376bde3f1fc63",
+        "text": "🃏 同じシリーズでも商品を確認\n\n名前が似ている商品は、正式名称と内容を並べて確認。欲しいものと注文するものが同じか、最後に見直そう。\n#トレカ #トレカ初心者\n参照先👇\nhttps://www.pokemon-card.com/products/",
+        "dueAt": "2026-12-01T01:00:00.000Z",
+        "status": "scheduled",
+        "assets": [
+          {
+            "mimeType": "image/png",
+            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/4023b647f77ccda95e230ac69f4b0f2af621944e/assets/generated/2b351a8d98a44c2c87d9c8ae.png"
+          }
+        ]
+      },
       {
         "id": "6b0b23146deb644351cea0f7",
         "text": "おはようございます☀️\\n初手がきれいにそろった日は、思わず写真を撮りたくなりますね📷\\n#トレカ #トレカ女子",
@@ -17996,38 +18020,14 @@
         ]
       },
       {
-        "id": "6b0881dbc81617797dd57c10",
-        "text": "🃏 抽選は「どの店舗か」まで確認\n\nチェーン店の告知でも店舗限定の場合がある。店名と受取方法まで確認してから応募しよう。\n#トレカ #トレカ初心者\n参照先👇\nhttps://www.c-labo.jp/blog/",
-        "dueAt": "2026-11-29T03:00:00.000Z",
+        "id": "6b0bd0ae1a50ad4050a04cee",
         "status": "scheduled",
+        "dueAt": "2026-12-01T05:00:00.000Z",
+        "text": "🃏 買う前にレギュレーション確認\n\n欲しいカードが大会で使えるかは、参加する大会のレギュレーション次第。購入前に公式で確認しておこう。\n#トレカ #トレカ初心者\n参照先👇\nhttps://www.pokemon-card.com/rules/regulation/",
         "assets": [
           {
             "mimeType": "image/png",
-            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/c4ae158789e5964e4d603372aec01aff62ab7e22/assets/generated/79ccb3e0e1d0b2d0751a1e15.png"
-          }
-        ]
-      },
-      {
-        "id": "6b0b7b5c5d4376bde3f1fc63",
-        "status": "scheduled",
-        "dueAt": "2026-12-01T01:00:00.000Z",
-        "text": "🃏 同じシリーズでも商品を確認\n\n名前が似ている商品は、正式名称と内容を並べて確認。欲しいものと注文するものが同じか、最後に見直そう。\n#トレカ #トレカ初心者\n参照先👇\nhttps://www.pokemon-card.com/products/",
-        "assets": [
-          {
-            "mimeType": "image/png",
-            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/4023b647f77ccda95e230ac69f4b0f2af621944e/assets/generated/2b351a8d98a44c2c87d9c8ae.png"
-          }
-        ]
-      },
-      {
-        "id": "6b0b7b636deb644351f38d2f",
-        "status": "scheduled",
-        "dueAt": "2026-12-01T03:00:00.000Z",
-        "text": "🃏 ポケカの60枚デッキ入門\n\n60枚デッキを作るときは、枚数とレギュレーションをセットで確認。最初は公式の「あそびかた」が入口になるよ。\n#トレカ #ポケカ #トレカ初心者\n参照先👇\nhttps://www.pokemon-card.com/howtoplay/",
-        "assets": [
-          {
-            "mimeType": "image/png",
-            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/43945454e38b2d31ddc0f594783837b4674dd848/assets/generated/229745f9b9d18d9605546b5c.png"
+            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/f72ef78fa257161fa38f3b6916d26832a062973d/assets/generated/c531109b4c83e718519a3cb1.png"
           }
         ]
       }
