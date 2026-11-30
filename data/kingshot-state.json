@@ -1270,7 +1270,7 @@
     ],
     "publisher": []
   },
-  "last_checked_at": "2026-12-01T20:00:00+09:00",
+  "last_checked_at": "2026-11-30T10:16:57.969579+09:00",
   "source_errors": {},
   "image_errors": {
     "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/main/assets/kingshot/repertoire/previous-66.jpg": {
@@ -1279,10 +1279,22 @@
     }
   },
   "last_reservation_check": {
-    "checked_at": "2026-11-30T03:54:05.203356+09:00",
+    "checked_at": "2026-11-30T10:16:50.386007+09:00",
     "queued": 8,
     "target": 8,
     "posts": [
+      {
+        "id": "6b0c74d029c771e720ca7e24",
+        "text": "【既存機能メモ】\n同盟のお知らせ、下書きも活用📋\n\n予約したお知らせの編集では、確定せず画面を離れたときに最新の下書きを保存する機能が案内されています。公開済みとの取り違えには注意しよう。\n出典：米公式10/19更新説明\nhttps://apps.apple.com/us/app/kingshot/id6739554056\n#キングショット #Kingshot",
+        "dueAt": "2026-12-01T07:00:00.000Z",
+        "status": "scheduled",
+        "assets": [
+          {
+            "mimeType": "image/jpeg",
+            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/main/assets/kingshot/repertoire/previous-21.jpg"
+          }
+        ]
+      },
       {
         "id": "6b0b7b546deb644351f388c2",
         "text": "【既存機能メモ】\n高解像度アバターの表示を見直そう\n\nほかの領主に高解像度の画像を見せたくない場合、設定のアバター項目で変更できます。米公式の更新説明に記載された機能です。\n出典：米公式10/19更新説明\nhttps://apps.apple.com/us/app/kingshot/id6739554056\n#キングショット #Kingshot",
@@ -1344,38 +1356,26 @@
         ]
       },
       {
-        "id": "6b09d33a77ae85b6585436da",
-        "text": "【既存機能メモ】\n編成を組み直すときの小ワザ⚔️\n\n編成画面では、先頭の英雄だけを個別に外せるようになっています。毎回全員を入れ替える前に確認してみて。\n出典：米公式10/19更新説明\nhttps://apps.apple.com/us/app/kingshot/id6739554056\n#キングショット #Kingshot",
-        "dueAt": "2026-11-30T01:00:00.000Z",
+        "id": "6b0cce85fdca5b48941f397f",
         "status": "scheduled",
+        "dueAt": "2026-12-01T09:00:00.000Z",
+        "text": "【既存機能メモ】\n投票を作るときの確認ポイント📋\n\n投票を始める際、参加できる同盟ランクを選べると米公式が案内しています。投票内容と対象者をセットで確認しておこう。\n出典：米公式10/19更新説明\nhttps://apps.apple.com/us/app/kingshot/id6739554056\n#キングショット #Kingshot",
         "assets": [
           {
             "mimeType": "image/jpeg",
-            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/main/assets/kingshot/from-x/23-2108974591993692602.jpg"
+            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/main/assets/kingshot/repertoire/previous-70.jpg"
           }
         ]
       },
       {
-        "id": "6b09d33277ae85b658542802",
-        "text": "おはようございます！☀️\n今日もキングショットを楽しんでいきましょう。\n育成も攻略も、自分のペースで。仲間との一日が良い時間になりますように⚔️\n#キングショット #Kingshot",
-        "dueAt": "2026-11-29T23:00:00.000Z",
+        "id": "6b0cce8829c771e720f60074",
         "status": "scheduled",
+        "dueAt": "2026-12-01T11:00:00.000Z",
+        "text": "【既存機能メモ】\n同盟戦争の絞り込みを見直そう\n\n米公式の更新説明には、集結主レベルを一覧から選ぶ方式や、フィルターでのTruegoldレベル表示が記載されています。検索条件を確認しよう。\n出典：米公式10/19更新説明\nhttps://apps.apple.com/us/app/kingshot/id6739554056\n#キングショット #Kingshot",
         "assets": [
           {
             "mimeType": "image/jpeg",
-            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/main/assets/kingshot/from-x/11-2111215906907140460.jpg"
-          }
-        ]
-      },
-      {
-        "id": "6b0c74d029c771e720ca7e24",
-        "status": "scheduled",
-        "dueAt": "2026-12-01T07:00:00.000Z",
-        "text": "【既存機能メモ】\n同盟のお知らせ、下書きも活用📋\n\n予約したお知らせの編集では、確定せず画面を離れたときに最新の下書きを保存する機能が案内されています。公開済みとの取り違えには注意しよう。\n出典：米公式10/19更新説明\nhttps://apps.apple.com/us/app/kingshot/id6739554056\n#キングショット #Kingshot",
-        "assets": [
-          {
-            "mimeType": "image/jpeg",
-            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/main/assets/kingshot/repertoire/previous-21.jpg"
+            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/main/assets/kingshot/strategy-reference-20261116.jpg"
           }
         ]
       }
