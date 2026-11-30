@@ -1447,9 +1447,19 @@
           }
         ]
       }
+    },
+    "2026-12-02-evening": {
+      "key": "2026-12-02-evening",
+      "kind": "evening",
+      "text": "こんばんは。\n一日の終わりに、心をほどく時間を。今日という物語に、小さな安らぎが残りますように。\n\n#こんばんは #創作 #小説",
+      "image_url": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/main/assets/senran/scene-4/evening.jpg",
+      "status": "sending",
+      "attempt_date": "2026-12-02",
+      "attempted_at": "2026-11-30T22:21:18.837948+09:00",
+      "scheduled_at": "2026-12-02T18:00:00+09:00"
     }
   },
-  "last_checked_at": "2026-11-30T16:37:39.320777+09:00",
+  "last_checked_at": "2026-12-02T18:00:00+09:00",
   "last_reservation_check": {
     "checked_at": "2026-11-30T16:37:34.825519+09:00",
     "queued": 8,
