@@ -17752,9 +17752,9 @@
       "post_id": "6b09d355bfaad3c00fdd3dd7",
       "publication_result": {
         "id": "6b09d355bfaad3c00fdd3dd7",
-        "status": "scheduled",
-        "dueAt": "2026-11-30T03:00:00.000Z",
-        "text": "🃏 「応募完了」と「購入完了」は別\n\n抽選は段階ごとに確認しよう。メールが届いたら、何の完了通知なのかまで読んでおくと安心。\n#トレカ #トレカ初心者\n参照先👇\nhttps://www.pokemoncenter-online.com/?main_page=lottery",
+        "status": "sent",
+        "sentAt": "2026-11-30T03:01:03.502Z",
+        "externalLink": "https://x.com/2121528694724505600/status/2127236436021686653",
         "assets": [
           {
             "mimeType": "image/png",
@@ -17787,9 +17787,9 @@
       "post_id": "6b09d35cec27d4f87e4172a1",
       "publication_result": {
         "id": "6b09d35cec27d4f87e4172a1",
-        "status": "scheduled",
-        "dueAt": "2026-11-30T05:00:00.000Z",
-        "text": "🃏 「再販告知」だけで急がない\n\n過去の再販記事が流れてくることもある。リンク先の日付と受付状況を見てから動こう。\n#トレカ #トレカ初心者\n参照先👇\nhttps://www.furu1.net/news/",
+        "status": "sent",
+        "sentAt": "2026-11-30T05:01:02.283Z",
+        "externalLink": "https://x.com/2121528694724505600/status/2127266630103072922",
         "assets": [
           {
             "mimeType": "image/png",
