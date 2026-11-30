@@ -1293,7 +1293,7 @@
     ],
     "publisher": []
   },
-  "last_checked_at": "2026-11-30T16:37:44.559545+09:00",
+  "last_checked_at": "2026-11-30T22:21:27.670786+09:00",
   "source_errors": {},
   "image_errors": {
     "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/main/assets/kingshot/repertoire/previous-66.jpg": {
@@ -1302,10 +1302,22 @@
     }
   },
   "last_reservation_check": {
-    "checked_at": "2026-11-30T16:37:40.489541+09:00",
+    "checked_at": "2026-11-30T22:21:27.574100+09:00",
     "queued": 8,
     "target": 8,
     "posts": [
+      {
+        "id": "6b0d27c7fdca5b489444f46e",
+        "text": "今日もおつかれさまでした🌙\nキングショットも、休む時間を大切に。\n仲間との続きは、また明日。おやすみなさい。\n#キングショット #Kingshot",
+        "dueAt": "2026-12-01T13:00:00.000Z",
+        "status": "scheduled",
+        "assets": [
+          {
+            "mimeType": "image/jpeg",
+            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/main/assets/kingshot/from-x/31-2108221095975453034.jpg"
+          }
+        ]
+      },
       {
         "id": "6b0cce8829c771e720f60074",
         "text": "【既存機能メモ】\n同盟戦争の絞り込みを見直そう\n\n米公式の更新説明には、集結主レベルを一覧から選ぶ方式や、フィルターでのTruegoldレベル表示が記載されています。検索条件を確認しよう。\n出典：米公式10/19更新説明\nhttps://apps.apple.com/us/app/kingshot/id6739554056\n#キングショット #Kingshot",
@@ -1387,18 +1399,6 @@
           {
             "mimeType": "image/jpeg",
             "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/main/assets/kingshot/references/IMG_2757.jpeg"
-          }
-        ]
-      },
-      {
-        "id": "6b0d27c7fdca5b489444f46e",
-        "status": "scheduled",
-        "dueAt": "2026-12-01T13:00:00.000Z",
-        "text": "今日もおつかれさまでした🌙\nキングショットも、休む時間を大切に。\n仲間との続きは、また明日。おやすみなさい。\n#キングショット #Kingshot",
-        "assets": [
-          {
-            "mimeType": "image/jpeg",
-            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/main/assets/kingshot/from-x/31-2108221095975453034.jpg"
           }
         ]
       }
