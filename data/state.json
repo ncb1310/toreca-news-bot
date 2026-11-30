@@ -18021,9 +18021,30 @@
         ]
       },
       "buffer_post_id": "6b0d27cef861a56d876aa354"
+    },
+    "guide-d44957847e799c2a867fae6c37ce51d76a715c95058c2b68e14a4bf873594d17": {
+      "key": "guide-d44957847e799c2a867fae6c37ce51d76a715c95058c2b68e14a4bf873594d17",
+      "guide_id": "poke-starter",
+      "kind": "guide",
+      "status": "sending",
+      "source": "guide",
+      "title": "はじめのデッキ、内容を見よう",
+      "bullets": [
+        "デッキとして遊べる商品か",
+        "付属する道具は何か",
+        "別に必要なものはあるか"
+      ],
+      "body": "最初の買い物は、商品名だけで決めず内容までチェック。遊ぶために必要なものが揃うか見ておこう。",
+      "url": "https://www.pokemon-card.com/products/",
+      "published": "2026-12-01",
+      "image_url": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/edb03114184ff11f7d8f34052787e610f2324452/assets/generated/c240a64e5c4a06283645f8de.png",
+      "text": "🃏 はじめのデッキ、内容を見よう\n\n最初の買い物は、商品名だけで決めず内容までチェック。遊ぶために必要なものが揃うか見ておこう。\n#トレカ #トレカ初心者\n参照先👇\nhttps://www.pokemon-card.com/products/",
+      "attempt_date": "2026-12-01",
+      "attempted_at": "2026-11-30T16:37:45.623188+09:00",
+      "scheduled_at": "2026-12-01T20:00:00+09:00"
     }
   },
-  "last_checked_at": "2026-12-01T18:00:00+09:00",
+  "last_checked_at": "2026-12-01T20:00:00+09:00",
   "last_reservation_check": {
     "checked_at": "2026-11-30T10:16:59.135989+09:00",
     "queued": 8,
