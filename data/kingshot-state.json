@@ -1214,6 +1214,17 @@
           }
         ]
       }
+    },
+    "guide-vote-ranks-2026-12-01": {
+      "key": "guide-vote-ranks-2026-12-01",
+      "guide_id": "vote-ranks",
+      "kind": "guide",
+      "text": "【既存機能メモ】\n投票を作るときの確認ポイント📋\n\n投票を始める際、参加できる同盟ランクを選べると米公式が案内しています。投票内容と対象者をセットで確認しておこう。\n出典：米公式10/19更新説明\nhttps://apps.apple.com/us/app/kingshot/id6739554056\n#キングショット #Kingshot",
+      "image_url": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/main/assets/kingshot/repertoire/previous-70.jpg",
+      "status": "sending",
+      "attempt_date": "2026-12-01",
+      "attempted_at": "2026-11-30T10:16:50.386007+09:00",
+      "scheduled_at": "2026-12-01T18:00:00+09:00"
     }
   },
   "baseline": {
@@ -1222,7 +1233,7 @@
     ],
     "publisher": []
   },
-  "last_checked_at": "2026-11-30T03:54:10.016381+09:00",
+  "last_checked_at": "2026-12-01T18:00:00+09:00",
   "source_errors": {},
   "image_errors": {
     "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/main/assets/kingshot/repertoire/previous-66.jpg": {
