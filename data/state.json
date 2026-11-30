@@ -17991,7 +17991,7 @@
       "key": "guide-bf8f14ef6a79c41f71aa68666bcce4bde077c28e4d4d4a650cebac217b618b69",
       "guide_id": "poke-energy",
       "kind": "guide",
-      "status": "sending",
+      "status": "accepted",
       "source": "guide",
       "title": "基本エネルギーと4枚ルール",
       "bullets": [
@@ -18006,7 +18006,21 @@
       "text": "🃏 基本エネルギーと4枚ルール\n\nポケカの60枚デッキは、同じ名前のカードを原則4枚まで。基本エネルギーやカード固有の指定など、例外も公式で確認しよう。\n#トレカ #ポケカ #トレカ初心者\n参照先👇\nhttps://www.pokemon-card.com/howtoplay/",
       "attempt_date": "2026-12-01",
       "attempted_at": "2026-11-30T16:37:45.623188+09:00",
-      "scheduled_at": "2026-12-01T18:00:00+09:00"
+      "scheduled_at": "2026-12-01T18:00:00+09:00",
+      "post_id": "6b0d27cef861a56d876aa354",
+      "publication_result": {
+        "id": "6b0d27cef861a56d876aa354",
+        "status": "scheduled",
+        "dueAt": "2026-12-01T09:00:00.000Z",
+        "text": "🃏 基本エネルギーと4枚ルール\n\nポケカの60枚デッキは、同じ名前のカードを原則4枚まで。基本エネルギーやカード固有の指定など、例外も公式で確認しよう。\n#トレカ #ポケカ #トレカ初心者\n参照先👇\nhttps://www.pokemon-card.com/howtoplay/",
+        "assets": [
+          {
+            "mimeType": "image/png",
+            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/ed08431e6054d9e3f865fa2231554081725c08c9/assets/generated/caf8ec2e4148bdebe6bbde6d.png"
+          }
+        ]
+      },
+      "buffer_post_id": "6b0d27cef861a56d876aa354"
     }
   },
   "last_checked_at": "2026-12-01T18:00:00+09:00",
