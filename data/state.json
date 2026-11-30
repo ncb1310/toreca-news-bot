@@ -17682,9 +17682,9 @@
       "post_id": "6b09d349bfaad3c00fdd2f45",
       "publication_result": {
         "id": "6b09d349bfaad3c00fdd2f45",
-        "status": "scheduled",
-        "dueAt": "2026-11-29T23:00:00.000Z",
-        "text": "おはようございます☀️\\n今日は好きなイラストを1枚だけ選ぶなら、どのカードにしますか？🎨\\n#トレカ #トレカ女子",
+        "status": "sent",
+        "sentAt": "2026-11-29T23:01:27.136Z",
+        "externalLink": "https://x.com/2121528694724505600/status/2127176137658790224",
         "assets": [
           {
             "mimeType": "image/png",
@@ -17717,9 +17717,9 @@
       "post_id": "6b09d34f117f51b3fb959ca1",
       "publication_result": {
         "id": "6b09d34f117f51b3fb959ca1",
-        "status": "scheduled",
-        "dueAt": "2026-11-30T01:00:00.000Z",
-        "text": "🃏 応募前のチェックリスト\n\n応募フォームを開く前に、公式告知の条件を読む。購入履歴や会員登録などの条件は、企画ごとに確認しよう。\n#トレカ #トレカ初心者\n参照先👇\nhttps://www.pokemoncenter-online.com/?main_page=lottery",
+        "status": "sent",
+        "sentAt": "2026-11-30T01:01:17.031Z",
+        "externalLink": "https://x.com/2121528694724505600/status/2127206294259900906",
         "assets": [
           {
             "mimeType": "image/png",
