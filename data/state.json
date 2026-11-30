@@ -17956,7 +17956,7 @@
       "key": "guide-4beee675e38010c257930888557878728f21a439fa8bfe74d854de330d01851f",
       "guide_id": "poke-search",
       "kind": "guide",
-      "status": "sending",
+      "status": "accepted",
       "source": "guide",
       "title": "カード名だけで迷ったら",
       "bullets": [
@@ -17971,7 +17971,21 @@
       "text": "🃏 カード名だけで迷ったら\n\n同じ名前でもカードの内容が違うことがある。公式カード検索で、探している1枚を絞り込もう。\n#トレカ #トレカ初心者\n参照先👇\nhttps://www.pokemon-card.com/card-search/",
       "attempt_date": "2026-12-01",
       "attempted_at": "2026-11-30T10:16:59.135989+09:00",
-      "scheduled_at": "2026-12-01T16:00:00+09:00"
+      "scheduled_at": "2026-12-01T16:00:00+09:00",
+      "post_id": "6b0cce9429c771e720f60aa0",
+      "publication_result": {
+        "id": "6b0cce9429c771e720f60aa0",
+        "status": "scheduled",
+        "dueAt": "2026-12-01T07:00:00.000Z",
+        "text": "🃏 カード名だけで迷ったら\n\n同じ名前でもカードの内容が違うことがある。公式カード検索で、探している1枚を絞り込もう。\n#トレカ #トレカ初心者\n参照先👇\nhttps://www.pokemon-card.com/card-search/",
+        "assets": [
+          {
+            "mimeType": "image/png",
+            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/b492bea10963c6f2f4ece0dd62f5c6cfa324268d/assets/generated/bf4b4bd2bb37799af941ac0b.png"
+          }
+        ]
+      },
+      "buffer_post_id": "6b0cce9429c771e720f60aa0"
     }
   },
   "last_checked_at": "2026-12-01T16:00:00+09:00",
