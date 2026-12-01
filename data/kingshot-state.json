@@ -1228,9 +1228,9 @@
       "post_id": "6b0cce85fdca5b48941f397f",
       "publication_result": {
         "id": "6b0cce85fdca5b48941f397f",
-        "status": "scheduled",
-        "dueAt": "2026-12-01T09:00:00.000Z",
-        "text": "【既存機能メモ】\n投票を作るときの確認ポイント📋\n\n投票を始める際、参加できる同盟ランクを選べると米公式が案内しています。投票内容と対象者をセットで確認しておこう。\n出典：米公式10/19更新説明\nhttps://apps.apple.com/us/app/kingshot/id6739554056\n#キングショット #Kingshot",
+        "status": "error",
+        "sentAt": null,
+        "externalLink": null,
         "assets": [
           {
             "mimeType": "image/jpeg",
@@ -1252,9 +1252,9 @@
       "post_id": "6b0cce8829c771e720f60074",
       "publication_result": {
         "id": "6b0cce8829c771e720f60074",
-        "status": "scheduled",
-        "dueAt": "2026-12-01T11:00:00.000Z",
-        "text": "【既存機能メモ】\n同盟戦争の絞り込みを見直そう\n\n米公式の更新説明には、集結主レベルを一覧から選ぶ方式や、フィルターでのTruegoldレベル表示が記載されています。検索条件を確認しよう。\n出典：米公式10/19更新説明\nhttps://apps.apple.com/us/app/kingshot/id6739554056\n#キングショット #Kingshot",
+        "status": "error",
+        "sentAt": null,
+        "externalLink": null,
         "assets": [
           {
             "mimeType": "image/jpeg",
@@ -1275,9 +1275,9 @@
       "post_id": "6b0d27c7fdca5b489444f46e",
       "publication_result": {
         "id": "6b0d27c7fdca5b489444f46e",
-        "status": "scheduled",
-        "dueAt": "2026-12-01T13:00:00.000Z",
-        "text": "今日もおつかれさまでした🌙\nキングショットも、休む時間を大切に。\n仲間との続きは、また明日。おやすみなさい。\n#キングショット #Kingshot",
+        "status": "error",
+        "sentAt": null,
+        "externalLink": null,
         "assets": [
           {
             "mimeType": "image/jpeg",
