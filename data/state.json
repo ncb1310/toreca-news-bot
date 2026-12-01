@@ -18222,12 +18222,36 @@
       "buffer_post_id": "6b0e85435d3b24462332926d"
     }
   },
-  "last_checked_at": "2026-12-02T14:00:00+09:00",
+  "last_checked_at": "2026-12-01T17:28:52.608509+09:00",
   "last_reservation_check": {
-    "checked_at": "2026-12-01T10:43:42.894280+09:00",
+    "checked_at": "2026-12-01T17:28:32.164799+09:00",
     "queued": 8,
     "target": 8,
     "posts": [
+      {
+        "id": "6b0e265896b3c445a8adc778",
+        "text": "🃏 初対戦の前に道具を確認\n\n初めて遊ぶ前に、公式のあそびかたで必要な道具を確認。手元のセットに何が付いているかも見直しておこう。\n#トレカ #トレカ初心者\n参照先👇\nhttps://www.pokemon-card.com/howtoplay/",
+        "dueAt": "2026-12-01T13:00:00.000Z",
+        "status": "scheduled",
+        "assets": [
+          {
+            "mimeType": "image/png",
+            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/61f6d2928fde6ea99c7f5b2233b58648db0b5e92/assets/generated/99b8cc5ed0306278f0babdd9.png"
+          }
+        ]
+      },
+      {
+        "id": "6b0e26523fa20eae53ca9c80",
+        "text": "おはようございます☀️\\n最後まで手札に残して助かったカウンター、みんなは覚えてますか？🃏\\n#トレカ #トレカ女子",
+        "dueAt": "2026-12-02T23:00:00.000Z",
+        "status": "scheduled",
+        "assets": [
+          {
+            "mimeType": "image/png",
+            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/a9029d3a9fdf782f2a3efb6cd070fb00732eb274/assets/generated/da836cf9feb8dcd3394b2beb.png"
+          }
+        ]
+      },
       {
         "id": "6b0d27d3f3fb620256ac24aa",
         "text": "🃏 はじめのデッキ、内容を見よう\n\n最初の買い物は、商品名だけで決めず内容までチェック。遊ぶために必要なものが揃うか見ておこう。\n#トレカ #トレカ初心者\n参照先👇\nhttps://www.pokemon-card.com/products/",
@@ -18253,18 +18277,6 @@
         ]
       },
       {
-        "id": "6b0cce9429c771e720f60aa0",
-        "text": "🃏 カード名だけで迷ったら\n\n同じ名前でもカードの内容が違うことがある。公式カード検索で、探している1枚を絞り込もう。\n#トレカ #トレカ初心者\n参照先👇\nhttps://www.pokemon-card.com/card-search/",
-        "dueAt": "2026-12-01T07:00:00.000Z",
-        "status": "scheduled",
-        "assets": [
-          {
-            "mimeType": "image/png",
-            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/b492bea10963c6f2f4ece0dd62f5c6cfa324268d/assets/generated/bf4b4bd2bb37799af941ac0b.png"
-          }
-        ]
-      },
-      {
         "id": "6b0cce8efdca5b48941f431d",
         "text": "おはようございます☀️\\n気になる抽選は、締切と当選発表をセットでメモ。朝のうちに見ると安心です🗓️\\n#トレカ #トレカ女子",
         "dueAt": "2026-12-01T23:00:00.000Z",
@@ -18277,50 +18289,38 @@
         ]
       },
       {
-        "id": "6b0bd0ae1a50ad4050a04cee",
-        "text": "🃏 買う前にレギュレーション確認\n\n欲しいカードが大会で使えるかは、参加する大会のレギュレーション次第。購入前に公式で確認しておこう。\n#トレカ #トレカ初心者\n参照先👇\nhttps://www.pokemon-card.com/rules/regulation/",
-        "dueAt": "2026-12-01T05:00:00.000Z",
+        "id": "6b0e8536b3cdac8b14d0ff37",
         "status": "scheduled",
+        "dueAt": "2026-12-02T01:00:00.000Z",
+        "text": "🃏 ワンピカードのデッキ準備\n\nONE PIECEカードゲームの基本の準備。リーダー・デッキ・ドン!!カードを分けて数えると確認しやすいよ。\n#トレカ #ワンピースカード #トレカ初心者\n参照先👇\nhttps://www.onepiece-cardgame.com/rules/",
         "assets": [
           {
             "mimeType": "image/png",
-            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/f72ef78fa257161fa38f3b6916d26832a062973d/assets/generated/c531109b4c83e718519a3cb1.png"
+            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/d1c8e20cf553b1b4ec1cbbbf0711762bc1c908f3/assets/generated/d9ce69c6b382bd78a9d9986b.png"
           }
         ]
       },
       {
-        "id": "6b0b7b636deb644351f38d2f",
-        "text": "🃏 ポケカの60枚デッキ入門\n\n60枚デッキを作るときは、枚数とレギュレーションをセットで確認。最初は公式の「あそびかた」が入口になるよ。\n#トレカ #ポケカ #トレカ初心者\n参照先👇\nhttps://www.pokemon-card.com/howtoplay/",
-        "dueAt": "2026-12-01T03:00:00.000Z",
+        "id": "6b0e853c5d3b24462332905f",
         "status": "scheduled",
+        "dueAt": "2026-12-02T03:00:00.000Z",
+        "text": "🃏 リーダーからデッキを考える\n\nワンピカードは、リーダーを決めてからカードを探すと整理しやすい。構築の細かな条件は公式ルールへ。\n#トレカ #ワンピースカード #トレカ初心者\n参照先👇\nhttps://www.onepiece-cardgame.com/rules/",
         "assets": [
           {
             "mimeType": "image/png",
-            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/43945454e38b2d31ddc0f594783837b4674dd848/assets/generated/229745f9b9d18d9605546b5c.png"
+            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/ebf3cc371689fb3d7418e25ebd9523c2856ea006/assets/generated/0294c24008f597f13b97ff71.png"
           }
         ]
       },
       {
-        "id": "6b0e26523fa20eae53ca9c80",
+        "id": "6b0e85435d3b24462332926d",
         "status": "scheduled",
-        "dueAt": "2026-12-02T23:00:00.000Z",
-        "text": "おはようございます☀️\\n最後まで手札に残して助かったカウンター、みんなは覚えてますか？🃏\\n#トレカ #トレカ女子",
+        "dueAt": "2026-12-02T05:00:00.000Z",
+        "text": "🃏 同名カードは番号も見よう\n\nワンピカードを探すときは、名前とカード番号をセットで。似た見た目や同じキャラクターでも、内容を確認しよう。\n#トレカ #ワンピースカード #トレカ初心者\n参照先👇\nhttps://www.onepiece-cardgame.com/cardlist/",
         "assets": [
           {
             "mimeType": "image/png",
-            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/a9029d3a9fdf782f2a3efb6cd070fb00732eb274/assets/generated/da836cf9feb8dcd3394b2beb.png"
-          }
-        ]
-      },
-      {
-        "id": "6b0e265896b3c445a8adc778",
-        "status": "scheduled",
-        "dueAt": "2026-12-01T13:00:00.000Z",
-        "text": "🃏 初対戦の前に道具を確認\n\n初めて遊ぶ前に、公式のあそびかたで必要な道具を確認。手元のセットに何が付いているかも見直しておこう。\n#トレカ #トレカ初心者\n参照先👇\nhttps://www.pokemon-card.com/howtoplay/",
-        "assets": [
-          {
-            "mimeType": "image/png",
-            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/61f6d2928fde6ea99c7f5b2233b58648db0b5e92/assets/generated/99b8cc5ed0306278f0babdd9.png"
+            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/d8f5a16a955e5f5cb07cf8f37aa6c2867c12d6de/assets/generated/c8c149810c00bd7a4d435e04.png"
           }
         ]
       }
