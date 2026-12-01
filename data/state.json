@@ -18255,9 +18255,30 @@
         ]
       },
       "buffer_post_id": "6b0ed5abf6f1d8b2076be262"
+    },
+    "guide-88a67e9b84c0746cfc9b62e7d26338e6f8ff572ac28516d07011b29f3bcbbd5c": {
+      "key": "guide-88a67e9b84c0746cfc9b62e7d26338e6f8ff572ac28516d07011b29f3bcbbd5c",
+      "guide_id": "lottery-receipt",
+      "kind": "guide",
+      "status": "sending",
+      "source": "guide",
+      "title": "当選後の受取条件をチェック",
+      "bullets": [
+        "受取期間",
+        "本人確認の案内",
+        "必要な当選通知"
+      ],
+      "body": "当選したら、購入期限に加えて受取条件も確認。必要なものは店舗や企画によって異なるよ。",
+      "url": "https://www.c-labo.jp/blog/",
+      "published": "2026-12-02",
+      "image_url": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/5db836085a58a94b518eb17dbe276f1db4a75030/assets/toreca/lottery-receipt.jpg",
+      "text": "当たったー！🎉✨ スマホも持った📱 靴も履いた👟\n……お財布、まだキッチンにある👛💦\n\n店頭で受け取る日は、出発前に当選通知をもう一度💌\n受取期限と必要な持ち物をチェックしたら、今度こそ行ってきます！🃏\n#トレカ女子 #トレカ抽選",
+      "attempt_date": "2026-12-02",
+      "attempted_at": "2026-12-01T23:11:48.628892+09:00",
+      "scheduled_at": "2026-12-02T18:00:00+09:00"
     }
   },
-  "last_checked_at": "2026-12-02T16:00:00+09:00",
+  "last_checked_at": "2026-12-02T18:00:00+09:00",
   "last_reservation_check": {
     "checked_at": "2026-12-01T17:28:32.164799+09:00",
     "queued": 8,
