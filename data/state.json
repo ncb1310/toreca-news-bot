@@ -18260,7 +18260,7 @@
       "key": "guide-88a67e9b84c0746cfc9b62e7d26338e6f8ff572ac28516d07011b29f3bcbbd5c",
       "guide_id": "lottery-receipt",
       "kind": "guide",
-      "status": "sending",
+      "status": "accepted",
       "source": "guide",
       "title": "当選後の受取条件をチェック",
       "bullets": [
@@ -18275,7 +18275,21 @@
       "text": "当たったー！🎉✨ スマホも持った📱 靴も履いた👟\n……お財布、まだキッチンにある👛💦\n\n店頭で受け取る日は、出発前に当選通知をもう一度💌\n受取期限と必要な持ち物をチェックしたら、今度こそ行ってきます！🃏\n#トレカ女子 #トレカ抽選",
       "attempt_date": "2026-12-02",
       "attempted_at": "2026-12-01T23:11:48.628892+09:00",
-      "scheduled_at": "2026-12-02T18:00:00+09:00"
+      "scheduled_at": "2026-12-02T18:00:00+09:00",
+      "post_id": "6b0ed5b24968de5e5a53f5a4",
+      "publication_result": {
+        "id": "6b0ed5b24968de5e5a53f5a4",
+        "status": "scheduled",
+        "dueAt": "2026-12-02T09:00:00.000Z",
+        "text": "当たったー！🎉✨ スマホも持った📱 靴も履いた👟\n……お財布、まだキッチンにある👛💦\n\n店頭で受け取る日は、出発前に当選通知をもう一度💌\n受取期限と必要な持ち物をチェックしたら、今度こそ行ってきます！🃏\n#トレカ女子 #トレカ抽選",
+        "assets": [
+          {
+            "mimeType": "image/jpeg",
+            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/5db836085a58a94b518eb17dbe276f1db4a75030/assets/toreca/lottery-receipt.jpg"
+          }
+        ]
+      },
+      "buffer_post_id": "6b0ed5b24968de5e5a53f5a4"
     }
   },
   "last_checked_at": "2026-12-02T18:00:00+09:00",
