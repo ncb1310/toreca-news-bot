@@ -18155,7 +18155,7 @@
       "key": "guide-a7a51b6b5ba6611c811cea5c1c457e858edab3f17b7ebe5e22c5c2d727281e0c",
       "guide_id": "one-color",
       "kind": "guide",
-      "status": "sending",
+      "status": "accepted",
       "source": "guide",
       "title": "リーダーからデッキを考える",
       "bullets": [
@@ -18170,7 +18170,21 @@
       "text": "🃏 リーダーからデッキを考える\n\nワンピカードは、リーダーを決めてからカードを探すと整理しやすい。構築の細かな条件は公式ルールへ。\n#トレカ #ワンピースカード #トレカ初心者\n参照先👇\nhttps://www.onepiece-cardgame.com/rules/",
       "attempt_date": "2026-12-02",
       "attempted_at": "2026-12-01T17:28:32.164799+09:00",
-      "scheduled_at": "2026-12-02T12:00:00+09:00"
+      "scheduled_at": "2026-12-02T12:00:00+09:00",
+      "post_id": "6b0e853c5d3b24462332905f",
+      "publication_result": {
+        "id": "6b0e853c5d3b24462332905f",
+        "status": "scheduled",
+        "dueAt": "2026-12-02T03:00:00.000Z",
+        "text": "🃏 リーダーからデッキを考える\n\nワンピカードは、リーダーを決めてからカードを探すと整理しやすい。構築の細かな条件は公式ルールへ。\n#トレカ #ワンピースカード #トレカ初心者\n参照先👇\nhttps://www.onepiece-cardgame.com/rules/",
+        "assets": [
+          {
+            "mimeType": "image/png",
+            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/ebf3cc371689fb3d7418e25ebd9523c2856ea006/assets/generated/0294c24008f597f13b97ff71.png"
+          }
+        ]
+      },
+      "buffer_post_id": "6b0e853c5d3b24462332905f"
     }
   },
   "last_checked_at": "2026-12-02T12:00:00+09:00",
