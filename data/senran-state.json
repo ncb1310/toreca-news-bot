@@ -1562,9 +1562,19 @@
           }
         ]
       }
+    },
+    "2026-12-03-night": {
+      "key": "2026-12-03-night",
+      "kind": "night",
+      "text": "おやすみなさい。\n心に残った言葉を、そっと枕元へ。今日を歩いたあなたに、やさしい休息が訪れますように。\n\n#おやすみなさい #創作 #小説",
+      "image_url": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/main/assets/senran/scene-5/night.jpg",
+      "status": "sending",
+      "attempt_date": "2026-12-03",
+      "attempted_at": "2026-12-01T23:11:21.596905+09:00",
+      "scheduled_at": "2026-12-03T22:00:00+09:00"
     }
   },
-  "last_checked_at": "2026-12-03T18:00:00+09:00",
+  "last_checked_at": "2026-12-03T22:00:00+09:00",
   "last_reservation_check": {
     "checked_at": "2026-12-01T17:28:17.080649+09:00",
     "queued": 8,
