@@ -18225,7 +18225,7 @@
       "key": "guide-b2d349d266a9c64119a03dd84393c99d3c47fb454eccbee575b8da5076d66114",
       "guide_id": "one-start",
       "kind": "guide",
-      "status": "sending",
+      "status": "accepted",
       "source": "guide",
       "title": "ワンピカードを始める前に",
       "bullets": [
@@ -18240,7 +18240,21 @@
       "text": "🃏 ワンピカードを始める前に\n\n最初から全部覚えなくても大丈夫。公式のルールページを開きながら、ひとつずつ準備していこう。\n#トレカ #ワンピースカード #トレカ初心者\n参照先👇\nhttps://www.onepiece-cardgame.com/rules/",
       "attempt_date": "2026-12-02",
       "attempted_at": "2026-12-01T23:11:48.628892+09:00",
-      "scheduled_at": "2026-12-02T16:00:00+09:00"
+      "scheduled_at": "2026-12-02T16:00:00+09:00",
+      "post_id": "6b0ed5abf6f1d8b2076be262",
+      "publication_result": {
+        "id": "6b0ed5abf6f1d8b2076be262",
+        "status": "scheduled",
+        "dueAt": "2026-12-02T07:00:00.000Z",
+        "text": "🃏 ワンピカードを始める前に\n\n最初から全部覚えなくても大丈夫。公式のルールページを開きながら、ひとつずつ準備していこう。\n#トレカ #ワンピースカード #トレカ初心者\n参照先👇\nhttps://www.onepiece-cardgame.com/rules/",
+        "assets": [
+          {
+            "mimeType": "image/png",
+            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/3dbfd4c0c08d7e95f19c1f4a6bceaca6b308572c/assets/generated/931170ef23079b94368c9ea7.png"
+          }
+        ]
+      },
+      "buffer_post_id": "6b0ed5abf6f1d8b2076be262"
     }
   },
   "last_checked_at": "2026-12-02T16:00:00+09:00",
