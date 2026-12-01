@@ -18295,7 +18295,7 @@
       "key": "guide-340df53f3f6d5309507f78334efa57b248de941d7c0da9cec785ebd6b9387c62",
       "guide_id": "official-source",
       "kind": "guide",
-      "status": "sending",
+      "status": "accepted",
       "source": "guide",
       "title": "販売情報は出典まで確認",
       "bullets": [
@@ -18310,7 +18310,21 @@
       "text": "🃏 販売情報は出典まで確認\n\nまとめ投稿は情報を探す入口。応募や購入の前には、出典の公式ページで最新条件を確認しよう。\n#トレカ #トレカ初心者\n参照先👇\nhttps://www.pokemon-card.com/info/",
       "attempt_date": "2026-12-02",
       "attempted_at": "2026-12-01T23:11:48.628892+09:00",
-      "scheduled_at": "2026-12-02T20:00:00+09:00"
+      "scheduled_at": "2026-12-02T20:00:00+09:00",
+      "post_id": "6b0ed5b8f62d8528add83386",
+      "publication_result": {
+        "id": "6b0ed5b8f62d8528add83386",
+        "status": "scheduled",
+        "dueAt": "2026-12-02T11:00:00.000Z",
+        "text": "🃏 販売情報は出典まで確認\n\nまとめ投稿は情報を探す入口。応募や購入の前には、出典の公式ページで最新条件を確認しよう。\n#トレカ #トレカ初心者\n参照先👇\nhttps://www.pokemon-card.com/info/",
+        "assets": [
+          {
+            "mimeType": "image/png",
+            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/19d342199f1b7c3f0b7ab508333b44beb82365e3/assets/generated/c50db84aa88be1ff86656c85.png"
+          }
+        ]
+      },
+      "buffer_post_id": "6b0ed5b8f62d8528add83386"
     }
   },
   "last_checked_at": "2026-12-02T20:00:00+09:00",
