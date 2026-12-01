@@ -17811,9 +17811,9 @@
       "post_id": "6b0b23146deb644351cea0f7",
       "publication_result": {
         "id": "6b0b23146deb644351cea0f7",
-        "status": "scheduled",
-        "dueAt": "2026-11-30T23:00:00.000Z",
-        "text": "おはようございます☀️\\n初手がきれいにそろった日は、思わず写真を撮りたくなりますね📷\\n#トレカ #トレカ女子",
+        "status": "error",
+        "sentAt": null,
+        "externalLink": null,
         "assets": [
           {
             "mimeType": "image/png",
@@ -17846,9 +17846,9 @@
       "post_id": "6b0b7b5c5d4376bde3f1fc63",
       "publication_result": {
         "id": "6b0b7b5c5d4376bde3f1fc63",
-        "status": "scheduled",
-        "dueAt": "2026-12-01T01:00:00.000Z",
-        "text": "🃏 同じシリーズでも商品を確認\n\n名前が似ている商品は、正式名称と内容を並べて確認。欲しいものと注文するものが同じか、最後に見直そう。\n#トレカ #トレカ初心者\n参照先👇\nhttps://www.pokemon-card.com/products/",
+        "status": "error",
+        "sentAt": null,
+        "externalLink": null,
         "assets": [
           {
             "mimeType": "image/png",
