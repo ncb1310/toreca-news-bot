@@ -1414,6 +1414,17 @@
           }
         ]
       }
+    },
+    "guide-fishing-claim-2026-12-03": {
+      "key": "guide-fishing-claim-2026-12-03",
+      "guide_id": "fishing-claim",
+      "kind": "guide",
+      "text": "【既存機能メモ】\n釣り大会の受取漏れ対策🎣\n\n報酬の一括受取が更新説明に載っています。個別の報酬だけでなく、受取ボタンや未受領表示も見直しておこう。\n出典：米公式10/19更新説明\nhttps://apps.apple.com/us/app/kingshot/id6739554056\n#キングショット #Kingshot",
+      "image_url": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/main/assets/kingshot/from-x/15-2110566343728615537.jpg",
+      "status": "sending",
+      "attempt_date": "2026-12-03",
+      "attempted_at": "2026-12-01T23:11:32.635698+09:00",
+      "scheduled_at": "2026-12-03T10:00:00+09:00"
     }
   },
   "baseline": {
@@ -1422,7 +1433,7 @@
     ],
     "publisher": []
   },
-  "last_checked_at": "2026-12-03T08:00:00+09:00",
+  "last_checked_at": "2026-12-03T10:00:00+09:00",
   "source_errors": {},
   "image_errors": {
     "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/main/assets/kingshot/repertoire/previous-66.jpg": {
