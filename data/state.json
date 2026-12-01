@@ -18080,9 +18080,30 @@
         ]
       },
       "buffer_post_id": "6b0e26523fa20eae53ca9c80"
+    },
+    "guide-d7424ca122f712942d54f1d4868bc976d8c8c016d1582e5da4d44da7e63f79db": {
+      "key": "guide-d7424ca122f712942d54f1d4868bc976d8c8c016d1582e5da4d44da7e63f79db",
+      "guide_id": "poke-tool",
+      "kind": "guide",
+      "status": "sending",
+      "source": "guide",
+      "title": "初対戦の前に道具を確認",
+      "bullets": [
+        "デッキ",
+        "ダメカン・マーカー類",
+        "コインなど必要な道具"
+      ],
+      "body": "初めて遊ぶ前に、公式のあそびかたで必要な道具を確認。手元のセットに何が付いているかも見直しておこう。",
+      "url": "https://www.pokemon-card.com/howtoplay/",
+      "published": "2026-12-01",
+      "image_url": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/61f6d2928fde6ea99c7f5b2233b58648db0b5e92/assets/generated/99b8cc5ed0306278f0babdd9.png",
+      "text": "🃏 初対戦の前に道具を確認\n\n初めて遊ぶ前に、公式のあそびかたで必要な道具を確認。手元のセットに何が付いているかも見直しておこう。\n#トレカ #トレカ初心者\n参照先👇\nhttps://www.pokemon-card.com/howtoplay/",
+      "attempt_date": "2026-12-01",
+      "attempted_at": "2026-12-01T10:43:42.894280+09:00",
+      "scheduled_at": "2026-12-01T22:00:00+09:00"
     }
   },
-  "last_checked_at": "2026-12-03T08:00:00+09:00",
+  "last_checked_at": "2026-12-01T22:00:00+09:00",
   "last_reservation_check": {
     "checked_at": "2026-12-01T04:10:17.998409+09:00",
     "queued": 8,
