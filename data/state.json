@@ -18010,9 +18010,9 @@
       "post_id": "6b0d27cef861a56d876aa354",
       "publication_result": {
         "id": "6b0d27cef861a56d876aa354",
-        "status": "scheduled",
-        "dueAt": "2026-12-01T09:00:00.000Z",
-        "text": "🃏 基本エネルギーと4枚ルール\n\nポケカの60枚デッキは、同じ名前のカードを原則4枚まで。基本エネルギーやカード固有の指定など、例外も公式で確認しよう。\n#トレカ #ポケカ #トレカ初心者\n参照先👇\nhttps://www.pokemon-card.com/howtoplay/",
+        "status": "error",
+        "sentAt": null,
+        "externalLink": null,
         "assets": [
           {
             "mimeType": "image/png",
@@ -18045,9 +18045,9 @@
       "post_id": "6b0d27d3f3fb620256ac24aa",
       "publication_result": {
         "id": "6b0d27d3f3fb620256ac24aa",
-        "status": "scheduled",
-        "dueAt": "2026-12-01T11:00:00.000Z",
-        "text": "🃏 はじめのデッキ、内容を見よう\n\n最初の買い物は、商品名だけで決めず内容までチェック。遊ぶために必要なものが揃うか見ておこう。\n#トレカ #トレカ初心者\n参照先👇\nhttps://www.pokemon-card.com/products/",
+        "status": "error",
+        "sentAt": null,
+        "externalLink": null,
         "assets": [
           {
             "mimeType": "image/png",
@@ -18104,9 +18104,9 @@
       "post_id": "6b0e265896b3c445a8adc778",
       "publication_result": {
         "id": "6b0e265896b3c445a8adc778",
-        "status": "scheduled",
-        "dueAt": "2026-12-01T13:00:00.000Z",
-        "text": "🃏 初対戦の前に道具を確認\n\n初めて遊ぶ前に、公式のあそびかたで必要な道具を確認。手元のセットに何が付いているかも見直しておこう。\n#トレカ #トレカ初心者\n参照先👇\nhttps://www.pokemon-card.com/howtoplay/",
+        "status": "error",
+        "sentAt": null,
+        "externalLink": null,
         "assets": [
           {
             "mimeType": "image/png",
