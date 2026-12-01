@@ -1345,9 +1345,9 @@
       "post_id": "6b0bd0a5c2c05b6cf4d7b63e",
       "publication_result": {
         "id": "6b0bd0a5c2c05b6cf4d7b63e",
-        "status": "scheduled",
-        "dueAt": "2026-12-01T03:00:00.000Z",
-        "text": "こんにちは。\n少し立ち止まる時間も、大切な一頁。午後もどうぞ、無理のない歩幅で。\n\n#こんにちは #創作 #小説",
+        "status": "sent",
+        "sentAt": "2026-12-01T03:00:59.384Z",
+        "externalLink": "https://x.com/2098199506550718464/status/2127598806900363655",
         "assets": [
           {
             "mimeType": "image/jpeg",
