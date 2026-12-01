@@ -18120,7 +18120,7 @@
       "key": "guide-f3b9327158720af2bff280218e30328352d0560b6ffdd18886488ad44a1c794f",
       "guide_id": "one-deck",
       "kind": "guide",
-      "status": "sending",
+      "status": "accepted",
       "source": "guide",
       "title": "ワンピカードのデッキ準備",
       "bullets": [
@@ -18135,7 +18135,21 @@
       "text": "🃏 ワンピカードのデッキ準備\n\nONE PIECEカードゲームの基本の準備。リーダー・デッキ・ドン!!カードを分けて数えると確認しやすいよ。\n#トレカ #ワンピースカード #トレカ初心者\n参照先👇\nhttps://www.onepiece-cardgame.com/rules/",
       "attempt_date": "2026-12-02",
       "attempted_at": "2026-12-01T17:28:32.164799+09:00",
-      "scheduled_at": "2026-12-02T10:00:00+09:00"
+      "scheduled_at": "2026-12-02T10:00:00+09:00",
+      "post_id": "6b0e8536b3cdac8b14d0ff37",
+      "publication_result": {
+        "id": "6b0e8536b3cdac8b14d0ff37",
+        "status": "scheduled",
+        "dueAt": "2026-12-02T01:00:00.000Z",
+        "text": "🃏 ワンピカードのデッキ準備\n\nONE PIECEカードゲームの基本の準備。リーダー・デッキ・ドン!!カードを分けて数えると確認しやすいよ。\n#トレカ #ワンピースカード #トレカ初心者\n参照先👇\nhttps://www.onepiece-cardgame.com/rules/",
+        "assets": [
+          {
+            "mimeType": "image/png",
+            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/d1c8e20cf553b1b4ec1cbbbf0711762bc1c908f3/assets/generated/d9ce69c6b382bd78a9d9986b.png"
+          }
+        ]
+      },
+      "buffer_post_id": "6b0e8536b3cdac8b14d0ff37"
     }
   },
   "last_checked_at": "2026-12-02T10:00:00+09:00",
