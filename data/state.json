@@ -18327,21 +18327,45 @@
       "buffer_post_id": "6b0ed5b8f62d8528add83386"
     }
   },
-  "last_checked_at": "2026-12-02T20:00:00+09:00",
+  "last_checked_at": "2026-12-01T23:12:10.605773+09:00",
   "last_reservation_check": {
-    "checked_at": "2026-12-01T17:28:32.164799+09:00",
+    "checked_at": "2026-12-01T23:11:48.628892+09:00",
     "queued": 8,
     "target": 8,
     "posts": [
       {
-        "id": "6b0e265896b3c445a8adc778",
-        "text": "🃏 初対戦の前に道具を確認\n\n初めて遊ぶ前に、公式のあそびかたで必要な道具を確認。手元のセットに何が付いているかも見直しておこう。\n#トレカ #トレカ初心者\n参照先👇\nhttps://www.pokemon-card.com/howtoplay/",
-        "dueAt": "2026-12-01T13:00:00.000Z",
+        "id": "6b0e85435d3b24462332926d",
+        "text": "🃏 同名カードは番号も見よう\n\nワンピカードを探すときは、名前とカード番号をセットで。似た見た目や同じキャラクターでも、内容を確認しよう。\n#トレカ #ワンピースカード #トレカ初心者\n参照先👇\nhttps://www.onepiece-cardgame.com/cardlist/",
+        "dueAt": "2026-12-02T05:00:00.000Z",
         "status": "scheduled",
         "assets": [
           {
             "mimeType": "image/png",
-            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/61f6d2928fde6ea99c7f5b2233b58648db0b5e92/assets/generated/99b8cc5ed0306278f0babdd9.png"
+            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/d8f5a16a955e5f5cb07cf8f37aa6c2867c12d6de/assets/generated/c8c149810c00bd7a4d435e04.png"
+          }
+        ]
+      },
+      {
+        "id": "6b0e853c5d3b24462332905f",
+        "text": "🃏 リーダーからデッキを考える\n\nワンピカードは、リーダーを決めてからカードを探すと整理しやすい。構築の細かな条件は公式ルールへ。\n#トレカ #ワンピースカード #トレカ初心者\n参照先👇\nhttps://www.onepiece-cardgame.com/rules/",
+        "dueAt": "2026-12-02T03:00:00.000Z",
+        "status": "scheduled",
+        "assets": [
+          {
+            "mimeType": "image/png",
+            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/ebf3cc371689fb3d7418e25ebd9523c2856ea006/assets/generated/0294c24008f597f13b97ff71.png"
+          }
+        ]
+      },
+      {
+        "id": "6b0e8536b3cdac8b14d0ff37",
+        "text": "🃏 ワンピカードのデッキ準備\n\nONE PIECEカードゲームの基本の準備。リーダー・デッキ・ドン!!カードを分けて数えると確認しやすいよ。\n#トレカ #ワンピースカード #トレカ初心者\n参照先👇\nhttps://www.onepiece-cardgame.com/rules/",
+        "dueAt": "2026-12-02T01:00:00.000Z",
+        "status": "scheduled",
+        "assets": [
+          {
+            "mimeType": "image/png",
+            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/d1c8e20cf553b1b4ec1cbbbf0711762bc1c908f3/assets/generated/d9ce69c6b382bd78a9d9986b.png"
           }
         ]
       },
@@ -18358,30 +18382,6 @@
         ]
       },
       {
-        "id": "6b0d27d3f3fb620256ac24aa",
-        "text": "🃏 はじめのデッキ、内容を見よう\n\n最初の買い物は、商品名だけで決めず内容までチェック。遊ぶために必要なものが揃うか見ておこう。\n#トレカ #トレカ初心者\n参照先👇\nhttps://www.pokemon-card.com/products/",
-        "dueAt": "2026-12-01T11:00:00.000Z",
-        "status": "scheduled",
-        "assets": [
-          {
-            "mimeType": "image/png",
-            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/edb03114184ff11f7d8f34052787e610f2324452/assets/generated/c240a64e5c4a06283645f8de.png"
-          }
-        ]
-      },
-      {
-        "id": "6b0d27cef861a56d876aa354",
-        "text": "🃏 基本エネルギーと4枚ルール\n\nポケカの60枚デッキは、同じ名前のカードを原則4枚まで。基本エネルギーやカード固有の指定など、例外も公式で確認しよう。\n#トレカ #ポケカ #トレカ初心者\n参照先👇\nhttps://www.pokemon-card.com/howtoplay/",
-        "dueAt": "2026-12-01T09:00:00.000Z",
-        "status": "scheduled",
-        "assets": [
-          {
-            "mimeType": "image/png",
-            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/ed08431e6054d9e3f865fa2231554081725c08c9/assets/generated/caf8ec2e4148bdebe6bbde6d.png"
-          }
-        ]
-      },
-      {
         "id": "6b0cce8efdca5b48941f431d",
         "text": "おはようございます☀️\\n気になる抽選は、締切と当選発表をセットでメモ。朝のうちに見ると安心です🗓️\\n#トレカ #トレカ女子",
         "dueAt": "2026-12-01T23:00:00.000Z",
@@ -18394,38 +18394,38 @@
         ]
       },
       {
-        "id": "6b0e8536b3cdac8b14d0ff37",
+        "id": "6b0ed5abf6f1d8b2076be262",
         "status": "scheduled",
-        "dueAt": "2026-12-02T01:00:00.000Z",
-        "text": "🃏 ワンピカードのデッキ準備\n\nONE PIECEカードゲームの基本の準備。リーダー・デッキ・ドン!!カードを分けて数えると確認しやすいよ。\n#トレカ #ワンピースカード #トレカ初心者\n参照先👇\nhttps://www.onepiece-cardgame.com/rules/",
+        "dueAt": "2026-12-02T07:00:00.000Z",
+        "text": "🃏 ワンピカードを始める前に\n\n最初から全部覚えなくても大丈夫。公式のルールページを開きながら、ひとつずつ準備していこう。\n#トレカ #ワンピースカード #トレカ初心者\n参照先👇\nhttps://www.onepiece-cardgame.com/rules/",
         "assets": [
           {
             "mimeType": "image/png",
-            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/d1c8e20cf553b1b4ec1cbbbf0711762bc1c908f3/assets/generated/d9ce69c6b382bd78a9d9986b.png"
+            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/3dbfd4c0c08d7e95f19c1f4a6bceaca6b308572c/assets/generated/931170ef23079b94368c9ea7.png"
           }
         ]
       },
       {
-        "id": "6b0e853c5d3b24462332905f",
+        "id": "6b0ed5b24968de5e5a53f5a4",
         "status": "scheduled",
-        "dueAt": "2026-12-02T03:00:00.000Z",
-        "text": "🃏 リーダーからデッキを考える\n\nワンピカードは、リーダーを決めてからカードを探すと整理しやすい。構築の細かな条件は公式ルールへ。\n#トレカ #ワンピースカード #トレカ初心者\n参照先👇\nhttps://www.onepiece-cardgame.com/rules/",
+        "dueAt": "2026-12-02T09:00:00.000Z",
+        "text": "当たったー！🎉✨ スマホも持った📱 靴も履いた👟\n……お財布、まだキッチンにある👛💦\n\n店頭で受け取る日は、出発前に当選通知をもう一度💌\n受取期限と必要な持ち物をチェックしたら、今度こそ行ってきます！🃏\n#トレカ女子 #トレカ抽選",
         "assets": [
           {
-            "mimeType": "image/png",
-            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/ebf3cc371689fb3d7418e25ebd9523c2856ea006/assets/generated/0294c24008f597f13b97ff71.png"
+            "mimeType": "image/jpeg",
+            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/5db836085a58a94b518eb17dbe276f1db4a75030/assets/toreca/lottery-receipt.jpg"
           }
         ]
       },
       {
-        "id": "6b0e85435d3b24462332926d",
+        "id": "6b0ed5b8f62d8528add83386",
         "status": "scheduled",
-        "dueAt": "2026-12-02T05:00:00.000Z",
-        "text": "🃏 同名カードは番号も見よう\n\nワンピカードを探すときは、名前とカード番号をセットで。似た見た目や同じキャラクターでも、内容を確認しよう。\n#トレカ #ワンピースカード #トレカ初心者\n参照先👇\nhttps://www.onepiece-cardgame.com/cardlist/",
+        "dueAt": "2026-12-02T11:00:00.000Z",
+        "text": "🃏 販売情報は出典まで確認\n\nまとめ投稿は情報を探す入口。応募や購入の前には、出典の公式ページで最新条件を確認しよう。\n#トレカ #トレカ初心者\n参照先👇\nhttps://www.pokemon-card.com/info/",
         "assets": [
           {
             "mimeType": "image/png",
-            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/d8f5a16a955e5f5cb07cf8f37aa6c2867c12d6de/assets/generated/c8c149810c00bd7a4d435e04.png"
+            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/19d342199f1b7c3f0b7ab508333b44beb82365e3/assets/generated/c50db84aa88be1ff86656c85.png"
           }
         ]
       }
