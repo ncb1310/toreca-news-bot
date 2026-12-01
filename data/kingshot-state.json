@@ -1494,7 +1494,7 @@
     ],
     "publisher": []
   },
-  "last_checked_at": "2026-12-01T23:11:47.432227+09:00",
+  "last_checked_at": "2026-12-02T05:00:01.865901+09:00",
   "source_errors": {},
   "image_errors": {
     "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/main/assets/kingshot/repertoire/previous-66.jpg": {
@@ -1503,10 +1503,58 @@
     }
   },
   "last_reservation_check": {
-    "checked_at": "2026-12-01T23:11:32.635698+09:00",
+    "checked_at": "2026-12-02T05:00:01.427426+09:00",
     "queued": 8,
     "target": 8,
     "posts": [
+      {
+        "id": "6b0ed5a2982df3dcd0762d98",
+        "text": "【既存機能メモ】\n通知が多いと感じたら設定を確認\n\n同盟戦争にはイベント情報のリマインダーや戦闘通知を調整する機能が案内されています。必要な情報を受け取れる設定に整えよう。\n出典：米公式10/19更新説明\nhttps://apps.apple.com/us/app/kingshot/id6739554056\n#キングショット #Kingshot",
+        "dueAt": "2026-12-03T05:00:00.000Z",
+        "status": "scheduled",
+        "assets": [
+          {
+            "mimeType": "image/jpeg",
+            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/main/assets/kingshot/from-x/34-2107969225016942807.jpg"
+          }
+        ]
+      },
+      {
+        "id": "6b0ed59ef6f1d8b2076bdcea",
+        "text": "【既存機能メモ】\nアバター枠との相性、先に確認\n\nカスタムアバターの確認画面には、枠付きの見え方をプレビューする選択肢が案内されています。設定する前に表示を見直そう。\n出典：米公式10/19更新説明\nhttps://apps.apple.com/us/app/kingshot/id6739554056\n#キングショット #Kingshot",
+        "dueAt": "2026-12-03T03:00:00.000Z",
+        "status": "scheduled",
+        "assets": [
+          {
+            "mimeType": "image/jpeg",
+            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/main/assets/kingshot/repertoire/previous-56.jpg"
+          }
+        ]
+      },
+      {
+        "id": "6b0ed59b4968de5e5a53ed4f",
+        "text": "【既存機能メモ】\n釣り大会の受取漏れ対策🎣\n\n報酬の一括受取が更新説明に載っています。個別の報酬だけでなく、受取ボタンや未受領表示も見直しておこう。\n出典：米公式10/19更新説明\nhttps://apps.apple.com/us/app/kingshot/id6739554056\n#キングショット #Kingshot",
+        "dueAt": "2026-12-03T01:00:00.000Z",
+        "status": "scheduled",
+        "assets": [
+          {
+            "mimeType": "image/jpeg",
+            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/main/assets/kingshot/from-x/15-2110566343728615537.jpg"
+          }
+        ]
+      },
+      {
+        "id": "6b0ed5984968de5e5a53ebeb",
+        "text": "おはようございます！☀️\n今日もキングショットを楽しんでいきましょう。\n育成も攻略も、自分のペースで。仲間との一日が良い時間になりますように⚔️\n#キングショット #Kingshot",
+        "dueAt": "2026-12-02T23:00:00.000Z",
+        "status": "scheduled",
+        "assets": [
+          {
+            "mimeType": "image/jpeg",
+            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/main/assets/kingshot/references/IMG_2758.jpeg"
+          }
+        ]
+      },
       {
         "id": "6b0e852c7628ef4d32805c4e",
         "text": "【既存機能メモ】\n島の育成が進んだら確認したいこと🏝️\n\n生命の泉を最大まで育てると、島の探索で新しいミッションが解放されると米公式が案内しています。達成後のミッション欄も見ておこう。\n出典：米公式10/19更新説明\nhttps://apps.apple.com/us/app/kingshot/id6739554056\n#キングショット #Kingshot",
@@ -1552,54 +1600,6 @@
           {
             "mimeType": "image/jpeg",
             "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/main/assets/kingshot/references/IMG_2759.jpeg"
-          }
-        ]
-      },
-      {
-        "id": "6b0ed5984968de5e5a53ebeb",
-        "status": "scheduled",
-        "dueAt": "2026-12-02T23:00:00.000Z",
-        "text": "おはようございます！☀️\n今日もキングショットを楽しんでいきましょう。\n育成も攻略も、自分のペースで。仲間との一日が良い時間になりますように⚔️\n#キングショット #Kingshot",
-        "assets": [
-          {
-            "mimeType": "image/jpeg",
-            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/main/assets/kingshot/references/IMG_2758.jpeg"
-          }
-        ]
-      },
-      {
-        "id": "6b0ed59b4968de5e5a53ed4f",
-        "status": "scheduled",
-        "dueAt": "2026-12-03T01:00:00.000Z",
-        "text": "【既存機能メモ】\n釣り大会の受取漏れ対策🎣\n\n報酬の一括受取が更新説明に載っています。個別の報酬だけでなく、受取ボタンや未受領表示も見直しておこう。\n出典：米公式10/19更新説明\nhttps://apps.apple.com/us/app/kingshot/id6739554056\n#キングショット #Kingshot",
-        "assets": [
-          {
-            "mimeType": "image/jpeg",
-            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/main/assets/kingshot/from-x/15-2110566343728615537.jpg"
-          }
-        ]
-      },
-      {
-        "id": "6b0ed59ef6f1d8b2076bdcea",
-        "status": "scheduled",
-        "dueAt": "2026-12-03T03:00:00.000Z",
-        "text": "【既存機能メモ】\nアバター枠との相性、先に確認\n\nカスタムアバターの確認画面には、枠付きの見え方をプレビューする選択肢が案内されています。設定する前に表示を見直そう。\n出典：米公式10/19更新説明\nhttps://apps.apple.com/us/app/kingshot/id6739554056\n#キングショット #Kingshot",
-        "assets": [
-          {
-            "mimeType": "image/jpeg",
-            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/main/assets/kingshot/repertoire/previous-56.jpg"
-          }
-        ]
-      },
-      {
-        "id": "6b0ed5a2982df3dcd0762d98",
-        "status": "scheduled",
-        "dueAt": "2026-12-03T05:00:00.000Z",
-        "text": "【既存機能メモ】\n通知が多いと感じたら設定を確認\n\n同盟戦争にはイベント情報のリマインダーや戦闘通知を調整する機能が案内されています。必要な情報を受け取れる設定に整えよう。\n出典：米公式10/19更新説明\nhttps://apps.apple.com/us/app/kingshot/id6739554056\n#キングショット #Kingshot",
-        "assets": [
-          {
-            "mimeType": "image/jpeg",
-            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/main/assets/kingshot/from-x/34-2107969225016942807.jpg"
           }
         ]
       }
