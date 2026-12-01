@@ -18117,9 +18117,9 @@
       "buffer_post_id": "6b0e265896b3c445a8adc778"
     }
   },
-  "last_checked_at": "2026-12-01T22:00:00+09:00",
+  "last_checked_at": "2026-12-01T10:43:54.506126+09:00",
   "last_reservation_check": {
-    "checked_at": "2026-12-01T04:10:17.998409+09:00",
+    "checked_at": "2026-12-01T10:43:42.894280+09:00",
     "queued": 8,
     "target": 8,
     "posts": [
@@ -18196,26 +18196,26 @@
         ]
       },
       {
-        "id": "6b0b7b5c5d4376bde3f1fc63",
-        "text": "🃏 同じシリーズでも商品を確認\n\n名前が似ている商品は、正式名称と内容を並べて確認。欲しいものと注文するものが同じか、最後に見直そう。\n#トレカ #トレカ初心者\n参照先👇\nhttps://www.pokemon-card.com/products/",
-        "dueAt": "2026-12-01T01:00:00.000Z",
+        "id": "6b0e26523fa20eae53ca9c80",
         "status": "scheduled",
+        "dueAt": "2026-12-02T23:00:00.000Z",
+        "text": "おはようございます☀️\\n最後まで手札に残して助かったカウンター、みんなは覚えてますか？🃏\\n#トレカ #トレカ女子",
         "assets": [
           {
             "mimeType": "image/png",
-            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/4023b647f77ccda95e230ac69f4b0f2af621944e/assets/generated/2b351a8d98a44c2c87d9c8ae.png"
+            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/a9029d3a9fdf782f2a3efb6cd070fb00732eb274/assets/generated/da836cf9feb8dcd3394b2beb.png"
           }
         ]
       },
       {
-        "id": "6b0b23146deb644351cea0f7",
-        "text": "おはようございます☀️\\n初手がきれいにそろった日は、思わず写真を撮りたくなりますね📷\\n#トレカ #トレカ女子",
-        "dueAt": "2026-11-30T23:00:00.000Z",
+        "id": "6b0e265896b3c445a8adc778",
         "status": "scheduled",
+        "dueAt": "2026-12-01T13:00:00.000Z",
+        "text": "🃏 初対戦の前に道具を確認\n\n初めて遊ぶ前に、公式のあそびかたで必要な道具を確認。手元のセットに何が付いているかも見直しておこう。\n#トレカ #トレカ初心者\n参照先👇\nhttps://www.pokemon-card.com/howtoplay/",
         "assets": [
           {
             "mimeType": "image/png",
-            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/6f7687cf4c8d226f49027292b8ffa3ac05ffeecb/assets/generated/601b530889921c7164ca62f6.png"
+            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/61f6d2928fde6ea99c7f5b2233b58648db0b5e92/assets/generated/99b8cc5ed0306278f0babdd9.png"
           }
         ]
       }
