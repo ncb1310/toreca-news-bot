@@ -1339,10 +1339,23 @@
       "kind": "guide",
       "text": "【既存機能メモ】\nアバターを高解像度で表示したいとき\n\n米公式の更新説明では、機能を有効にするため画像を再アップロードする必要があると案内されています。表示されないときの確認ポイントに。\n出典：米公式10/19更新説明\nhttps://apps.apple.com/us/app/kingshot/id6739554056\n#キングショット #Kingshot",
       "image_url": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/main/assets/kingshot/from-x/33-2108014518534348828.jpg",
-      "status": "sending",
+      "status": "accepted",
       "attempt_date": "2026-12-02",
       "attempted_at": "2026-12-01T17:28:22.791232+09:00",
-      "scheduled_at": "2026-12-02T12:00:00+09:00"
+      "scheduled_at": "2026-12-02T12:00:00+09:00",
+      "post_id": "6b0e8529b3cdac8b14d0fc03",
+      "publication_result": {
+        "id": "6b0e8529b3cdac8b14d0fc03",
+        "status": "scheduled",
+        "dueAt": "2026-12-02T03:00:00.000Z",
+        "text": "【既存機能メモ】\nアバターを高解像度で表示したいとき\n\n米公式の更新説明では、機能を有効にするため画像を再アップロードする必要があると案内されています。表示されないときの確認ポイントに。\n出典：米公式10/19更新説明\nhttps://apps.apple.com/us/app/kingshot/id6739554056\n#キングショット #Kingshot",
+        "assets": [
+          {
+            "mimeType": "image/jpeg",
+            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/main/assets/kingshot/from-x/33-2108014518534348828.jpg"
+          }
+        ]
+      }
     }
   },
   "baseline": {
