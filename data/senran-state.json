@@ -1322,9 +1322,9 @@
       "post_id": "6b0b7b4ec2c05b6cf4b7ebdc",
       "publication_result": {
         "id": "6b0b7b4ec2c05b6cf4b7ebdc",
-        "status": "scheduled",
-        "dueAt": "2026-11-30T23:00:00.000Z",
-        "text": "おはようございます。\n遠くまで急がなくても、今日の一歩には意味がある。どうぞ、あなたらしい一日を。\n\n#おはようございます #創作 #小説",
+        "status": "sent",
+        "sentAt": "2026-11-30T23:01:52.110Z",
+        "externalLink": "https://x.com/2098199506550718464/status/2127538630453264484",
         "assets": [
           {
             "mimeType": "image/jpeg",
