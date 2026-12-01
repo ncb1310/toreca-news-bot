@@ -17881,9 +17881,9 @@
       "post_id": "6b0b7b636deb644351f38d2f",
       "publication_result": {
         "id": "6b0b7b636deb644351f38d2f",
-        "status": "scheduled",
-        "dueAt": "2026-12-01T03:00:00.000Z",
-        "text": "🃏 ポケカの60枚デッキ入門\n\n60枚デッキを作るときは、枚数とレギュレーションをセットで確認。最初は公式の「あそびかた」が入口になるよ。\n#トレカ #ポケカ #トレカ初心者\n参照先👇\nhttps://www.pokemon-card.com/howtoplay/",
+        "status": "error",
+        "sentAt": null,
+        "externalLink": null,
         "assets": [
           {
             "mimeType": "image/png",
@@ -17916,9 +17916,9 @@
       "post_id": "6b0bd0ae1a50ad4050a04cee",
       "publication_result": {
         "id": "6b0bd0ae1a50ad4050a04cee",
-        "status": "scheduled",
-        "dueAt": "2026-12-01T05:00:00.000Z",
-        "text": "🃏 買う前にレギュレーション確認\n\n欲しいカードが大会で使えるかは、参加する大会のレギュレーション次第。購入前に公式で確認しておこう。\n#トレカ #トレカ初心者\n参照先👇\nhttps://www.pokemon-card.com/rules/regulation/",
+        "status": "error",
+        "sentAt": null,
+        "externalLink": null,
         "assets": [
           {
             "mimeType": "image/png",
@@ -17975,9 +17975,9 @@
       "post_id": "6b0cce9429c771e720f60aa0",
       "publication_result": {
         "id": "6b0cce9429c771e720f60aa0",
-        "status": "scheduled",
-        "dueAt": "2026-12-01T07:00:00.000Z",
-        "text": "🃏 カード名だけで迷ったら\n\n同じ名前でもカードの内容が違うことがある。公式カード検索で、探している1枚を絞り込もう。\n#トレカ #トレカ初心者\n参照先👇\nhttps://www.pokemon-card.com/card-search/",
+        "status": "error",
+        "sentAt": null,
+        "externalLink": null,
         "assets": [
           {
             "mimeType": "image/png",
