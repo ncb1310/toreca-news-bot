@@ -1156,9 +1156,9 @@
       "post_id": "6b0b230f5d4376bde3cd915e",
       "publication_result": {
         "id": "6b0b230f5d4376bde3cd915e",
-        "status": "scheduled",
-        "dueAt": "2026-12-01T03:00:00.000Z",
-        "text": "【既存機能メモ】\n釣り大会の投げ方を確認🎣\n\n米公式の更新説明には、進行条件を満たすとPower Castに10倍の選択肢が追加されるとあります。常に全員が使えるとは限らないので画面で確認しよう。\n出典：米公式10/19更新説明\nhttps://apps.apple.com/us/app/kingshot/id6739554056\n#キングショット #Kingshot",
+        "status": "error",
+        "sentAt": null,
+        "externalLink": null,
         "assets": [
           {
             "mimeType": "image/jpeg",
@@ -1180,9 +1180,9 @@
       "post_id": "6b0b7b546deb644351f388c2",
       "publication_result": {
         "id": "6b0b7b546deb644351f388c2",
-        "status": "scheduled",
-        "dueAt": "2026-12-01T05:00:00.000Z",
-        "text": "【既存機能メモ】\n高解像度アバターの表示を見直そう\n\nほかの領主に高解像度の画像を見せたくない場合、設定のアバター項目で変更できます。米公式の更新説明に記載された機能です。\n出典：米公式10/19更新説明\nhttps://apps.apple.com/us/app/kingshot/id6739554056\n#キングショット #Kingshot",
+        "status": "error",
+        "sentAt": null,
+        "externalLink": null,
         "assets": [
           {
             "mimeType": "image/jpeg",
@@ -1204,9 +1204,9 @@
       "post_id": "6b0c74d029c771e720ca7e24",
       "publication_result": {
         "id": "6b0c74d029c771e720ca7e24",
-        "status": "scheduled",
-        "dueAt": "2026-12-01T07:00:00.000Z",
-        "text": "【既存機能メモ】\n同盟のお知らせ、下書きも活用📋\n\n予約したお知らせの編集では、確定せず画面を離れたときに最新の下書きを保存する機能が案内されています。公開済みとの取り違えには注意しよう。\n出典：米公式10/19更新説明\nhttps://apps.apple.com/us/app/kingshot/id6739554056\n#キングショット #Kingshot",
+        "status": "error",
+        "sentAt": null,
+        "externalLink": null,
         "assets": [
           {
             "mimeType": "image/jpeg",
