@@ -1494,7 +1494,7 @@
     ],
     "publisher": []
   },
-  "last_checked_at": "2026-12-03T14:00:00+09:00",
+  "last_checked_at": "2026-12-01T23:11:47.432227+09:00",
   "source_errors": {},
   "image_errors": {
     "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/main/assets/kingshot/repertoire/previous-66.jpg": {
@@ -1503,87 +1503,51 @@
     }
   },
   "last_reservation_check": {
-    "checked_at": "2026-12-01T10:43:34.130337+09:00",
+    "checked_at": "2026-12-01T23:11:32.635698+09:00",
     "queued": 8,
     "target": 8,
     "posts": [
       {
-        "id": "6b0d27c7fdca5b489444f46e",
-        "text": "今日もおつかれさまでした🌙\nキングショットも、休む時間を大切に。\n仲間との続きは、また明日。おやすみなさい。\n#キングショット #Kingshot",
-        "dueAt": "2026-12-01T13:00:00.000Z",
+        "id": "6b0e852c7628ef4d32805c4e",
+        "text": "【既存機能メモ】\n島の育成が進んだら確認したいこと🏝️\n\n生命の泉を最大まで育てると、島の探索で新しいミッションが解放されると米公式が案内しています。達成後のミッション欄も見ておこう。\n出典：米公式10/19更新説明\nhttps://apps.apple.com/us/app/kingshot/id6739554056\n#キングショット #Kingshot",
+        "dueAt": "2026-12-02T05:00:00.000Z",
         "status": "scheduled",
         "assets": [
           {
             "mimeType": "image/jpeg",
-            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/main/assets/kingshot/from-x/31-2108221095975453034.jpg"
+            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/main/assets/kingshot/from-x/23-2108974591993692602.jpg"
           }
         ]
       },
       {
-        "id": "6b0cce8829c771e720f60074",
-        "text": "【既存機能メモ】\n同盟戦争の絞り込みを見直そう\n\n米公式の更新説明には、集結主レベルを一覧から選ぶ方式や、フィルターでのTruegoldレベル表示が記載されています。検索条件を確認しよう。\n出典：米公式10/19更新説明\nhttps://apps.apple.com/us/app/kingshot/id6739554056\n#キングショット #Kingshot",
-        "dueAt": "2026-12-01T11:00:00.000Z",
+        "id": "6b0e8529b3cdac8b14d0fc03",
+        "text": "【既存機能メモ】\nアバターを高解像度で表示したいとき\n\n米公式の更新説明では、機能を有効にするため画像を再アップロードする必要があると案内されています。表示されないときの確認ポイントに。\n出典：米公式10/19更新説明\nhttps://apps.apple.com/us/app/kingshot/id6739554056\n#キングショット #Kingshot",
+        "dueAt": "2026-12-02T03:00:00.000Z",
         "status": "scheduled",
         "assets": [
           {
             "mimeType": "image/jpeg",
-            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/main/assets/kingshot/strategy-reference-20261116.jpg"
+            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/main/assets/kingshot/from-x/33-2108014518534348828.jpg"
           }
         ]
       },
       {
-        "id": "6b0cce85fdca5b48941f397f",
-        "text": "【既存機能メモ】\n投票を作るときの確認ポイント📋\n\n投票を始める際、参加できる同盟ランクを選べると米公式が案内しています。投票内容と対象者をセットで確認しておこう。\n出典：米公式10/19更新説明\nhttps://apps.apple.com/us/app/kingshot/id6739554056\n#キングショット #Kingshot",
-        "dueAt": "2026-12-01T09:00:00.000Z",
+        "id": "6b0e264c7378ab8d1908c106",
+        "text": "【既存機能メモ】\n釣り大会のミッションも忘れずに🎣\n\nシーズンミッションで得られる釣りポイントと、島の装飾品の交換をチェック。開催中の条件・交換内容はゲーム内が基準です。\n出典：米公式10/19更新説明\nhttps://apps.apple.com/us/app/kingshot/id6739554056\n#キングショット #Kingshot",
+        "dueAt": "2026-12-02T01:00:00.000Z",
         "status": "scheduled",
         "assets": [
           {
             "mimeType": "image/jpeg",
-            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/main/assets/kingshot/repertoire/previous-70.jpg"
-          }
-        ]
-      },
-      {
-        "id": "6b0c74d029c771e720ca7e24",
-        "text": "【既存機能メモ】\n同盟のお知らせ、下書きも活用📋\n\n予約したお知らせの編集では、確定せず画面を離れたときに最新の下書きを保存する機能が案内されています。公開済みとの取り違えには注意しよう。\n出典：米公式10/19更新説明\nhttps://apps.apple.com/us/app/kingshot/id6739554056\n#キングショット #Kingshot",
-        "dueAt": "2026-12-01T07:00:00.000Z",
-        "status": "scheduled",
-        "assets": [
-          {
-            "mimeType": "image/jpeg",
-            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/main/assets/kingshot/repertoire/previous-21.jpg"
-          }
-        ]
-      },
-      {
-        "id": "6b0b7b546deb644351f388c2",
-        "text": "【既存機能メモ】\n高解像度アバターの表示を見直そう\n\nほかの領主に高解像度の画像を見せたくない場合、設定のアバター項目で変更できます。米公式の更新説明に記載された機能です。\n出典：米公式10/19更新説明\nhttps://apps.apple.com/us/app/kingshot/id6739554056\n#キングショット #Kingshot",
-        "dueAt": "2026-12-01T05:00:00.000Z",
-        "status": "scheduled",
-        "assets": [
-          {
-            "mimeType": "image/jpeg",
-            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/main/assets/kingshot/repertoire/previous-66.jpg"
-          }
-        ]
-      },
-      {
-        "id": "6b0b230f5d4376bde3cd915e",
-        "text": "【既存機能メモ】\n釣り大会の投げ方を確認🎣\n\n米公式の更新説明には、進行条件を満たすとPower Castに10倍の選択肢が追加されるとあります。常に全員が使えるとは限らないので画面で確認しよう。\n出典：米公式10/19更新説明\nhttps://apps.apple.com/us/app/kingshot/id6739554056\n#キングショット #Kingshot",
-        "dueAt": "2026-12-01T03:00:00.000Z",
-        "status": "scheduled",
-        "assets": [
-          {
-            "mimeType": "image/jpeg",
-            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/main/assets/kingshot/repertoire/previous-59.jpg"
+            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/main/assets/kingshot/from-x/36-2107718817149587623.jpg"
           }
         ]
       },
       {
         "id": "6b0e264980dc8b4d7f38533a",
-        "status": "scheduled",
-        "dueAt": "2026-12-01T23:00:00.000Z",
         "text": "おはようございます！☀️\n今日もキングショットを楽しんでいきましょう。\n育成も攻略も、自分のペースで。仲間との一日が良い時間になりますように⚔️\n#キングショット #Kingshot",
+        "dueAt": "2026-12-01T23:00:00.000Z",
+        "status": "scheduled",
         "assets": [
           {
             "mimeType": "image/jpeg",
@@ -1592,14 +1556,50 @@
         ]
       },
       {
-        "id": "6b0e264c7378ab8d1908c106",
+        "id": "6b0ed5984968de5e5a53ebeb",
         "status": "scheduled",
-        "dueAt": "2026-12-02T01:00:00.000Z",
-        "text": "【既存機能メモ】\n釣り大会のミッションも忘れずに🎣\n\nシーズンミッションで得られる釣りポイントと、島の装飾品の交換をチェック。開催中の条件・交換内容はゲーム内が基準です。\n出典：米公式10/19更新説明\nhttps://apps.apple.com/us/app/kingshot/id6739554056\n#キングショット #Kingshot",
+        "dueAt": "2026-12-02T23:00:00.000Z",
+        "text": "おはようございます！☀️\n今日もキングショットを楽しんでいきましょう。\n育成も攻略も、自分のペースで。仲間との一日が良い時間になりますように⚔️\n#キングショット #Kingshot",
         "assets": [
           {
             "mimeType": "image/jpeg",
-            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/main/assets/kingshot/from-x/36-2107718817149587623.jpg"
+            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/main/assets/kingshot/references/IMG_2758.jpeg"
+          }
+        ]
+      },
+      {
+        "id": "6b0ed59b4968de5e5a53ed4f",
+        "status": "scheduled",
+        "dueAt": "2026-12-03T01:00:00.000Z",
+        "text": "【既存機能メモ】\n釣り大会の受取漏れ対策🎣\n\n報酬の一括受取が更新説明に載っています。個別の報酬だけでなく、受取ボタンや未受領表示も見直しておこう。\n出典：米公式10/19更新説明\nhttps://apps.apple.com/us/app/kingshot/id6739554056\n#キングショット #Kingshot",
+        "assets": [
+          {
+            "mimeType": "image/jpeg",
+            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/main/assets/kingshot/from-x/15-2110566343728615537.jpg"
+          }
+        ]
+      },
+      {
+        "id": "6b0ed59ef6f1d8b2076bdcea",
+        "status": "scheduled",
+        "dueAt": "2026-12-03T03:00:00.000Z",
+        "text": "【既存機能メモ】\nアバター枠との相性、先に確認\n\nカスタムアバターの確認画面には、枠付きの見え方をプレビューする選択肢が案内されています。設定する前に表示を見直そう。\n出典：米公式10/19更新説明\nhttps://apps.apple.com/us/app/kingshot/id6739554056\n#キングショット #Kingshot",
+        "assets": [
+          {
+            "mimeType": "image/jpeg",
+            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/main/assets/kingshot/repertoire/previous-56.jpg"
+          }
+        ]
+      },
+      {
+        "id": "6b0ed5a2982df3dcd0762d98",
+        "status": "scheduled",
+        "dueAt": "2026-12-03T05:00:00.000Z",
+        "text": "【既存機能メモ】\n通知が多いと感じたら設定を確認\n\n同盟戦争にはイベント情報のリマインダーや戦闘通知を調整する機能が案内されています。必要な情報を受け取れる設定に整えよう。\n出典：米公式10/19更新説明\nhttps://apps.apple.com/us/app/kingshot/id6739554056\n#キングショット #Kingshot",
+        "assets": [
+          {
+            "mimeType": "image/jpeg",
+            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/main/assets/kingshot/from-x/34-2107969225016942807.jpg"
           }
         ]
       }
