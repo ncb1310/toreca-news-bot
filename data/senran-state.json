@@ -1585,9 +1585,19 @@
           }
         ]
       }
+    },
+    "2026-12-04-morning": {
+      "key": "2026-12-04-morning",
+      "kind": "morning",
+      "text": "おはようございます。\n始まりの朝は、白い頁に似ています。小さな楽しみをひとつ見つけられますように。\n\n#おはようございます #創作 #小説",
+      "image_url": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/main/assets/senran/scene-5/morning.jpg",
+      "status": "sending",
+      "attempt_date": "2026-12-04",
+      "attempted_at": "2026-12-02T11:04:33.868285+09:00",
+      "scheduled_at": "2026-12-04T08:00:00+09:00"
     }
   },
-  "last_checked_at": "2026-12-02T04:59:59.858084+09:00",
+  "last_checked_at": "2026-12-04T08:00:00+09:00",
   "last_reservation_check": {
     "checked_at": "2026-12-02T04:59:59.450914+09:00",
     "queued": 8,
