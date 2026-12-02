@@ -18561,12 +18561,48 @@
       "buffer_post_id": "6b1027a60601ddd966fed27e"
     }
   },
-  "last_checked_at": "2026-12-04T14:00:00+09:00",
+  "last_checked_at": "2026-12-02T23:14:00.225301+09:00",
   "last_reservation_check": {
-    "checked_at": "2026-12-02T17:26:00.180532+09:00",
+    "checked_at": "2026-12-02T23:13:45.087795+09:00",
     "queued": 8,
     "target": 8,
     "posts": [
+      {
+        "id": "6b0fd62b841a104dfb2f288c",
+        "text": "🃏 ベンチに誰を出しておく？🌱\n\nたねポケモンが手札に2枚。どちらを先にベンチへ出す？ 次の番に進化させたい子から考えると、選びやすいよ✨\n#トレカ #トレカ初心者\n参照先👇\nhttps://www.pokemon-card.com/howtoplay/",
+        "dueAt": "2026-12-04T01:00:00.000Z",
+        "status": "scheduled",
+        "assets": [
+          {
+            "mimeType": "image/png",
+            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/e53808bdbf2954f8d9d8de379b212d0e49ad0c72/assets/generated/311f54a924c3fc7f432aa2fd.png"
+          }
+        ]
+      },
+      {
+        "id": "6b0fd626e9d5f2ddc40b459b",
+        "text": "🃏 締切直前に見直す3点\n\n締切前は新しく応募するだけでなく、完了状況も確認。受付時間や条件の更新がないか公式案内を見直そう。\n#トレカ #トレカ初心者\n参照先👇\nhttps://www.c-labo.jp/blog/",
+        "dueAt": "2026-12-03T05:00:00.000Z",
+        "status": "scheduled",
+        "assets": [
+          {
+            "mimeType": "image/png",
+            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/2de98fabc0fa3140a0fa46e5526b41080d13e292/assets/generated/f2a2b02df4036fb3caae0e51.png"
+          }
+        ]
+      },
+      {
+        "id": "6b0fd61e1d00db06e027434f",
+        "text": "🃏 ワンピの商品選びは内容から\n\nブースターパックとスタートデッキは、商品ページの内容を見比べよう。遊びたい目的に合うか確認して選ぼう。\n#トレカ #ワンピースカード #トレカ初心者\n参照先👇\nhttps://www.onepiece-cardgame.com/products/",
+        "dueAt": "2026-12-03T03:00:00.000Z",
+        "status": "scheduled",
+        "assets": [
+          {
+            "mimeType": "image/png",
+            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/95c705527f0e0d97fe515ad6351eb3ce0cb3d152/assets/generated/2dd220ab086611a5b10946aa.png"
+          }
+        ]
+      },
       {
         "id": "6b0f7ccc667b9591ecff8f10",
         "text": "🃏 カードの使い方で迷ったら\n\n対戦中に迷った効果は、公式カード検索やQ&Aで確認しよう。別のカードの説明と混ぜないのがポイント。\n#トレカ #トレカ初心者\n参照先👇\nhttps://www.pokemon-card.com/card-search/",
@@ -18592,30 +18628,6 @@
         ]
       },
       {
-        "id": "6b0ed5b8f62d8528add83386",
-        "text": "🃏 販売情報は出典まで確認\n\nまとめ投稿は情報を探す入口。応募や購入の前には、出典の公式ページで最新条件を確認しよう。\n#トレカ #トレカ初心者\n参照先👇\nhttps://www.pokemon-card.com/info/",
-        "dueAt": "2026-12-02T11:00:00.000Z",
-        "status": "scheduled",
-        "assets": [
-          {
-            "mimeType": "image/png",
-            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/19d342199f1b7c3f0b7ab508333b44beb82365e3/assets/generated/c50db84aa88be1ff86656c85.png"
-          }
-        ]
-      },
-      {
-        "id": "6b0ed5b24968de5e5a53f5a4",
-        "text": "当たったー！🎉✨ スマホも持った📱 靴も履いた👟\n……お財布、まだキッチンにある👛💦\n\n店頭で受け取る日は、出発前に当選通知をもう一度💌\n受取期限と必要な持ち物をチェックしたら、今度こそ行ってきます！🃏\n#トレカ女子 #トレカ抽選",
-        "dueAt": "2026-12-02T09:00:00.000Z",
-        "status": "scheduled",
-        "assets": [
-          {
-            "mimeType": "image/jpeg",
-            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/5db836085a58a94b518eb17dbe276f1db4a75030/assets/toreca/lottery-receipt.jpg"
-          }
-        ]
-      },
-      {
         "id": "6b0e26523fa20eae53ca9c80",
         "text": "おはようございます☀️\\n最後まで手札に残して助かったカウンター、みんなは覚えてますか？🃏\\n#トレカ #トレカ女子",
         "dueAt": "2026-12-02T23:00:00.000Z",
@@ -18628,38 +18640,26 @@
         ]
       },
       {
-        "id": "6b0fd61e1d00db06e027434f",
+        "id": "6b1027a0baad57de51683f42",
         "status": "scheduled",
-        "dueAt": "2026-12-03T03:00:00.000Z",
-        "text": "🃏 ワンピの商品選びは内容から\n\nブースターパックとスタートデッキは、商品ページの内容を見比べよう。遊びたい目的に合うか確認して選ぼう。\n#トレカ #ワンピースカード #トレカ初心者\n参照先👇\nhttps://www.onepiece-cardgame.com/products/",
+        "dueAt": "2026-12-04T03:00:00.000Z",
+        "text": "🃏 にげる前に、カードの右下を見て👀\n\nバトル場を交代したいときは、今のポケモンの「にげる」と、次に出す子のワザをセットで確認。交代後まで想像すると迷いにくいよ。\n#トレカ #トレカ初心者\n参照先👇\nhttps://www.pokemon-card.com/howtoplay/",
         "assets": [
           {
             "mimeType": "image/png",
-            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/95c705527f0e0d97fe515ad6351eb3ce0cb3d152/assets/generated/2dd220ab086611a5b10946aa.png"
+            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/81aaaffa4f9f3333c33234765f84d4a4cd528253/assets/generated/18f700574f2241e7d7597992.png"
           }
         ]
       },
       {
-        "id": "6b0fd626e9d5f2ddc40b459b",
+        "id": "6b1027a60601ddd966fed27e",
         "status": "scheduled",
-        "dueAt": "2026-12-03T05:00:00.000Z",
-        "text": "🃏 締切直前に見直す3点\n\n締切前は新しく応募するだけでなく、完了状況も確認。受付時間や条件の更新がないか公式案内を見直そう。\n#トレカ #トレカ初心者\n参照先👇\nhttps://www.c-labo.jp/blog/",
+        "dueAt": "2026-12-04T05:00:00.000Z",
+        "text": "🃏 同じダメージでも結果が違う？🔍\n\nワザの数字を見て安心したら、相手のカードの下側もちらり。弱点と抵抗力を一緒に確かめるのが、対戦前の小さな習慣です✨\n#トレカ #トレカ初心者\n参照先👇\nhttps://www.pokemon-card.com/howtoplay/",
         "assets": [
           {
             "mimeType": "image/png",
-            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/2de98fabc0fa3140a0fa46e5526b41080d13e292/assets/generated/f2a2b02df4036fb3caae0e51.png"
-          }
-        ]
-      },
-      {
-        "id": "6b0fd62b841a104dfb2f288c",
-        "status": "scheduled",
-        "dueAt": "2026-12-04T01:00:00.000Z",
-        "text": "🃏 ベンチに誰を出しておく？🌱\n\nたねポケモンが手札に2枚。どちらを先にベンチへ出す？ 次の番に進化させたい子から考えると、選びやすいよ✨\n#トレカ #トレカ初心者\n参照先👇\nhttps://www.pokemon-card.com/howtoplay/",
-        "assets": [
-          {
-            "mimeType": "image/png",
-            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/e53808bdbf2954f8d9d8de379b212d0e49ad0c72/assets/generated/311f54a924c3fc7f432aa2fd.png"
+            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/cd70480c87860d8acff3fb9f5960db73bb321d69/assets/generated/eae875db5607782d5e2a6cd0.png"
           }
         ]
       }
