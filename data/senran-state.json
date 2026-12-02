@@ -1637,10 +1637,23 @@
       "kind": "evening",
       "text": "こんばんは。\n言葉にならなかった気持ちも、今夜はそっと栞に挟んで。穏やかな時間を過ごせますように。\n\n#こんばんは #創作 #小説",
       "image_url": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/main/assets/senran/scene-6/evening.jpg",
-      "status": "sending",
+      "status": "accepted",
       "attempt_date": "2026-12-04",
       "attempted_at": "2026-12-02T23:13:32.375659+09:00",
-      "scheduled_at": "2026-12-04T18:00:00+09:00"
+      "scheduled_at": "2026-12-04T18:00:00+09:00",
+      "post_id": "6b102790f0480a8d700a893f",
+      "publication_result": {
+        "id": "6b102790f0480a8d700a893f",
+        "status": "scheduled",
+        "dueAt": "2026-12-04T09:00:00.000Z",
+        "text": "こんばんは。\n言葉にならなかった気持ちも、今夜はそっと栞に挟んで。穏やかな時間を過ごせますように。\n\n#こんばんは #創作 #小説",
+        "assets": [
+          {
+            "mimeType": "image/jpeg",
+            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/main/assets/senran/scene-6/evening.jpg"
+          }
+        ]
+      }
     }
   },
   "last_checked_at": "2026-12-04T18:00:00+09:00",
