@@ -18354,7 +18354,7 @@
       "key": "guide-3168e560bb4cf41ae9acfdf70174c766288a1549320370b03d368edef32f44f6",
       "guide_id": "poke-effects",
       "kind": "guide",
-      "status": "sending",
+      "status": "accepted",
       "source": "guide",
       "title": "カードの使い方で迷ったら",
       "bullets": [
@@ -18369,7 +18369,21 @@
       "text": "🃏 カードの使い方で迷ったら\n\n対戦中に迷った効果は、公式カード検索やQ&Aで確認しよう。別のカードの説明と混ぜないのがポイント。\n#トレカ #トレカ初心者\n参照先👇\nhttps://www.pokemon-card.com/card-search/",
       "attempt_date": "2026-12-03",
       "attempted_at": "2026-12-02T11:04:50.118059+09:00",
-      "scheduled_at": "2026-12-03T10:00:00+09:00"
+      "scheduled_at": "2026-12-03T10:00:00+09:00",
+      "post_id": "6b0f7ccc667b9591ecff8f10",
+      "publication_result": {
+        "id": "6b0f7ccc667b9591ecff8f10",
+        "status": "scheduled",
+        "dueAt": "2026-12-03T01:00:00.000Z",
+        "text": "🃏 カードの使い方で迷ったら\n\n対戦中に迷った効果は、公式カード検索やQ&Aで確認しよう。別のカードの説明と混ぜないのがポイント。\n#トレカ #トレカ初心者\n参照先👇\nhttps://www.pokemon-card.com/card-search/",
+        "assets": [
+          {
+            "mimeType": "image/png",
+            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/8f320b8c04b0bbf47479fdb2c68698fe561c1d05/assets/generated/fb38a63ca517517960c62f8a.png"
+          }
+        ]
+      },
+      "buffer_post_id": "6b0f7ccc667b9591ecff8f10"
     }
   },
   "last_checked_at": "2026-12-03T10:00:00+09:00",
