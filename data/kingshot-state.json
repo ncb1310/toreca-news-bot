@@ -1298,9 +1298,9 @@
       "post_id": "6b0e264980dc8b4d7f38533a",
       "publication_result": {
         "id": "6b0e264980dc8b4d7f38533a",
-        "status": "scheduled",
-        "dueAt": "2026-12-01T23:00:00.000Z",
-        "text": "おはようございます！☀️\n今日もキングショットを楽しんでいきましょう。\n育成も攻略も、自分のペースで。仲間との一日が良い時間になりますように⚔️\n#キングショット #Kingshot",
+        "status": "error",
+        "sentAt": null,
+        "externalLink": null,
         "assets": [
           {
             "mimeType": "image/jpeg",
@@ -1322,9 +1322,9 @@
       "post_id": "6b0e264c7378ab8d1908c106",
       "publication_result": {
         "id": "6b0e264c7378ab8d1908c106",
-        "status": "scheduled",
-        "dueAt": "2026-12-02T01:00:00.000Z",
-        "text": "【既存機能メモ】\n釣り大会のミッションも忘れずに🎣\n\nシーズンミッションで得られる釣りポイントと、島の装飾品の交換をチェック。開催中の条件・交換内容はゲーム内が基準です。\n出典：米公式10/19更新説明\nhttps://apps.apple.com/us/app/kingshot/id6739554056\n#キングショット #Kingshot",
+        "status": "error",
+        "sentAt": null,
+        "externalLink": null,
         "assets": [
           {
             "mimeType": "image/jpeg",
