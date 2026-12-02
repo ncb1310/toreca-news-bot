@@ -18174,9 +18174,9 @@
       "post_id": "6b0e853c5d3b24462332905f",
       "publication_result": {
         "id": "6b0e853c5d3b24462332905f",
-        "status": "scheduled",
-        "dueAt": "2026-12-02T03:00:00.000Z",
-        "text": "🃏 リーダーからデッキを考える\n\nワンピカードは、リーダーを決めてからカードを探すと整理しやすい。構築の細かな条件は公式ルールへ。\n#トレカ #ワンピースカード #トレカ初心者\n参照先👇\nhttps://www.onepiece-cardgame.com/rules/",
+        "status": "error",
+        "sentAt": null,
+        "externalLink": null,
         "assets": [
           {
             "mimeType": "image/png",
@@ -18209,9 +18209,9 @@
       "post_id": "6b0e85435d3b24462332926d",
       "publication_result": {
         "id": "6b0e85435d3b24462332926d",
-        "status": "scheduled",
-        "dueAt": "2026-12-02T05:00:00.000Z",
-        "text": "🃏 同名カードは番号も見よう\n\nワンピカードを探すときは、名前とカード番号をセットで。似た見た目や同じキャラクターでも、内容を確認しよう。\n#トレカ #ワンピースカード #トレカ初心者\n参照先👇\nhttps://www.onepiece-cardgame.com/cardlist/",
+        "status": "error",
+        "sentAt": null,
+        "externalLink": null,
         "assets": [
           {
             "mimeType": "image/png",
@@ -18244,9 +18244,9 @@
       "post_id": "6b0ed5abf6f1d8b2076be262",
       "publication_result": {
         "id": "6b0ed5abf6f1d8b2076be262",
-        "status": "scheduled",
-        "dueAt": "2026-12-02T07:00:00.000Z",
-        "text": "🃏 ワンピカードを始める前に\n\n最初から全部覚えなくても大丈夫。公式のルールページを開きながら、ひとつずつ準備していこう。\n#トレカ #ワンピースカード #トレカ初心者\n参照先👇\nhttps://www.onepiece-cardgame.com/rules/",
+        "status": "error",
+        "sentAt": null,
+        "externalLink": null,
         "assets": [
           {
             "mimeType": "image/png",
