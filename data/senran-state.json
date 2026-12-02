@@ -1437,9 +1437,9 @@
       "post_id": "6b0d27c2ccd886702870471e",
       "publication_result": {
         "id": "6b0d27c2ccd886702870471e",
-        "status": "scheduled",
-        "dueAt": "2026-12-02T03:00:00.000Z",
-        "text": "こんにちは。\n忙しい時間の合間にも、心に余白を少しだけ。物語をめくるように、ゆっくり息をついていきましょう。\n\n#こんにちは #創作 #小説",
+        "status": "sent",
+        "sentAt": "2026-12-02T03:01:46.805Z",
+        "externalLink": "https://x.com/2098199506550718464/status/2127961393949294888",
         "assets": [
           {
             "mimeType": "image/jpeg",
