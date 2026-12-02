@@ -18524,9 +18524,30 @@
         ]
       },
       "buffer_post_id": "6b1027a0baad57de51683f42"
+    },
+    "guide-d37ecf067e4cf0690b7e8176e0de60211845257af0543fdec1344547d2ec0419": {
+      "key": "guide-d37ecf067e4cf0690b7e8176e0de60211845257af0543fdec1344547d2ec0419",
+      "guide_id": "poke-weakness",
+      "kind": "guide",
+      "status": "sending",
+      "source": "guide",
+      "title": "同じダメージでも結果が違う？🔍",
+      "bullets": [
+        "ワザのダメージ",
+        "相手の弱点",
+        "相手の抵抗力"
+      ],
+      "body": "ワザの数字を見て安心したら、相手のカードの下側もちらり。弱点と抵抗力を一緒に確かめるのが、対戦前の小さな習慣です✨",
+      "url": "https://www.pokemon-card.com/howtoplay/",
+      "published": "2026-12-04",
+      "image_url": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/cd70480c87860d8acff3fb9f5960db73bb321d69/assets/generated/eae875db5607782d5e2a6cd0.png",
+      "text": "🃏 同じダメージでも結果が違う？🔍\n\nワザの数字を見て安心したら、相手のカードの下側もちらり。弱点と抵抗力を一緒に確かめるのが、対戦前の小さな習慣です✨\n#トレカ #トレカ初心者\n参照先👇\nhttps://www.pokemon-card.com/howtoplay/",
+      "attempt_date": "2026-12-04",
+      "attempted_at": "2026-12-02T23:13:45.087795+09:00",
+      "scheduled_at": "2026-12-04T14:00:00+09:00"
     }
   },
-  "last_checked_at": "2026-12-04T12:00:00+09:00",
+  "last_checked_at": "2026-12-04T14:00:00+09:00",
   "last_reservation_check": {
     "checked_at": "2026-12-02T17:26:00.180532+09:00",
     "queued": 8,
