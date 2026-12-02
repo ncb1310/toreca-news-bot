@@ -1608,9 +1608,19 @@
           }
         ]
       }
+    },
+    "2026-12-04-noon": {
+      "key": "2026-12-04-noon",
+      "kind": "noon",
+      "text": "こんにちは。\n頁を閉じたあとにも残る景色。そんな物語の余韻を、午後のひと休みに。\n\n#こんにちは #創作 #小説",
+      "image_url": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/main/assets/senran/scene-6/noon.jpg",
+      "status": "sending",
+      "attempt_date": "2026-12-04",
+      "attempted_at": "2026-12-02T17:25:46.645206+09:00",
+      "scheduled_at": "2026-12-04T12:00:00+09:00"
     }
   },
-  "last_checked_at": "2026-12-02T11:04:39.178088+09:00",
+  "last_checked_at": "2026-12-04T12:00:00+09:00",
   "last_reservation_check": {
     "checked_at": "2026-12-02T11:04:33.868285+09:00",
     "queued": 8,
