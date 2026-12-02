@@ -18561,12 +18561,36 @@
       "buffer_post_id": "6b1027a60601ddd966fed27e"
     }
   },
-  "last_checked_at": "2026-12-02T23:14:00.225301+09:00",
+  "last_checked_at": "2026-12-03T04:57:07.403558+09:00",
   "last_reservation_check": {
-    "checked_at": "2026-12-02T23:13:45.087795+09:00",
+    "checked_at": "2026-12-03T04:57:07.257616+09:00",
     "queued": 8,
     "target": 8,
     "posts": [
+      {
+        "id": "6b1027a60601ddd966fed27e",
+        "text": "🃏 同じダメージでも結果が違う？🔍\n\nワザの数字を見て安心したら、相手のカードの下側もちらり。弱点と抵抗力を一緒に確かめるのが、対戦前の小さな習慣です✨\n#トレカ #トレカ初心者\n参照先👇\nhttps://www.pokemon-card.com/howtoplay/",
+        "dueAt": "2026-12-04T05:00:00.000Z",
+        "status": "scheduled",
+        "assets": [
+          {
+            "mimeType": "image/png",
+            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/cd70480c87860d8acff3fb9f5960db73bb321d69/assets/generated/eae875db5607782d5e2a6cd0.png"
+          }
+        ]
+      },
+      {
+        "id": "6b1027a0baad57de51683f42",
+        "text": "🃏 にげる前に、カードの右下を見て👀\n\nバトル場を交代したいときは、今のポケモンの「にげる」と、次に出す子のワザをセットで確認。交代後まで想像すると迷いにくいよ。\n#トレカ #トレカ初心者\n参照先👇\nhttps://www.pokemon-card.com/howtoplay/",
+        "dueAt": "2026-12-04T03:00:00.000Z",
+        "status": "scheduled",
+        "assets": [
+          {
+            "mimeType": "image/png",
+            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/81aaaffa4f9f3333c33234765f84d4a4cd528253/assets/generated/18f700574f2241e7d7597992.png"
+          }
+        ]
+      },
       {
         "id": "6b0fd62b841a104dfb2f288c",
         "text": "🃏 ベンチに誰を出しておく？🌱\n\nたねポケモンが手札に2枚。どちらを先にベンチへ出す？ 次の番に進化させたい子から考えると、選びやすいよ✨\n#トレカ #トレカ初心者\n参照先👇\nhttps://www.pokemon-card.com/howtoplay/",
@@ -18636,30 +18660,6 @@
           {
             "mimeType": "image/png",
             "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/a9029d3a9fdf782f2a3efb6cd070fb00732eb274/assets/generated/da836cf9feb8dcd3394b2beb.png"
-          }
-        ]
-      },
-      {
-        "id": "6b1027a0baad57de51683f42",
-        "status": "scheduled",
-        "dueAt": "2026-12-04T03:00:00.000Z",
-        "text": "🃏 にげる前に、カードの右下を見て👀\n\nバトル場を交代したいときは、今のポケモンの「にげる」と、次に出す子のワザをセットで確認。交代後まで想像すると迷いにくいよ。\n#トレカ #トレカ初心者\n参照先👇\nhttps://www.pokemon-card.com/howtoplay/",
-        "assets": [
-          {
-            "mimeType": "image/png",
-            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/81aaaffa4f9f3333c33234765f84d4a4cd528253/assets/generated/18f700574f2241e7d7597992.png"
-          }
-        ]
-      },
-      {
-        "id": "6b1027a60601ddd966fed27e",
-        "status": "scheduled",
-        "dueAt": "2026-12-04T05:00:00.000Z",
-        "text": "🃏 同じダメージでも結果が違う？🔍\n\nワザの数字を見て安心したら、相手のカードの下側もちらり。弱点と抵抗力を一緒に確かめるのが、対戦前の小さな習慣です✨\n#トレカ #トレカ初心者\n参照先👇\nhttps://www.pokemon-card.com/howtoplay/",
-        "assets": [
-          {
-            "mimeType": "image/png",
-            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/cd70480c87860d8acff3fb9f5960db73bb321d69/assets/generated/eae875db5607782d5e2a6cd0.png"
           }
         ]
       }
