@@ -1633,12 +1633,24 @@
       }
     }
   },
-  "last_checked_at": "2026-12-04T12:00:00+09:00",
+  "last_checked_at": "2026-12-02T17:25:51.246547+09:00",
   "last_reservation_check": {
-    "checked_at": "2026-12-02T11:04:33.868285+09:00",
+    "checked_at": "2026-12-02T17:25:46.645206+09:00",
     "queued": 8,
     "target": 8,
     "posts": [
+      {
+        "id": "6b0f7cb5a547c92df8318216",
+        "text": "おはようございます。\n始まりの朝は、白い頁に似ています。小さな楽しみをひとつ見つけられますように。\n\n#おはようございます #創作 #小説",
+        "dueAt": "2026-12-03T23:00:00.000Z",
+        "status": "scheduled",
+        "assets": [
+          {
+            "mimeType": "image/jpeg",
+            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/main/assets/senran/scene-5/morning.jpg"
+          }
+        ]
+      },
       {
         "id": "6b0ed591f6f1d8b2076bd54b",
         "text": "おやすみなさい。\n心に残った言葉を、そっと枕元へ。今日を歩いたあなたに、やさしい休息が訪れますように。\n\n#おやすみなさい #創作 #小説",
@@ -1712,26 +1724,14 @@
         ]
       },
       {
-        "id": "6b0d27c2ccd886702870471e",
-        "text": "こんにちは。\n忙しい時間の合間にも、心に余白を少しだけ。物語をめくるように、ゆっくり息をついていきましょう。\n\n#こんにちは #創作 #小説",
-        "dueAt": "2026-12-02T03:00:00.000Z",
+        "id": "6b0fd60ef9cba2d54a8bc666",
         "status": "scheduled",
+        "dueAt": "2026-12-04T03:00:00.000Z",
+        "text": "こんにちは。\n頁を閉じたあとにも残る景色。そんな物語の余韻を、午後のひと休みに。\n\n#こんにちは #創作 #小説",
         "assets": [
           {
             "mimeType": "image/jpeg",
-            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/main/assets/senran/scene-4/noon.jpg"
-          }
-        ]
-      },
-      {
-        "id": "6b0f7cb5a547c92df8318216",
-        "status": "scheduled",
-        "dueAt": "2026-12-03T23:00:00.000Z",
-        "text": "おはようございます。\n始まりの朝は、白い頁に似ています。小さな楽しみをひとつ見つけられますように。\n\n#おはようございます #創作 #小説",
-        "assets": [
-          {
-            "mimeType": "image/jpeg",
-            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/main/assets/senran/scene-5/morning.jpg"
+            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/main/assets/senran/scene-6/noon.jpg"
           }
         ]
       }
