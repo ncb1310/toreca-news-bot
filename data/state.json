@@ -18325,9 +18325,19 @@
         ]
       },
       "buffer_post_id": "6b0ed5b8f62d8528add83386"
+    },
+    "toreca-morning-2026-12-04": {
+      "key": "toreca-morning-2026-12-04",
+      "kind": "morning",
+      "image_url": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/87a29f259dbbf40e8bca4cd7c52793febaaf5ce3/assets/generated/4d814e22e6cf084650c1280f.png",
+      "text": "おはようございます☀️\\n最初のベンチにどの子を出すか。対戦はあの瞬間から楽しいですよね🌱\\n#トレカ #トレカ女子",
+      "status": "sending",
+      "attempt_date": "2026-12-04",
+      "attempted_at": "2026-12-02T11:04:50.118059+09:00",
+      "scheduled_at": "2026-12-04T08:00:00+09:00"
     }
   },
-  "last_checked_at": "2026-12-02T05:00:04.445452+09:00",
+  "last_checked_at": "2026-12-04T08:00:00+09:00",
   "last_reservation_check": {
     "checked_at": "2026-12-02T05:00:03.452364+09:00",
     "queued": 8,
