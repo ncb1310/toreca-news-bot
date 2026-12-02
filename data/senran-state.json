@@ -1460,9 +1460,9 @@
       "post_id": "6b0d78524c6b24fbb02c619d",
       "publication_result": {
         "id": "6b0d78524c6b24fbb02c619d",
-        "status": "scheduled",
-        "dueAt": "2026-12-02T09:00:00.000Z",
-        "text": "こんばんは。\n一日の終わりに、心をほどく時間を。今日という物語に、小さな安らぎが残りますように。\n\n#こんばんは #創作 #小説",
+        "status": "sent",
+        "sentAt": "2026-12-02T09:02:33.964Z",
+        "externalLink": "https://x.com/2098199506550718464/status/2128052188769370213",
         "assets": [
           {
             "mimeType": "image/jpeg",
@@ -1483,9 +1483,9 @@
       "post_id": "6b0d78554c6b24fbb02c632d",
       "publication_result": {
         "id": "6b0d78554c6b24fbb02c632d",
-        "status": "scheduled",
-        "dueAt": "2026-12-02T13:00:00.000Z",
-        "text": "おやすみなさい。\n今日の物語はいったんここまで。続きは、また明日のあなたの歩幅で。どうか穏やかな夢を。\n\n#おやすみなさい #創作 #小説",
+        "status": "sent",
+        "sentAt": "2026-12-02T13:03:55.325Z",
+        "externalLink": "https://x.com/2098199506550718464/status/2128112927790018827",
         "assets": [
           {
             "mimeType": "image/jpeg",
