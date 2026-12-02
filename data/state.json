@@ -18454,9 +18454,30 @@
         ]
       },
       "buffer_post_id": "6b0fd626e9d5f2ddc40b459b"
+    },
+    "guide-63801316d46253e4ba8dced787cea6a6428fed1c00dcae56e1643abc8d3c4595": {
+      "key": "guide-63801316d46253e4ba8dced787cea6a6428fed1c00dcae56e1643abc8d3c4595",
+      "guide_id": "poke-bench",
+      "kind": "guide",
+      "status": "sending",
+      "source": "guide",
+      "title": "ベンチに誰を出しておく？🌱",
+      "bullets": [
+        "次に育てたいポケモン",
+        "空いている場所",
+        "次の番の動き"
+      ],
+      "body": "たねポケモンが手札に2枚。どちらを先にベンチへ出す？ 次の番に進化させたい子から考えると、選びやすいよ✨",
+      "url": "https://www.pokemon-card.com/howtoplay/",
+      "published": "2026-12-04",
+      "image_url": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/e53808bdbf2954f8d9d8de379b212d0e49ad0c72/assets/generated/311f54a924c3fc7f432aa2fd.png",
+      "text": "🃏 ベンチに誰を出しておく？🌱\n\nたねポケモンが手札に2枚。どちらを先にベンチへ出す？ 次の番に進化させたい子から考えると、選びやすいよ✨\n#トレカ #トレカ初心者\n参照先👇\nhttps://www.pokemon-card.com/howtoplay/",
+      "attempt_date": "2026-12-04",
+      "attempted_at": "2026-12-02T17:26:00.180532+09:00",
+      "scheduled_at": "2026-12-04T10:00:00+09:00"
     }
   },
-  "last_checked_at": "2026-12-03T14:00:00+09:00",
+  "last_checked_at": "2026-12-04T10:00:00+09:00",
   "last_reservation_check": {
     "checked_at": "2026-12-02T11:04:50.118059+09:00",
     "queued": 8,
