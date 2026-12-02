@@ -1542,7 +1542,7 @@
     ],
     "publisher": []
   },
-  "last_checked_at": "2026-12-03T18:00:00+09:00",
+  "last_checked_at": "2026-12-02T11:04:48.804942+09:00",
   "source_errors": {},
   "image_errors": {
     "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/main/assets/kingshot/repertoire/previous-66.jpg": {
@@ -1551,7 +1551,7 @@
     }
   },
   "last_reservation_check": {
-    "checked_at": "2026-12-02T05:00:01.427426+09:00",
+    "checked_at": "2026-12-02T11:04:40.510860+09:00",
     "queued": 8,
     "target": 8,
     "posts": [
@@ -1628,26 +1628,26 @@
         ]
       },
       {
-        "id": "6b0e264c7378ab8d1908c106",
-        "text": "【既存機能メモ】\n釣り大会のミッションも忘れずに🎣\n\nシーズンミッションで得られる釣りポイントと、島の装飾品の交換をチェック。開催中の条件・交換内容はゲーム内が基準です。\n出典：米公式10/19更新説明\nhttps://apps.apple.com/us/app/kingshot/id6739554056\n#キングショット #Kingshot",
-        "dueAt": "2026-12-02T01:00:00.000Z",
+        "id": "6b0f7cbb4d8d8b8a73550ef3",
         "status": "scheduled",
+        "dueAt": "2026-12-03T07:00:00.000Z",
+        "text": "【既存機能メモ】\n島の装飾品、育成状況を見分けよう🏝️\n\n米公式の更新説明では、最大まで育てた装飾品にMax表示が付く改善が案内されています。交換・育成前の見直しに使いたい機能です。\n出典：米公式10/19更新説明\nhttps://apps.apple.com/us/app/kingshot/id6739554056\n#キングショット #Kingshot",
         "assets": [
           {
             "mimeType": "image/jpeg",
-            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/main/assets/kingshot/from-x/36-2107718817149587623.jpg"
+            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/main/assets/kingshot/repertoire/previous-59.jpg"
           }
         ]
       },
       {
-        "id": "6b0e264980dc8b4d7f38533a",
-        "text": "おはようございます！☀️\n今日もキングショットを楽しんでいきましょう。\n育成も攻略も、自分のペースで。仲間との一日が良い時間になりますように⚔️\n#キングショット #Kingshot",
-        "dueAt": "2026-12-01T23:00:00.000Z",
+        "id": "6b0f7cbf5cc14d2c86b7669c",
         "status": "scheduled",
+        "dueAt": "2026-12-03T09:00:00.000Z",
+        "text": "【既存機能メモ】\nログイン日数の表示も切り替えられる\n\nVIPページでは連続ログイン日数と累計ログイン日数を切り替えて確認できると案内されています。表示の意味を取り違えないよう確認を。\n出典：米公式10/19更新説明\nhttps://apps.apple.com/us/app/kingshot/id6739554056\n#キングショット #Kingshot",
         "assets": [
           {
             "mimeType": "image/jpeg",
-            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/main/assets/kingshot/references/IMG_2759.jpeg"
+            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/main/assets/kingshot/repertoire/previous-66.jpg"
           }
         ]
       }
