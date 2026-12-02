@@ -18494,7 +18494,7 @@
       "key": "guide-6b621618e22e31b6517272ded89d11df382e5df6f2f00cbb48b0d5fb1db7ac72",
       "guide_id": "poke-retreat",
       "kind": "guide",
-      "status": "sending",
+      "status": "accepted",
       "source": "guide",
       "title": "にげる前に、カードの右下を見て👀",
       "bullets": [
@@ -18509,7 +18509,21 @@
       "text": "🃏 にげる前に、カードの右下を見て👀\n\nバトル場を交代したいときは、今のポケモンの「にげる」と、次に出す子のワザをセットで確認。交代後まで想像すると迷いにくいよ。\n#トレカ #トレカ初心者\n参照先👇\nhttps://www.pokemon-card.com/howtoplay/",
       "attempt_date": "2026-12-04",
       "attempted_at": "2026-12-02T23:13:45.087795+09:00",
-      "scheduled_at": "2026-12-04T12:00:00+09:00"
+      "scheduled_at": "2026-12-04T12:00:00+09:00",
+      "post_id": "6b1027a0baad57de51683f42",
+      "publication_result": {
+        "id": "6b1027a0baad57de51683f42",
+        "status": "scheduled",
+        "dueAt": "2026-12-04T03:00:00.000Z",
+        "text": "🃏 にげる前に、カードの右下を見て👀\n\nバトル場を交代したいときは、今のポケモンの「にげる」と、次に出す子のワザをセットで確認。交代後まで想像すると迷いにくいよ。\n#トレカ #トレカ初心者\n参照先👇\nhttps://www.pokemon-card.com/howtoplay/",
+        "assets": [
+          {
+            "mimeType": "image/png",
+            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/81aaaffa4f9f3333c33234765f84d4a4cd528253/assets/generated/18f700574f2241e7d7597992.png"
+          }
+        ]
+      },
+      "buffer_post_id": "6b1027a0baad57de51683f42"
     }
   },
   "last_checked_at": "2026-12-04T12:00:00+09:00",
