@@ -17940,9 +17940,9 @@
       "post_id": "6b0cce8efdca5b48941f431d",
       "publication_result": {
         "id": "6b0cce8efdca5b48941f431d",
-        "status": "scheduled",
-        "dueAt": "2026-12-01T23:00:00.000Z",
-        "text": "おはようございます☀️\\n気になる抽選は、締切と当選発表をセットでメモ。朝のうちに見ると安心です🗓️\\n#トレカ #トレカ女子",
+        "status": "error",
+        "sentAt": null,
+        "externalLink": null,
         "assets": [
           {
             "mimeType": "image/png",
@@ -18139,9 +18139,9 @@
       "post_id": "6b0e8536b3cdac8b14d0ff37",
       "publication_result": {
         "id": "6b0e8536b3cdac8b14d0ff37",
-        "status": "scheduled",
-        "dueAt": "2026-12-02T01:00:00.000Z",
-        "text": "🃏 ワンピカードのデッキ準備\n\nONE PIECEカードゲームの基本の準備。リーダー・デッキ・ドン!!カードを分けて数えると確認しやすいよ。\n#トレカ #ワンピースカード #トレカ初心者\n参照先👇\nhttps://www.onepiece-cardgame.com/rules/",
+        "status": "error",
+        "sentAt": null,
+        "externalLink": null,
         "assets": [
           {
             "mimeType": "image/png",
