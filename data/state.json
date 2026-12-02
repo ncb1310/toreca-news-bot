@@ -18389,7 +18389,7 @@
       "key": "guide-7c8c7b97c8ba6210bb5e66ee8020c8f1e8674e36611383780b0bdded0ebc1876",
       "guide_id": "one-products",
       "kind": "guide",
-      "status": "sending",
+      "status": "accepted",
       "source": "guide",
       "title": "ワンピの商品選びは内容から",
       "bullets": [
@@ -18404,7 +18404,21 @@
       "text": "🃏 ワンピの商品選びは内容から\n\nブースターパックとスタートデッキは、商品ページの内容を見比べよう。遊びたい目的に合うか確認して選ぼう。\n#トレカ #ワンピースカード #トレカ初心者\n参照先👇\nhttps://www.onepiece-cardgame.com/products/",
       "attempt_date": "2026-12-03",
       "attempted_at": "2026-12-02T17:26:00.180532+09:00",
-      "scheduled_at": "2026-12-03T12:00:00+09:00"
+      "scheduled_at": "2026-12-03T12:00:00+09:00",
+      "post_id": "6b0fd61e1d00db06e027434f",
+      "publication_result": {
+        "id": "6b0fd61e1d00db06e027434f",
+        "status": "scheduled",
+        "dueAt": "2026-12-03T03:00:00.000Z",
+        "text": "🃏 ワンピの商品選びは内容から\n\nブースターパックとスタートデッキは、商品ページの内容を見比べよう。遊びたい目的に合うか確認して選ぼう。\n#トレカ #ワンピースカード #トレカ初心者\n参照先👇\nhttps://www.onepiece-cardgame.com/products/",
+        "assets": [
+          {
+            "mimeType": "image/png",
+            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/95c705527f0e0d97fe515ad6351eb3ce0cb3d152/assets/generated/2dd220ab086611a5b10946aa.png"
+          }
+        ]
+      },
+      "buffer_post_id": "6b0fd61e1d00db06e027434f"
     }
   },
   "last_checked_at": "2026-12-03T12:00:00+09:00",
