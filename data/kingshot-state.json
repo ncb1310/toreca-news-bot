@@ -1589,7 +1589,7 @@
     ],
     "publisher": []
   },
-  "last_checked_at": "2026-12-03T22:00:00+09:00",
+  "last_checked_at": "2026-12-02T17:25:59.094907+09:00",
   "source_errors": {},
   "image_errors": {
     "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/main/assets/kingshot/repertoire/previous-66.jpg": {
@@ -1598,10 +1598,34 @@
     }
   },
   "last_reservation_check": {
-    "checked_at": "2026-12-02T11:04:40.510860+09:00",
+    "checked_at": "2026-12-02T17:25:52.394706+09:00",
     "queued": 8,
     "target": 8,
     "posts": [
+      {
+        "id": "6b0f7cbf5cc14d2c86b7669c",
+        "text": "【既存機能メモ】\nログイン日数の表示も切り替えられる\n\nVIPページでは連続ログイン日数と累計ログイン日数を切り替えて確認できると案内されています。表示の意味を取り違えないよう確認を。\n出典：米公式10/19更新説明\nhttps://apps.apple.com/us/app/kingshot/id6739554056\n#キングショット #Kingshot",
+        "dueAt": "2026-12-03T09:00:00.000Z",
+        "status": "scheduled",
+        "assets": [
+          {
+            "mimeType": "image/jpeg",
+            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/main/assets/kingshot/repertoire/previous-66.jpg"
+          }
+        ]
+      },
+      {
+        "id": "6b0f7cbb4d8d8b8a73550ef3",
+        "text": "【既存機能メモ】\n島の装飾品、育成状況を見分けよう🏝️\n\n米公式の更新説明では、最大まで育てた装飾品にMax表示が付く改善が案内されています。交換・育成前の見直しに使いたい機能です。\n出典：米公式10/19更新説明\nhttps://apps.apple.com/us/app/kingshot/id6739554056\n#キングショット #Kingshot",
+        "dueAt": "2026-12-03T07:00:00.000Z",
+        "status": "scheduled",
+        "assets": [
+          {
+            "mimeType": "image/jpeg",
+            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/main/assets/kingshot/repertoire/previous-59.jpg"
+          }
+        ]
+      },
       {
         "id": "6b0ed5a2982df3dcd0762d98",
         "text": "【既存機能メモ】\n通知が多いと感じたら設定を確認\n\n同盟戦争にはイベント情報のリマインダーや戦闘通知を調整する機能が案内されています。必要な情報を受け取れる設定に整えよう。\n出典：米公式10/19更新説明\nhttps://apps.apple.com/us/app/kingshot/id6739554056\n#キングショット #Kingshot",
@@ -1651,50 +1675,26 @@
         ]
       },
       {
-        "id": "6b0e852c7628ef4d32805c4e",
-        "text": "【既存機能メモ】\n島の育成が進んだら確認したいこと🏝️\n\n生命の泉を最大まで育てると、島の探索で新しいミッションが解放されると米公式が案内しています。達成後のミッション欄も見ておこう。\n出典：米公式10/19更新説明\nhttps://apps.apple.com/us/app/kingshot/id6739554056\n#キングショット #Kingshot",
-        "dueAt": "2026-12-02T05:00:00.000Z",
+        "id": "6b0fd613e9d5f2ddc40b3fa1",
         "status": "scheduled",
+        "dueAt": "2026-12-03T11:00:00.000Z",
+        "text": "【既存機能メモ】\n王城戦の状況確認に使える表示🏰\n\n米公式の更新説明には、砲塔の詳細画面に同盟の占領時間ランキングを表示する項目が追加されたとあります。実際の画面で確認してみよう。\n出典：米公式10/19更新説明\nhttps://apps.apple.com/us/app/kingshot/id6739554056\n#キングショット #Kingshot",
         "assets": [
           {
             "mimeType": "image/jpeg",
-            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/main/assets/kingshot/from-x/23-2108974591993692602.jpg"
+            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/main/assets/kingshot/repertoire/previous-21.jpg"
           }
         ]
       },
       {
-        "id": "6b0e8529b3cdac8b14d0fc03",
-        "text": "【既存機能メモ】\nアバターを高解像度で表示したいとき\n\n米公式の更新説明では、機能を有効にするため画像を再アップロードする必要があると案内されています。表示されないときの確認ポイントに。\n出典：米公式10/19更新説明\nhttps://apps.apple.com/us/app/kingshot/id6739554056\n#キングショット #Kingshot",
-        "dueAt": "2026-12-02T03:00:00.000Z",
+        "id": "6b0fd6151d00db06e0273dcc",
         "status": "scheduled",
+        "dueAt": "2026-12-03T13:00:00.000Z",
+        "text": "今日もおつかれさまでした🌙\nキングショットも、休む時間を大切に。\n仲間との続きは、また明日。おやすみなさい。\n#キングショット #Kingshot",
         "assets": [
           {
             "mimeType": "image/jpeg",
-            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/main/assets/kingshot/from-x/33-2108014518534348828.jpg"
-          }
-        ]
-      },
-      {
-        "id": "6b0f7cbb4d8d8b8a73550ef3",
-        "status": "scheduled",
-        "dueAt": "2026-12-03T07:00:00.000Z",
-        "text": "【既存機能メモ】\n島の装飾品、育成状況を見分けよう🏝️\n\n米公式の更新説明では、最大まで育てた装飾品にMax表示が付く改善が案内されています。交換・育成前の見直しに使いたい機能です。\n出典：米公式10/19更新説明\nhttps://apps.apple.com/us/app/kingshot/id6739554056\n#キングショット #Kingshot",
-        "assets": [
-          {
-            "mimeType": "image/jpeg",
-            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/main/assets/kingshot/repertoire/previous-59.jpg"
-          }
-        ]
-      },
-      {
-        "id": "6b0f7cbf5cc14d2c86b7669c",
-        "status": "scheduled",
-        "dueAt": "2026-12-03T09:00:00.000Z",
-        "text": "【既存機能メモ】\nログイン日数の表示も切り替えられる\n\nVIPページでは連続ログイン日数と累計ログイン日数を切り替えて確認できると案内されています。表示の意味を取り違えないよう確認を。\n出典：米公式10/19更新説明\nhttps://apps.apple.com/us/app/kingshot/id6739554056\n#キングショット #Kingshot",
-        "assets": [
-          {
-            "mimeType": "image/jpeg",
-            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/main/assets/kingshot/repertoire/previous-66.jpg"
+            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/main/assets/kingshot/from-x/31-2108221095975453034.jpg"
           }
         ]
       }
