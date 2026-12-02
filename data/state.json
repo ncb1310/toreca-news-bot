@@ -18424,7 +18424,7 @@
       "key": "guide-1c7a9b5df1bf02d6a1fecaa23abdbdbe97488b5bc8e7d68b183b1144e3f8f8f2",
       "guide_id": "lottery-last-check",
       "kind": "guide",
-      "status": "sending",
+      "status": "accepted",
       "source": "guide",
       "title": "締切直前に見直す3点",
       "bullets": [
@@ -18439,7 +18439,21 @@
       "text": "🃏 締切直前に見直す3点\n\n締切前は新しく応募するだけでなく、完了状況も確認。受付時間や条件の更新がないか公式案内を見直そう。\n#トレカ #トレカ初心者\n参照先👇\nhttps://www.c-labo.jp/blog/",
       "attempt_date": "2026-12-03",
       "attempted_at": "2026-12-02T17:26:00.180532+09:00",
-      "scheduled_at": "2026-12-03T14:00:00+09:00"
+      "scheduled_at": "2026-12-03T14:00:00+09:00",
+      "post_id": "6b0fd626e9d5f2ddc40b459b",
+      "publication_result": {
+        "id": "6b0fd626e9d5f2ddc40b459b",
+        "status": "scheduled",
+        "dueAt": "2026-12-03T05:00:00.000Z",
+        "text": "🃏 締切直前に見直す3点\n\n締切前は新しく応募するだけでなく、完了状況も確認。受付時間や条件の更新がないか公式案内を見直そう。\n#トレカ #トレカ初心者\n参照先👇\nhttps://www.c-labo.jp/blog/",
+        "assets": [
+          {
+            "mimeType": "image/png",
+            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/2de98fabc0fa3140a0fa46e5526b41080d13e292/assets/generated/f2a2b02df4036fb3caae0e51.png"
+          }
+        ]
+      },
+      "buffer_post_id": "6b0fd626e9d5f2ddc40b459b"
     }
   },
   "last_checked_at": "2026-12-03T14:00:00+09:00",
