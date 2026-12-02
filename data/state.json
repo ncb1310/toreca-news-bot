@@ -18386,9 +18386,9 @@
       "buffer_post_id": "6b0f7ccc667b9591ecff8f10"
     }
   },
-  "last_checked_at": "2026-12-03T10:00:00+09:00",
+  "last_checked_at": "2026-12-02T11:05:02.248060+09:00",
   "last_reservation_check": {
-    "checked_at": "2026-12-02T05:00:03.452364+09:00",
+    "checked_at": "2026-12-02T11:04:50.118059+09:00",
     "queued": 8,
     "target": 8,
     "posts": [
@@ -18453,18 +18453,6 @@
         ]
       },
       {
-        "id": "6b0e8536b3cdac8b14d0ff37",
-        "text": "🃏 ワンピカードのデッキ準備\n\nONE PIECEカードゲームの基本の準備。リーダー・デッキ・ドン!!カードを分けて数えると確認しやすいよ。\n#トレカ #ワンピースカード #トレカ初心者\n参照先👇\nhttps://www.onepiece-cardgame.com/rules/",
-        "dueAt": "2026-12-02T01:00:00.000Z",
-        "status": "scheduled",
-        "assets": [
-          {
-            "mimeType": "image/png",
-            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/d1c8e20cf553b1b4ec1cbbbf0711762bc1c908f3/assets/generated/d9ce69c6b382bd78a9d9986b.png"
-          }
-        ]
-      },
-      {
         "id": "6b0e26523fa20eae53ca9c80",
         "text": "おはようございます☀️\\n最後まで手札に残して助かったカウンター、みんなは覚えてますか？🃏\\n#トレカ #トレカ女子",
         "dueAt": "2026-12-02T23:00:00.000Z",
@@ -18477,14 +18465,26 @@
         ]
       },
       {
-        "id": "6b0cce8efdca5b48941f431d",
-        "text": "おはようございます☀️\\n気になる抽選は、締切と当選発表をセットでメモ。朝のうちに見ると安心です🗓️\\n#トレカ #トレカ女子",
-        "dueAt": "2026-12-01T23:00:00.000Z",
+        "id": "6b0f7cc64d8d8b8a73551435",
         "status": "scheduled",
+        "dueAt": "2026-12-03T23:00:00.000Z",
+        "text": "おはようございます☀️\\n最初のベンチにどの子を出すか。対戦はあの瞬間から楽しいですよね🌱\\n#トレカ #トレカ女子",
         "assets": [
           {
             "mimeType": "image/png",
-            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/532261fc837cb0737d0b1d887c3dd8052d640919/assets/generated/4c88943677c6beb91e09bc0a.png"
+            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/87a29f259dbbf40e8bca4cd7c52793febaaf5ce3/assets/generated/4d814e22e6cf084650c1280f.png"
+          }
+        ]
+      },
+      {
+        "id": "6b0f7ccc667b9591ecff8f10",
+        "status": "scheduled",
+        "dueAt": "2026-12-03T01:00:00.000Z",
+        "text": "🃏 カードの使い方で迷ったら\n\n対戦中に迷った効果は、公式カード検索やQ&Aで確認しよう。別のカードの説明と混ぜないのがポイント。\n#トレカ #トレカ初心者\n参照先👇\nhttps://www.pokemon-card.com/card-search/",
+        "assets": [
+          {
+            "mimeType": "image/png",
+            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/8f320b8c04b0bbf47479fdb2c68698fe561c1d05/assets/generated/fb38a63ca517517960c62f8a.png"
           }
         ]
       }
