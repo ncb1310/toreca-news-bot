@@ -1589,7 +1589,7 @@
     ],
     "publisher": []
   },
-  "last_checked_at": "2026-12-02T17:25:59.094907+09:00",
+  "last_checked_at": "2026-12-02T23:13:43.692720+09:00",
   "source_errors": {},
   "image_errors": {
     "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/main/assets/kingshot/repertoire/previous-66.jpg": {
@@ -1598,10 +1598,34 @@
     }
   },
   "last_reservation_check": {
-    "checked_at": "2026-12-02T17:25:52.394706+09:00",
+    "checked_at": "2026-12-02T23:13:43.517512+09:00",
     "queued": 8,
     "target": 8,
     "posts": [
+      {
+        "id": "6b0fd6151d00db06e0273dcc",
+        "text": "今日もおつかれさまでした🌙\nキングショットも、休む時間を大切に。\n仲間との続きは、また明日。おやすみなさい。\n#キングショット #Kingshot",
+        "dueAt": "2026-12-03T13:00:00.000Z",
+        "status": "scheduled",
+        "assets": [
+          {
+            "mimeType": "image/jpeg",
+            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/main/assets/kingshot/from-x/31-2108221095975453034.jpg"
+          }
+        ]
+      },
+      {
+        "id": "6b0fd613e9d5f2ddc40b3fa1",
+        "text": "【既存機能メモ】\n王城戦の状況確認に使える表示🏰\n\n米公式の更新説明には、砲塔の詳細画面に同盟の占領時間ランキングを表示する項目が追加されたとあります。実際の画面で確認してみよう。\n出典：米公式10/19更新説明\nhttps://apps.apple.com/us/app/kingshot/id6739554056\n#キングショット #Kingshot",
+        "dueAt": "2026-12-03T11:00:00.000Z",
+        "status": "scheduled",
+        "assets": [
+          {
+            "mimeType": "image/jpeg",
+            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/main/assets/kingshot/repertoire/previous-21.jpg"
+          }
+        ]
+      },
       {
         "id": "6b0f7cbf5cc14d2c86b7669c",
         "text": "【既存機能メモ】\nログイン日数の表示も切り替えられる\n\nVIPページでは連続ログイン日数と累計ログイン日数を切り替えて確認できると案内されています。表示の意味を取り違えないよう確認を。\n出典：米公式10/19更新説明\nhttps://apps.apple.com/us/app/kingshot/id6739554056\n#キングショット #Kingshot",
@@ -1671,30 +1695,6 @@
           {
             "mimeType": "image/jpeg",
             "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/main/assets/kingshot/references/IMG_2758.jpeg"
-          }
-        ]
-      },
-      {
-        "id": "6b0fd613e9d5f2ddc40b3fa1",
-        "status": "scheduled",
-        "dueAt": "2026-12-03T11:00:00.000Z",
-        "text": "【既存機能メモ】\n王城戦の状況確認に使える表示🏰\n\n米公式の更新説明には、砲塔の詳細画面に同盟の占領時間ランキングを表示する項目が追加されたとあります。実際の画面で確認してみよう。\n出典：米公式10/19更新説明\nhttps://apps.apple.com/us/app/kingshot/id6739554056\n#キングショット #Kingshot",
-        "assets": [
-          {
-            "mimeType": "image/jpeg",
-            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/main/assets/kingshot/repertoire/previous-21.jpg"
-          }
-        ]
-      },
-      {
-        "id": "6b0fd6151d00db06e0273dcc",
-        "status": "scheduled",
-        "dueAt": "2026-12-03T13:00:00.000Z",
-        "text": "今日もおつかれさまでした🌙\nキングショットも、休む時間を大切に。\n仲間との続きは、また明日。おやすみなさい。\n#キングショット #Kingshot",
-        "assets": [
-          {
-            "mimeType": "image/jpeg",
-            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/main/assets/kingshot/from-x/31-2108221095975453034.jpg"
           }
         ]
       }
