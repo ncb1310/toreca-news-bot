@@ -18279,9 +18279,9 @@
       "post_id": "6b0ed5b24968de5e5a53f5a4",
       "publication_result": {
         "id": "6b0ed5b24968de5e5a53f5a4",
-        "status": "scheduled",
-        "dueAt": "2026-12-02T09:00:00.000Z",
-        "text": "当たったー！🎉✨ スマホも持った📱 靴も履いた👟\n……お財布、まだキッチンにある👛💦\n\n店頭で受け取る日は、出発前に当選通知をもう一度💌\n受取期限と必要な持ち物をチェックしたら、今度こそ行ってきます！🃏\n#トレカ女子 #トレカ抽選",
+        "status": "error",
+        "sentAt": null,
+        "externalLink": null,
         "assets": [
           {
             "mimeType": "image/jpeg",
@@ -18314,9 +18314,9 @@
       "post_id": "6b0ed5b8f62d8528add83386",
       "publication_result": {
         "id": "6b0ed5b8f62d8528add83386",
-        "status": "scheduled",
-        "dueAt": "2026-12-02T11:00:00.000Z",
-        "text": "🃏 販売情報は出典まで確認\n\nまとめ投稿は情報を探す入口。応募や購入の前には、出典の公式ページで最新条件を確認しよう。\n#トレカ #トレカ初心者\n参照先👇\nhttps://www.pokemon-card.com/info/",
+        "status": "error",
+        "sentAt": null,
+        "externalLink": null,
         "assets": [
           {
             "mimeType": "image/png",
