@@ -18069,9 +18069,9 @@
       "post_id": "6b0e26523fa20eae53ca9c80",
       "publication_result": {
         "id": "6b0e26523fa20eae53ca9c80",
-        "status": "scheduled",
-        "dueAt": "2026-12-02T23:00:00.000Z",
-        "text": "おはようございます☀️\\n最後まで手札に残して助かったカウンター、みんなは覚えてますか？🃏\\n#トレカ #トレカ女子",
+        "status": "error",
+        "sentAt": null,
+        "externalLink": null,
         "assets": [
           {
             "mimeType": "image/png",
@@ -18373,9 +18373,9 @@
       "post_id": "6b0f7ccc667b9591ecff8f10",
       "publication_result": {
         "id": "6b0f7ccc667b9591ecff8f10",
-        "status": "scheduled",
-        "dueAt": "2026-12-03T01:00:00.000Z",
-        "text": "🃏 カードの使い方で迷ったら\n\n対戦中に迷った効果は、公式カード検索やQ&Aで確認しよう。別のカードの説明と混ぜないのがポイント。\n#トレカ #トレカ初心者\n参照先👇\nhttps://www.pokemon-card.com/card-search/",
+        "status": "error",
+        "sentAt": null,
+        "externalLink": null,
         "assets": [
           {
             "mimeType": "image/png",
