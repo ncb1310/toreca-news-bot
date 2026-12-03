@@ -1404,9 +1404,9 @@
       "post_id": "6b0ed5984968de5e5a53ebeb",
       "publication_result": {
         "id": "6b0ed5984968de5e5a53ebeb",
-        "status": "scheduled",
-        "dueAt": "2026-12-02T23:00:00.000Z",
-        "text": "おはようございます！☀️\n今日もキングショットを楽しんでいきましょう。\n育成も攻略も、自分のペースで。仲間との一日が良い時間になりますように⚔️\n#キングショット #Kingshot",
+        "status": "error",
+        "sentAt": null,
+        "externalLink": null,
         "assets": [
           {
             "mimeType": "image/jpeg",
@@ -1428,9 +1428,9 @@
       "post_id": "6b0ed59b4968de5e5a53ed4f",
       "publication_result": {
         "id": "6b0ed59b4968de5e5a53ed4f",
-        "status": "scheduled",
-        "dueAt": "2026-12-03T01:00:00.000Z",
-        "text": "【既存機能メモ】\n釣り大会の受取漏れ対策🎣\n\n報酬の一括受取が更新説明に載っています。個別の報酬だけでなく、受取ボタンや未受領表示も見直しておこう。\n出典：米公式10/19更新説明\nhttps://apps.apple.com/us/app/kingshot/id6739554056\n#キングショット #Kingshot",
+        "status": "error",
+        "sentAt": null,
+        "externalLink": null,
         "assets": [
           {
             "mimeType": "image/jpeg",
