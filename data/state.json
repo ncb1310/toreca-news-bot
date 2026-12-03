@@ -18408,9 +18408,9 @@
       "post_id": "6b0fd61e1d00db06e027434f",
       "publication_result": {
         "id": "6b0fd61e1d00db06e027434f",
-        "status": "scheduled",
-        "dueAt": "2026-12-03T03:00:00.000Z",
-        "text": "🃏 ワンピの商品選びは内容から\n\nブースターパックとスタートデッキは、商品ページの内容を見比べよう。遊びたい目的に合うか確認して選ぼう。\n#トレカ #ワンピースカード #トレカ初心者\n参照先👇\nhttps://www.onepiece-cardgame.com/products/",
+        "status": "error",
+        "sentAt": null,
+        "externalLink": null,
         "assets": [
           {
             "mimeType": "image/png",
@@ -18443,9 +18443,9 @@
       "post_id": "6b0fd626e9d5f2ddc40b459b",
       "publication_result": {
         "id": "6b0fd626e9d5f2ddc40b459b",
-        "status": "scheduled",
-        "dueAt": "2026-12-03T05:00:00.000Z",
-        "text": "🃏 締切直前に見直す3点\n\n締切前は新しく応募するだけでなく、完了状況も確認。受付時間や条件の更新がないか公式案内を見直そう。\n#トレカ #トレカ初心者\n参照先👇\nhttps://www.c-labo.jp/blog/",
+        "status": "error",
+        "sentAt": null,
+        "externalLink": null,
         "assets": [
           {
             "mimeType": "image/png",
