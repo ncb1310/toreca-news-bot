@@ -1452,9 +1452,9 @@
       "post_id": "6b0ed59ef6f1d8b2076bdcea",
       "publication_result": {
         "id": "6b0ed59ef6f1d8b2076bdcea",
-        "status": "scheduled",
-        "dueAt": "2026-12-03T03:00:00.000Z",
-        "text": "【既存機能メモ】\nアバター枠との相性、先に確認\n\nカスタムアバターの確認画面には、枠付きの見え方をプレビューする選択肢が案内されています。設定する前に表示を見直そう。\n出典：米公式10/19更新説明\nhttps://apps.apple.com/us/app/kingshot/id6739554056\n#キングショット #Kingshot",
+        "status": "error",
+        "sentAt": null,
+        "externalLink": null,
         "assets": [
           {
             "mimeType": "image/jpeg",
@@ -1476,9 +1476,9 @@
       "post_id": "6b0ed5a2982df3dcd0762d98",
       "publication_result": {
         "id": "6b0ed5a2982df3dcd0762d98",
-        "status": "scheduled",
-        "dueAt": "2026-12-03T05:00:00.000Z",
-        "text": "【既存機能メモ】\n通知が多いと感じたら設定を確認\n\n同盟戦争にはイベント情報のリマインダーや戦闘通知を調整する機能が案内されています。必要な情報を受け取れる設定に整えよう。\n出典：米公式10/19更新説明\nhttps://apps.apple.com/us/app/kingshot/id6739554056\n#キングショット #Kingshot",
+        "status": "error",
+        "sentAt": null,
+        "externalLink": null,
         "assets": [
           {
             "mimeType": "image/jpeg",
@@ -1500,9 +1500,9 @@
       "post_id": "6b0f7cbb4d8d8b8a73550ef3",
       "publication_result": {
         "id": "6b0f7cbb4d8d8b8a73550ef3",
-        "status": "scheduled",
-        "dueAt": "2026-12-03T07:00:00.000Z",
-        "text": "【既存機能メモ】\n島の装飾品、育成状況を見分けよう🏝️\n\n米公式の更新説明では、最大まで育てた装飾品にMax表示が付く改善が案内されています。交換・育成前の見直しに使いたい機能です。\n出典：米公式10/19更新説明\nhttps://apps.apple.com/us/app/kingshot/id6739554056\n#キングショット #Kingshot",
+        "status": "error",
+        "sentAt": null,
+        "externalLink": null,
         "assets": [
           {
             "mimeType": "image/jpeg",
