@@ -1524,9 +1524,9 @@
       "post_id": "6b0f7cbf5cc14d2c86b7669c",
       "publication_result": {
         "id": "6b0f7cbf5cc14d2c86b7669c",
-        "status": "scheduled",
-        "dueAt": "2026-12-03T09:00:00.000Z",
-        "text": "【既存機能メモ】\nログイン日数の表示も切り替えられる\n\nVIPページでは連続ログイン日数と累計ログイン日数を切り替えて確認できると案内されています。表示の意味を取り違えないよう確認を。\n出典：米公式10/19更新説明\nhttps://apps.apple.com/us/app/kingshot/id6739554056\n#キングショット #Kingshot",
+        "status": "error",
+        "sentAt": null,
+        "externalLink": null,
         "assets": [
           {
             "mimeType": "image/jpeg",
@@ -1548,9 +1548,9 @@
       "post_id": "6b0fd613e9d5f2ddc40b3fa1",
       "publication_result": {
         "id": "6b0fd613e9d5f2ddc40b3fa1",
-        "status": "scheduled",
-        "dueAt": "2026-12-03T11:00:00.000Z",
-        "text": "【既存機能メモ】\n王城戦の状況確認に使える表示🏰\n\n米公式の更新説明には、砲塔の詳細画面に同盟の占領時間ランキングを表示する項目が追加されたとあります。実際の画面で確認してみよう。\n出典：米公式10/19更新説明\nhttps://apps.apple.com/us/app/kingshot/id6739554056\n#キングショット #Kingshot",
+        "status": "error",
+        "sentAt": null,
+        "externalLink": null,
         "assets": [
           {
             "mimeType": "image/jpeg",
@@ -1571,9 +1571,9 @@
       "post_id": "6b0fd6151d00db06e0273dcc",
       "publication_result": {
         "id": "6b0fd6151d00db06e0273dcc",
-        "status": "scheduled",
-        "dueAt": "2026-12-03T13:00:00.000Z",
-        "text": "今日もおつかれさまでした🌙\nキングショットも、休む時間を大切に。\n仲間との続きは、また明日。おやすみなさい。\n#キングショット #Kingshot",
+        "status": "error",
+        "sentAt": null,
+        "externalLink": null,
         "assets": [
           {
             "mimeType": "image/jpeg",
