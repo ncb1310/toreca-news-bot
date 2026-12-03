@@ -18690,12 +18690,36 @@
       "buffer_post_id": "6b1128c767a0fbb1396b5ccb"
     }
   },
-  "last_checked_at": "2026-12-04T20:00:00+09:00",
+  "last_checked_at": "2026-12-03T17:31:05.578004+09:00",
   "last_reservation_check": {
-    "checked_at": "2026-12-03T11:20:56.714924+09:00",
+    "checked_at": "2026-12-03T17:30:51.930799+09:00",
     "queued": 8,
     "target": 8,
     "posts": [
+      {
+        "id": "6b10d2111be418ef027b30b2",
+        "text": "🃏 推しのカードを並べる小さな図鑑📚\n\n同じポケモンを公式のカード検索で見比べて、好きなイラストを3枚選ぶ遊び。最初の1枚、みんなならどのポケモンにする？\n#トレカ #トレカ初心者\n参照先👇\nhttps://www.pokemon-card.com/card-search/",
+        "dueAt": "2026-12-04T07:00:00.000Z",
+        "status": "scheduled",
+        "assets": [
+          {
+            "mimeType": "image/png",
+            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/99d4ea0d8d92a7eff58041df1b350ea904de1a1c/assets/generated/24dafcf97742c93829b3321a.png"
+          }
+        ]
+      },
+      {
+        "id": "6b10d20c5b599d9cea9d0589",
+        "text": "おはようございます☀️\\n当選メールを待つ日は、つい受信箱を何度も開いちゃいますね📬\\n#トレカ #トレカ女子",
+        "dueAt": "2026-12-04T23:00:00.000Z",
+        "status": "scheduled",
+        "assets": [
+          {
+            "mimeType": "image/png",
+            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/2ac709f8a0870028eae8a8f8f0e8297b7c8cdf4c/assets/generated/3ea578977fddb5d009d59155.png"
+          }
+        ]
+      },
       {
         "id": "6b1027a60601ddd966fed27e",
         "text": "🃏 同じダメージでも結果が違う？🔍\n\nワザの数字を見て安心したら、相手のカードの下側もちらり。弱点と抵抗力を一緒に確かめるのが、対戦前の小さな習慣です✨\n#トレカ #トレカ初心者\n参照先👇\nhttps://www.pokemon-card.com/howtoplay/",
@@ -18733,30 +18757,6 @@
         ]
       },
       {
-        "id": "6b0fd626e9d5f2ddc40b459b",
-        "text": "🃏 締切直前に見直す3点\n\n締切前は新しく応募するだけでなく、完了状況も確認。受付時間や条件の更新がないか公式案内を見直そう。\n#トレカ #トレカ初心者\n参照先👇\nhttps://www.c-labo.jp/blog/",
-        "dueAt": "2026-12-03T05:00:00.000Z",
-        "status": "scheduled",
-        "assets": [
-          {
-            "mimeType": "image/png",
-            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/2de98fabc0fa3140a0fa46e5526b41080d13e292/assets/generated/f2a2b02df4036fb3caae0e51.png"
-          }
-        ]
-      },
-      {
-        "id": "6b0fd61e1d00db06e027434f",
-        "text": "🃏 ワンピの商品選びは内容から\n\nブースターパックとスタートデッキは、商品ページの内容を見比べよう。遊びたい目的に合うか確認して選ぼう。\n#トレカ #ワンピースカード #トレカ初心者\n参照先👇\nhttps://www.onepiece-cardgame.com/products/",
-        "dueAt": "2026-12-03T03:00:00.000Z",
-        "status": "scheduled",
-        "assets": [
-          {
-            "mimeType": "image/png",
-            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/95c705527f0e0d97fe515ad6351eb3ce0cb3d152/assets/generated/2dd220ab086611a5b10946aa.png"
-          }
-        ]
-      },
-      {
         "id": "6b0f7cc64d8d8b8a73551435",
         "text": "おはようございます☀️\\n最初のベンチにどの子を出すか。対戦はあの瞬間から楽しいですよね🌱\\n#トレカ #トレカ女子",
         "dueAt": "2026-12-03T23:00:00.000Z",
@@ -18769,26 +18769,26 @@
         ]
       },
       {
-        "id": "6b10d20c5b599d9cea9d0589",
+        "id": "6b1128c2f28100eafc048763",
         "status": "scheduled",
-        "dueAt": "2026-12-04T23:00:00.000Z",
-        "text": "おはようございます☀️\\n当選メールを待つ日は、つい受信箱を何度も開いちゃいますね📬\\n#トレカ #トレカ女子",
+        "dueAt": "2026-12-04T09:00:00.000Z",
+        "text": "🃏 カウンター、どの手札を残す？🃏\n\n守りたい場面で迷ったら、次のターンに出したいカードを先に決めてみて。手札を使ったあとの動きまで考える練習になるよ。\n#トレカ #トレカ初心者\n参照先👇\nhttps://www.onepiece-cardgame.com/rules/",
         "assets": [
           {
             "mimeType": "image/png",
-            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/2ac709f8a0870028eae8a8f8f0e8297b7c8cdf4c/assets/generated/3ea578977fddb5d009d59155.png"
+            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/5b1cf740900fed11bc7268c9d9b53f2cd8e28f59/assets/generated/1b7a1acedc01d9efa640535b.png"
           }
         ]
       },
       {
-        "id": "6b10d2111be418ef027b30b2",
+        "id": "6b1128c767a0fbb1396b5ccb",
         "status": "scheduled",
-        "dueAt": "2026-12-04T07:00:00.000Z",
-        "text": "🃏 推しのカードを並べる小さな図鑑📚\n\n同じポケモンを公式のカード検索で見比べて、好きなイラストを3枚選ぶ遊び。最初の1枚、みんなならどのポケモンにする？\n#トレカ #トレカ初心者\n参照先👇\nhttps://www.pokemon-card.com/card-search/",
+        "dueAt": "2026-12-04T11:00:00.000Z",
+        "text": "🃏 進化先だけ引いたときの練習メモ🌱\n\n進化させたいのに、たねポケモンが来ない……。何回目の番で揃ったかを数戦メモしてみると、デッキを調整するヒントになるよ📝\n#トレカ #トレカ初心者\n参照先👇\nhttps://www.pokemon-card.com/howtoplay/",
         "assets": [
           {
             "mimeType": "image/png",
-            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/99d4ea0d8d92a7eff58041df1b350ea904de1a1c/assets/generated/24dafcf97742c93829b3321a.png"
+            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/1a7b7c6edfe70c367e9b9623e477878817e70d15/assets/generated/594862ed6c9643ea1bca6cd1.png"
           }
         ]
       }
