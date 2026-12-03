@@ -18583,9 +18583,30 @@
         ]
       },
       "buffer_post_id": "6b10d20c5b599d9cea9d0589"
+    },
+    "guide-5bf4e7c66d3d26a729400fd7c831b1baf88c8d58f538d41cb747705e9b047356": {
+      "key": "guide-5bf4e7c66d3d26a729400fd7c831b1baf88c8d58f538d41cb747705e9b047356",
+      "guide_id": "poke-search-art",
+      "kind": "guide",
+      "status": "sending",
+      "source": "guide",
+      "title": "推しのカードを並べる小さな図鑑📚",
+      "bullets": [
+        "好きなポケモンを検索",
+        "気になるイラストを選ぶ",
+        "カード番号を控える"
+      ],
+      "body": "同じポケモンを公式のカード検索で見比べて、好きなイラストを3枚選ぶ遊び。最初の1枚、みんなならどのポケモンにする？",
+      "url": "https://www.pokemon-card.com/card-search/",
+      "published": "2026-12-04",
+      "image_url": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/99d4ea0d8d92a7eff58041df1b350ea904de1a1c/assets/generated/24dafcf97742c93829b3321a.png",
+      "text": "🃏 推しのカードを並べる小さな図鑑📚\n\n同じポケモンを公式のカード検索で見比べて、好きなイラストを3枚選ぶ遊び。最初の1枚、みんなならどのポケモンにする？\n#トレカ #トレカ初心者\n参照先👇\nhttps://www.pokemon-card.com/card-search/",
+      "attempt_date": "2026-12-04",
+      "attempted_at": "2026-12-03T11:20:56.714924+09:00",
+      "scheduled_at": "2026-12-04T16:00:00+09:00"
     }
   },
-  "last_checked_at": "2026-12-05T08:00:00+09:00",
+  "last_checked_at": "2026-12-04T16:00:00+09:00",
   "last_reservation_check": {
     "checked_at": "2026-12-03T04:57:07.257616+09:00",
     "queued": 8,
