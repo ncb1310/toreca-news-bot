@@ -18658,7 +18658,7 @@
       "key": "guide-37cb801313909386aa17cf36e40178a464aeefede158b84a63dec4d1391570f9",
       "guide_id": "poke-evolution",
       "kind": "guide",
-      "status": "sending",
+      "status": "accepted",
       "source": "guide",
       "title": "進化先だけ引いたときの練習メモ🌱",
       "bullets": [
@@ -18673,7 +18673,21 @@
       "text": "🃏 進化先だけ引いたときの練習メモ🌱\n\n進化させたいのに、たねポケモンが来ない……。何回目の番で揃ったかを数戦メモしてみると、デッキを調整するヒントになるよ📝\n#トレカ #トレカ初心者\n参照先👇\nhttps://www.pokemon-card.com/howtoplay/",
       "attempt_date": "2026-12-04",
       "attempted_at": "2026-12-03T17:30:51.930799+09:00",
-      "scheduled_at": "2026-12-04T20:00:00+09:00"
+      "scheduled_at": "2026-12-04T20:00:00+09:00",
+      "post_id": "6b1128c767a0fbb1396b5ccb",
+      "publication_result": {
+        "id": "6b1128c767a0fbb1396b5ccb",
+        "status": "scheduled",
+        "dueAt": "2026-12-04T11:00:00.000Z",
+        "text": "🃏 進化先だけ引いたときの練習メモ🌱\n\n進化させたいのに、たねポケモンが来ない……。何回目の番で揃ったかを数戦メモしてみると、デッキを調整するヒントになるよ📝\n#トレカ #トレカ初心者\n参照先👇\nhttps://www.pokemon-card.com/howtoplay/",
+        "assets": [
+          {
+            "mimeType": "image/png",
+            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/1a7b7c6edfe70c367e9b9623e477878817e70d15/assets/generated/594862ed6c9643ea1bca6cd1.png"
+          }
+        ]
+      },
+      "buffer_post_id": "6b1128c767a0fbb1396b5ccb"
     }
   },
   "last_checked_at": "2026-12-04T20:00:00+09:00",
