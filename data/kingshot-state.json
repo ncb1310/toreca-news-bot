@@ -1628,6 +1628,17 @@
           }
         ]
       }
+    },
+    "guide-chat-bottom-2026-12-04": {
+      "key": "guide-chat-bottom-2026-12-04",
+      "guide_id": "chat-bottom",
+      "kind": "guide",
+      "text": "【既存機能メモ】\nチャットの最新位置へ戻りたいとき\n\n過去の会話を見ていて新着がない場合、最新位置へ移動するボタンが表示されると案内されています。流れを追い直すときの確認ポイントに。\n出典：米公式10/19更新説明\nhttps://apps.apple.com/us/app/kingshot/id6739554056\n#キングショット #Kingshot",
+      "image_url": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/main/assets/kingshot/strategy-reference-20261116.jpg",
+      "status": "sending",
+      "attempt_date": "2026-12-04",
+      "attempted_at": "2026-12-03T17:30:41.301357+09:00",
+      "scheduled_at": "2026-12-04T12:00:00+09:00"
     }
   },
   "baseline": {
@@ -1636,7 +1647,7 @@
     ],
     "publisher": []
   },
-  "last_checked_at": "2026-12-03T11:20:55.600228+09:00",
+  "last_checked_at": "2026-12-04T12:00:00+09:00",
   "source_errors": {},
   "image_errors": {
     "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/main/assets/kingshot/repertoire/previous-66.jpg": {
