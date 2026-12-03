@@ -1604,6 +1604,17 @@
           }
         ]
       }
+    },
+    "guide-recruit-count-2026-12-04": {
+      "key": "guide-recruit-count-2026-12-04",
+      "guide_id": "recruit-count",
+      "kind": "guide",
+      "text": "【既存機能メモ】\n英雄募集の回数を選びたいとき\n\n米公式の更新説明では、全て使用する操作がMulti Recruitへ変わり、募集回数を選べるようになったと案内されています。確定前に回数を確認しよう。\n出典：米公式10/19更新説明\nhttps://apps.apple.com/us/app/kingshot/id6739554056\n#キングショット #Kingshot",
+      "image_url": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/main/assets/kingshot/repertoire/previous-70.jpg",
+      "status": "sending",
+      "attempt_date": "2026-12-04",
+      "attempted_at": "2026-12-03T11:20:48.865160+09:00",
+      "scheduled_at": "2026-12-04T10:00:00+09:00"
     }
   },
   "baseline": {
@@ -1612,7 +1623,7 @@
     ],
     "publisher": []
   },
-  "last_checked_at": "2026-12-04T08:00:00+09:00",
+  "last_checked_at": "2026-12-04T10:00:00+09:00",
   "source_errors": {},
   "image_errors": {
     "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/main/assets/kingshot/repertoire/previous-66.jpg": {
