@@ -18623,7 +18623,7 @@
       "key": "guide-b7ac10b4058775a5725f6865405b4dacd419bd99bc90cc9430eb73f20a9265b4",
       "guide_id": "one-counter",
       "kind": "guide",
-      "status": "sending",
+      "status": "accepted",
       "source": "guide",
       "title": "カウンター、どの手札を残す？🃏",
       "bullets": [
@@ -18638,7 +18638,21 @@
       "text": "🃏 カウンター、どの手札を残す？🃏\n\n守りたい場面で迷ったら、次のターンに出したいカードを先に決めてみて。手札を使ったあとの動きまで考える練習になるよ。\n#トレカ #トレカ初心者\n参照先👇\nhttps://www.onepiece-cardgame.com/rules/",
       "attempt_date": "2026-12-04",
       "attempted_at": "2026-12-03T17:30:51.930799+09:00",
-      "scheduled_at": "2026-12-04T18:00:00+09:00"
+      "scheduled_at": "2026-12-04T18:00:00+09:00",
+      "post_id": "6b1128c2f28100eafc048763",
+      "publication_result": {
+        "id": "6b1128c2f28100eafc048763",
+        "status": "scheduled",
+        "dueAt": "2026-12-04T09:00:00.000Z",
+        "text": "🃏 カウンター、どの手札を残す？🃏\n\n守りたい場面で迷ったら、次のターンに出したいカードを先に決めてみて。手札を使ったあとの動きまで考える練習になるよ。\n#トレカ #トレカ初心者\n参照先👇\nhttps://www.onepiece-cardgame.com/rules/",
+        "assets": [
+          {
+            "mimeType": "image/png",
+            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/5b1cf740900fed11bc7268c9d9b53f2cd8e28f59/assets/generated/1b7a1acedc01d9efa640535b.png"
+          }
+        ]
+      },
+      "buffer_post_id": "6b1128c2f28100eafc048763"
     }
   },
   "last_checked_at": "2026-12-04T18:00:00+09:00",
