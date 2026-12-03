@@ -1706,10 +1706,23 @@
       "kind": "noon",
       "text": "こんにちは。\n少し立ち止まる時間も、大切な一頁。午後もどうぞ、無理のない歩幅で。\n\n#こんにちは #創作 #小説",
       "image_url": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/main/assets/senran/noon.jpg",
-      "status": "sending",
+      "status": "accepted",
       "attempt_date": "2026-12-05",
       "attempted_at": "2026-12-03T17:30:34.678932+09:00",
-      "scheduled_at": "2026-12-05T12:00:00+09:00"
+      "scheduled_at": "2026-12-05T12:00:00+09:00",
+      "post_id": "6b1128aea5705c99c6a8e7ac",
+      "publication_result": {
+        "id": "6b1128aea5705c99c6a8e7ac",
+        "status": "scheduled",
+        "dueAt": "2026-12-05T03:00:00.000Z",
+        "text": "こんにちは。\n少し立ち止まる時間も、大切な一頁。午後もどうぞ、無理のない歩幅で。\n\n#こんにちは #創作 #小説",
+        "assets": [
+          {
+            "mimeType": "image/jpeg",
+            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/main/assets/senran/noon.jpg"
+          }
+        ]
+      }
     }
   },
   "last_checked_at": "2026-12-05T12:00:00+09:00",
