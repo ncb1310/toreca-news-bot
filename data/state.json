@@ -18688,9 +18688,19 @@
         ]
       },
       "buffer_post_id": "6b1128c767a0fbb1396b5ccb"
+    },
+    "toreca-morning-2026-12-06": {
+      "key": "toreca-morning-2026-12-06",
+      "kind": "morning",
+      "image_url": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/2e3e4c56c0da4e1bb50f54244c8754da6a536b1f/assets/generated/8facc0d29579c0f7fad1e1ae.png",
+      "text": "おはようございます☀️\\n進化先ばかり手札に集合。肝心のたねポケモン、今日は来てくれるかな？🌱\\n#トレカ #トレカ女子",
+      "status": "sending",
+      "attempt_date": "2026-12-06",
+      "attempted_at": "2026-12-04T11:17:38.934145+09:00",
+      "scheduled_at": "2026-12-06T08:00:00+09:00"
     }
   },
-  "last_checked_at": "2026-12-04T04:58:37.838272+09:00",
+  "last_checked_at": "2026-12-06T08:00:00+09:00",
   "last_reservation_check": {
     "checked_at": "2026-12-04T04:58:37.637746+09:00",
     "queued": 8,
