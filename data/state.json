@@ -18801,9 +18801,30 @@
         ]
       },
       "buffer_post_id": "6b1222d35d26d3b54cf685f9"
+    },
+    "guide-d74a517b4ecaac00ca7e62e9a097e8e8be136f78f4ad0b1b16829667d1de3c1a": {
+      "key": "guide-d74a517b4ecaac00ca7e62e9a097e8e8be136f78f4ad0b1b16829667d1de3c1a",
+      "guide_id": "poke-first-hand",
+      "kind": "guide",
+      "status": "sending",
+      "source": "guide",
+      "title": "初手の写真、何を見返す？📷",
+      "bullets": [
+        "練習で最初の手札を記録",
+        "最初に使えたワザ",
+        "困った場面をひと言"
+      ],
+      "body": "ひとり練習で最初の手札を撮っておくと、「何を引けたら動けた？」を後から考えられるよ。デッキを組み替える前の小さな作戦会議に✨",
+      "url": "https://www.pokemon-card.com/howtoplay/",
+      "published": "2026-12-05",
+      "image_url": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/14d68570fc1675acd6df2884d57ae33f68380134/assets/generated/b2b74f2268edae201e73de0f.png",
+      "text": "🃏 初手の写真、何を見返す？📷\n\nひとり練習で最初の手札を撮っておくと、「何を引けたら動けた？」を後から考えられるよ。デッキを組み替える前の小さな作戦会議に✨\n#トレカ #トレカ初心者\n参照先👇\nhttps://www.pokemon-card.com/howtoplay/",
+      "attempt_date": "2026-12-05",
+      "attempted_at": "2026-12-04T16:23:35.281834+09:00",
+      "scheduled_at": "2026-12-05T12:00:00+09:00"
     }
   },
-  "last_checked_at": "2026-12-04T11:17:56.415661+09:00",
+  "last_checked_at": "2026-12-05T12:00:00+09:00",
   "last_reservation_check": {
     "checked_at": "2026-12-04T11:17:38.934145+09:00",
     "queued": 8,
