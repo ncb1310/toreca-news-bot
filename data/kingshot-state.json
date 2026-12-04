@@ -1775,7 +1775,7 @@
     ],
     "publisher": []
   },
-  "last_checked_at": "2026-12-04T16:23:34.140259+09:00",
+  "last_checked_at": "2026-12-04T22:24:46.440292+09:00",
   "source_errors": {},
   "image_errors": {
     "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/main/assets/kingshot/repertoire/previous-66.jpg": {
@@ -1784,7 +1784,7 @@
     }
   },
   "last_reservation_check": {
-    "checked_at": "2026-12-04T16:23:32.507524+09:00",
+    "checked_at": "2026-12-04T22:24:46.241766+09:00",
     "queued": 3,
     "target": 8,
     "posts": [
