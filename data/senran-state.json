@@ -1863,12 +1863,36 @@
       }
     }
   },
-  "last_checked_at": "2026-12-04T22:24:44.785221+09:00",
+  "last_checked_at": "2026-12-05T04:09:18.541154+09:00",
   "last_reservation_check": {
-    "checked_at": "2026-12-04T22:24:35.147879+09:00",
+    "checked_at": "2026-12-05T04:09:17.948521+09:00",
     "queued": 8,
     "target": 8,
     "posts": [
+      {
+        "id": "6b12bf1bb8335b08b402ee55",
+        "text": "おやすみなさい。\n今日の物語はいったんここまで。続きは、また明日のあなたの歩幅で。どうか穏やかな夢を。\n\n#おやすみなさい #創作 #小説",
+        "dueAt": "2026-12-06T13:00:00.000Z",
+        "status": "scheduled",
+        "assets": [
+          {
+            "mimeType": "image/jpeg",
+            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/main/assets/senran/scene-1/night.jpg"
+          }
+        ]
+      },
+      {
+        "id": "6b12bf1789e9db00188082cb",
+        "text": "こんばんは。\n一日の終わりに、心をほどく時間を。今日という物語に、小さな安らぎが残りますように。\n\n#こんばんは #創作 #小説",
+        "dueAt": "2026-12-06T09:00:00.000Z",
+        "status": "scheduled",
+        "assets": [
+          {
+            "mimeType": "image/jpeg",
+            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/main/assets/senran/scene-1/evening.jpg"
+          }
+        ]
+      },
       {
         "id": "6b126a71573513550137fc85",
         "text": "こんにちは。\n忙しい時間の合間にも、心に余白を少しだけ。物語をめくるように、ゆっくり息をついていきましょう。\n\n#こんにちは #創作 #小説",
@@ -1938,30 +1962,6 @@
           {
             "mimeType": "image/jpeg",
             "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/main/assets/senran/scene-6/morning.jpg"
-          }
-        ]
-      },
-      {
-        "id": "6b12bf1789e9db00188082cb",
-        "status": "scheduled",
-        "dueAt": "2026-12-06T09:00:00.000Z",
-        "text": "こんばんは。\n一日の終わりに、心をほどく時間を。今日という物語に、小さな安らぎが残りますように。\n\n#こんばんは #創作 #小説",
-        "assets": [
-          {
-            "mimeType": "image/jpeg",
-            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/main/assets/senran/scene-1/evening.jpg"
-          }
-        ]
-      },
-      {
-        "id": "6b12bf1bb8335b08b402ee55",
-        "status": "scheduled",
-        "dueAt": "2026-12-06T13:00:00.000Z",
-        "text": "おやすみなさい。\n今日の物語はいったんここまで。続きは、また明日のあなたの歩幅で。どうか穏やかな夢を。\n\n#おやすみなさい #創作 #小説",
-        "assets": [
-          {
-            "mimeType": "image/jpeg",
-            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/main/assets/senran/scene-1/night.jpg"
           }
         ]
       }
