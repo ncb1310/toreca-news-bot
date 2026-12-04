@@ -18513,9 +18513,9 @@
       "post_id": "6b1027a0baad57de51683f42",
       "publication_result": {
         "id": "6b1027a0baad57de51683f42",
-        "status": "scheduled",
-        "dueAt": "2026-12-04T03:00:00.000Z",
-        "text": "🃏 にげる前に、カードの右下を見て👀\n\nバトル場を交代したいときは、今のポケモンの「にげる」と、次に出す子のワザをセットで確認。交代後まで想像すると迷いにくいよ。\n#トレカ #トレカ初心者\n参照先👇\nhttps://www.pokemon-card.com/howtoplay/",
+        "status": "error",
+        "sentAt": null,
+        "externalLink": null,
         "assets": [
           {
             "mimeType": "image/png",
@@ -18548,9 +18548,9 @@
       "post_id": "6b1027a60601ddd966fed27e",
       "publication_result": {
         "id": "6b1027a60601ddd966fed27e",
-        "status": "scheduled",
-        "dueAt": "2026-12-04T05:00:00.000Z",
-        "text": "🃏 同じダメージでも結果が違う？🔍\n\nワザの数字を見て安心したら、相手のカードの下側もちらり。弱点と抵抗力を一緒に確かめるのが、対戦前の小さな習慣です✨\n#トレカ #トレカ初心者\n参照先👇\nhttps://www.pokemon-card.com/howtoplay/",
+        "status": "error",
+        "sentAt": null,
+        "externalLink": null,
         "assets": [
           {
             "mimeType": "image/png",
@@ -18607,9 +18607,9 @@
       "post_id": "6b10d2111be418ef027b30b2",
       "publication_result": {
         "id": "6b10d2111be418ef027b30b2",
-        "status": "scheduled",
-        "dueAt": "2026-12-04T07:00:00.000Z",
-        "text": "🃏 推しのカードを並べる小さな図鑑📚\n\n同じポケモンを公式のカード検索で見比べて、好きなイラストを3枚選ぶ遊び。最初の1枚、みんなならどのポケモンにする？\n#トレカ #トレカ初心者\n参照先👇\nhttps://www.pokemon-card.com/card-search/",
+        "status": "error",
+        "sentAt": null,
+        "externalLink": null,
         "assets": [
           {
             "mimeType": "image/png",
