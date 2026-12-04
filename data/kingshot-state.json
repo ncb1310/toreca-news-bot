@@ -1642,9 +1642,9 @@
       "post_id": "6b1128b4a5705c99c6a8eb2a",
       "publication_result": {
         "id": "6b1128b4a5705c99c6a8eb2a",
-        "status": "scheduled",
-        "dueAt": "2026-12-04T03:00:00.000Z",
-        "text": "【既存機能メモ】\nチャットの最新位置へ戻りたいとき\n\n過去の会話を見ていて新着がない場合、最新位置へ移動するボタンが表示されると案内されています。流れを追い直すときの確認ポイントに。\n出典：米公式10/19更新説明\nhttps://apps.apple.com/us/app/kingshot/id6739554056\n#キングショット #Kingshot",
+        "status": "error",
+        "sentAt": null,
+        "externalLink": null,
         "assets": [
           {
             "mimeType": "image/jpeg",
@@ -1666,9 +1666,9 @@
       "post_id": "6b1128b7cbc9519dfb779060",
       "publication_result": {
         "id": "6b1128b7cbc9519dfb779060",
-        "status": "scheduled",
-        "dueAt": "2026-12-04T05:00:00.000Z",
-        "text": "【既存機能メモ】\n戦場に入った後の通知を確認⚔️\n\n米公式は、一部の戦場に入ると王国・同盟のお知らせやチャット放送を自動でミュートする調整を案内しています。重要な指示の確認方法も整えておこう。\n出典：米公式10/19更新説明\nhttps://apps.apple.com/us/app/kingshot/id6739554056\n#キングショット #Kingshot",
+        "status": "error",
+        "sentAt": null,
+        "externalLink": null,
         "assets": [
           {
             "mimeType": "image/jpeg",
