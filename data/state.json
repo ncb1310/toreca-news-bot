@@ -18892,12 +18892,24 @@
       "verification_error": "HTTPError"
     }
   },
-  "last_checked_at": "2026-12-04T16:23:50.880589+09:00",
+  "last_checked_at": "2026-12-04T22:24:50.175385+09:00",
   "last_reservation_check": {
-    "checked_at": "2026-12-04T16:23:35.281834+09:00",
-    "queued": 6,
+    "checked_at": "2026-12-04T22:24:47.968950+09:00",
+    "queued": 4,
     "target": 8,
     "posts": [
+      {
+        "id": "6b126a7d5735135501380289",
+        "text": "🃏 初手の写真、何を見返す？📷\n\nひとり練習で最初の手札を撮っておくと、「何を引けたら動けた？」を後から考えられるよ。デッキを組み替える前の小さな作戦会議に✨\n#トレカ #トレカ初心者\n参照先👇\nhttps://www.pokemon-card.com/howtoplay/",
+        "dueAt": "2026-12-05T03:00:00.000Z",
+        "status": "scheduled",
+        "assets": [
+          {
+            "mimeType": "image/png",
+            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/14d68570fc1675acd6df2884d57ae33f68380134/assets/generated/b2b74f2268edae201e73de0f.png"
+          }
+        ]
+      },
       {
         "id": "6b1222d35d26d3b54cf685f9",
         "text": "🃏 ドン!!をつける前のひと呼吸🏴‍☠️\n\n攻撃に使うドン!!を決める前に、今のターンに登場させたいキャラを1枚選んでみて。やりたいことから逆に数えると考えやすいよ。\n#トレカ #トレカ初心者\n参照先👇\nhttps://www.onepiece-cardgame.com/rules/",
@@ -18923,30 +18935,6 @@
         ]
       },
       {
-        "id": "6b1128c767a0fbb1396b5ccb",
-        "text": "🃏 進化先だけ引いたときの練習メモ🌱\n\n進化させたいのに、たねポケモンが来ない……。何回目の番で揃ったかを数戦メモしてみると、デッキを調整するヒントになるよ📝\n#トレカ #トレカ初心者\n参照先👇\nhttps://www.pokemon-card.com/howtoplay/",
-        "dueAt": "2026-12-04T11:00:00.000Z",
-        "status": "scheduled",
-        "assets": [
-          {
-            "mimeType": "image/png",
-            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/1a7b7c6edfe70c367e9b9623e477878817e70d15/assets/generated/594862ed6c9643ea1bca6cd1.png"
-          }
-        ]
-      },
-      {
-        "id": "6b1128c2f28100eafc048763",
-        "text": "🃏 カウンター、どの手札を残す？🃏\n\n守りたい場面で迷ったら、次のターンに出したいカードを先に決めてみて。手札を使ったあとの動きまで考える練習になるよ。\n#トレカ #トレカ初心者\n参照先👇\nhttps://www.onepiece-cardgame.com/rules/",
-        "dueAt": "2026-12-04T09:00:00.000Z",
-        "status": "scheduled",
-        "assets": [
-          {
-            "mimeType": "image/png",
-            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/5b1cf740900fed11bc7268c9d9b53f2cd8e28f59/assets/generated/1b7a1acedc01d9efa640535b.png"
-          }
-        ]
-      },
-      {
         "id": "6b10d20c5b599d9cea9d0589",
         "text": "おはようございます☀️\\n当選メールを待つ日は、つい受信箱を何度も開いちゃいますね📬\\n#トレカ #トレカ女子",
         "dueAt": "2026-12-04T23:00:00.000Z",
@@ -18957,20 +18945,8 @@
             "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/2ac709f8a0870028eae8a8f8f0e8297b7c8cdf4c/assets/generated/3ea578977fddb5d009d59155.png"
           }
         ]
-      },
-      {
-        "id": "6b126a7d5735135501380289",
-        "status": "scheduled",
-        "dueAt": "2026-12-05T03:00:00.000Z",
-        "text": "🃏 初手の写真、何を見返す？📷\n\nひとり練習で最初の手札を撮っておくと、「何を引けたら動けた？」を後から考えられるよ。デッキを組み替える前の小さな作戦会議に✨\n#トレカ #トレカ初心者\n参照先👇\nhttps://www.pokemon-card.com/howtoplay/",
-        "assets": [
-          {
-            "mimeType": "image/png",
-            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/14d68570fc1675acd6df2884d57ae33f68380134/assets/generated/b2b74f2268edae201e73de0f.png"
-          }
-        ]
       }
     ],
-    "shortfall": 2
+    "shortfall": 4
   }
 }
