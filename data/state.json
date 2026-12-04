@@ -18642,9 +18642,9 @@
       "post_id": "6b1128c2f28100eafc048763",
       "publication_result": {
         "id": "6b1128c2f28100eafc048763",
-        "status": "scheduled",
-        "dueAt": "2026-12-04T09:00:00.000Z",
-        "text": "🃏 カウンター、どの手札を残す？🃏\n\n守りたい場面で迷ったら、次のターンに出したいカードを先に決めてみて。手札を使ったあとの動きまで考える練習になるよ。\n#トレカ #トレカ初心者\n参照先👇\nhttps://www.onepiece-cardgame.com/rules/",
+        "status": "error",
+        "sentAt": null,
+        "externalLink": null,
         "assets": [
           {
             "mimeType": "image/png",
@@ -18677,9 +18677,9 @@
       "post_id": "6b1128c767a0fbb1396b5ccb",
       "publication_result": {
         "id": "6b1128c767a0fbb1396b5ccb",
-        "status": "scheduled",
-        "dueAt": "2026-12-04T11:00:00.000Z",
-        "text": "🃏 進化先だけ引いたときの練習メモ🌱\n\n進化させたいのに、たねポケモンが来ない……。何回目の番で揃ったかを数戦メモしてみると、デッキを調整するヒントになるよ📝\n#トレカ #トレカ初心者\n参照先👇\nhttps://www.pokemon-card.com/howtoplay/",
+        "status": "error",
+        "sentAt": null,
+        "externalLink": null,
         "assets": [
           {
             "mimeType": "image/png",
