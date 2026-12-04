@@ -18766,9 +18766,30 @@
       "published": "2026-12-05",
       "verification_failed_date": "2026-12-05",
       "verification_error": "HTTPError"
+    },
+    "guide-58b4680869495bb652c940dc945b206d559d088759d0d199df30e4cf8b0311f8": {
+      "key": "guide-58b4680869495bb652c940dc945b206d559d088759d0d199df30e4cf8b0311f8",
+      "guide_id": "one-don",
+      "kind": "guide",
+      "status": "sending",
+      "source": "guide",
+      "title": "ドン!!をつける前のひと呼吸🏴‍☠️",
+      "bullets": [
+        "手札から出したいカード",
+        "必要なコスト",
+        "攻撃に使いたい枚数"
+      ],
+      "body": "攻撃に使うドン!!を決める前に、今のターンに登場させたいキャラを1枚選んでみて。やりたいことから逆に数えると考えやすいよ。",
+      "url": "https://www.onepiece-cardgame.com/rules/",
+      "published": "2026-12-05",
+      "image_url": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/1834167f5c75595b1a44c92d72d097e5c5a3c534/assets/generated/bb048806787919de096e3e73.png",
+      "text": "🃏 ドン!!をつける前のひと呼吸🏴‍☠️\n\n攻撃に使うドン!!を決める前に、今のターンに登場させたいキャラを1枚選んでみて。やりたいことから逆に数えると考えやすいよ。\n#トレカ #トレカ初心者\n参照先👇\nhttps://www.onepiece-cardgame.com/rules/",
+      "attempt_date": "2026-12-05",
+      "attempted_at": "2026-12-04T11:17:38.934145+09:00",
+      "scheduled_at": "2026-12-05T16:00:00+09:00"
     }
   },
-  "last_checked_at": "2026-12-05T14:00:00+09:00",
+  "last_checked_at": "2026-12-05T16:00:00+09:00",
   "last_reservation_check": {
     "checked_at": "2026-12-04T04:58:37.637746+09:00",
     "queued": 8,
