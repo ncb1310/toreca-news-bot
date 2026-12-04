@@ -18950,9 +18950,27 @@
       "published": "2026-12-07",
       "verification_failed_date": "2026-12-07",
       "verification_error": "HTTPError"
+    },
+    "guide-854d8787900055c5327a54ebbe0d8a0e0ba8de6e216395fda0173f23983bd725": {
+      "key": "guide-854d8787900055c5327a54ebbe0d8a0e0ba8de6e216395fda0173f23983bd725",
+      "guide_id": "lottery-calendar",
+      "kind": "guide",
+      "status": "verification_failed",
+      "source": "guide",
+      "title": "抽選管理は1件1メモで",
+      "bullets": [
+        "商品名・店舗名",
+        "応募締切と発表日",
+        "当選後の購入期限"
+      ],
+      "body": "抽選を複数追うなら、1件ずつ記録。別の商品の購入期限と取り違えないよう、店名も一緒に残そう。",
+      "url": "https://www.pokemoncenter-online.com/?main_page=lottery",
+      "published": "2026-12-07",
+      "verification_failed_date": "2026-12-07",
+      "verification_error": "HTTPError"
     }
   },
-  "last_checked_at": "2026-12-07T12:00:00+09:00",
+  "last_checked_at": "2026-12-07T14:00:00+09:00",
   "last_reservation_check": {
     "checked_at": "2026-12-04T22:24:47.968950+09:00",
     "queued": 4,
