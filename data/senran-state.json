@@ -1598,9 +1598,9 @@
       "post_id": "6b0f7cb5a547c92df8318216",
       "publication_result": {
         "id": "6b0f7cb5a547c92df8318216",
-        "status": "scheduled",
-        "dueAt": "2026-12-03T23:00:00.000Z",
-        "text": "おはようございます。\n始まりの朝は、白い頁に似ています。小さな楽しみをひとつ見つけられますように。\n\n#おはようございます #創作 #小説",
+        "status": "sent",
+        "sentAt": "2026-12-03T23:01:57.277Z",
+        "externalLink": "https://x.com/2098199506550718464/status/2128625813213921389",
         "assets": [
           {
             "mimeType": "image/jpeg",
