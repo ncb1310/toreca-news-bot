@@ -18892,12 +18892,36 @@
       "verification_error": "HTTPError"
     }
   },
-  "last_checked_at": "2026-12-06T14:00:00+09:00",
+  "last_checked_at": "2026-12-04T16:23:50.880589+09:00",
   "last_reservation_check": {
-    "checked_at": "2026-12-04T11:17:38.934145+09:00",
-    "queued": 8,
+    "checked_at": "2026-12-04T16:23:35.281834+09:00",
+    "queued": 6,
     "target": 8,
     "posts": [
+      {
+        "id": "6b1222d35d26d3b54cf685f9",
+        "text": "🃏 ドン!!をつける前のひと呼吸🏴‍☠️\n\n攻撃に使うドン!!を決める前に、今のターンに登場させたいキャラを1枚選んでみて。やりたいことから逆に数えると考えやすいよ。\n#トレカ #トレカ初心者\n参照先👇\nhttps://www.onepiece-cardgame.com/rules/",
+        "dueAt": "2026-12-05T07:00:00.000Z",
+        "status": "scheduled",
+        "assets": [
+          {
+            "mimeType": "image/png",
+            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/1834167f5c75595b1a44c92d72d097e5c5a3c534/assets/generated/bb048806787919de096e3e73.png"
+          }
+        ]
+      },
+      {
+        "id": "6b1222c62171fcbd6bfff694",
+        "text": "おはようございます☀️\\n進化先ばかり手札に集合。肝心のたねポケモン、今日は来てくれるかな？🌱\\n#トレカ #トレカ女子",
+        "dueAt": "2026-12-05T23:00:00.000Z",
+        "status": "scheduled",
+        "assets": [
+          {
+            "mimeType": "image/png",
+            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/2e3e4c56c0da4e1bb50f54244c8754da6a536b1f/assets/generated/8facc0d29579c0f7fad1e1ae.png"
+          }
+        ]
+      },
       {
         "id": "6b1128c767a0fbb1396b5ccb",
         "text": "🃏 進化先だけ引いたときの練習メモ🌱\n\n進化させたいのに、たねポケモンが来ない……。何回目の番で揃ったかを数戦メモしてみると、デッキを調整するヒントになるよ📝\n#トレカ #トレカ初心者\n参照先👇\nhttps://www.pokemon-card.com/howtoplay/",
@@ -18923,18 +18947,6 @@
         ]
       },
       {
-        "id": "6b10d2111be418ef027b30b2",
-        "text": "🃏 推しのカードを並べる小さな図鑑📚\n\n同じポケモンを公式のカード検索で見比べて、好きなイラストを3枚選ぶ遊び。最初の1枚、みんなならどのポケモンにする？\n#トレカ #トレカ初心者\n参照先👇\nhttps://www.pokemon-card.com/card-search/",
-        "dueAt": "2026-12-04T07:00:00.000Z",
-        "status": "scheduled",
-        "assets": [
-          {
-            "mimeType": "image/png",
-            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/99d4ea0d8d92a7eff58041df1b350ea904de1a1c/assets/generated/24dafcf97742c93829b3321a.png"
-          }
-        ]
-      },
-      {
         "id": "6b10d20c5b599d9cea9d0589",
         "text": "おはようございます☀️\\n当選メールを待つ日は、つい受信箱を何度も開いちゃいますね📬\\n#トレカ #トレカ女子",
         "dueAt": "2026-12-04T23:00:00.000Z",
@@ -18947,54 +18959,18 @@
         ]
       },
       {
-        "id": "6b1027a60601ddd966fed27e",
-        "text": "🃏 同じダメージでも結果が違う？🔍\n\nワザの数字を見て安心したら、相手のカードの下側もちらり。弱点と抵抗力を一緒に確かめるのが、対戦前の小さな習慣です✨\n#トレカ #トレカ初心者\n参照先👇\nhttps://www.pokemon-card.com/howtoplay/",
-        "dueAt": "2026-12-04T05:00:00.000Z",
+        "id": "6b126a7d5735135501380289",
         "status": "scheduled",
+        "dueAt": "2026-12-05T03:00:00.000Z",
+        "text": "🃏 初手の写真、何を見返す？📷\n\nひとり練習で最初の手札を撮っておくと、「何を引けたら動けた？」を後から考えられるよ。デッキを組み替える前の小さな作戦会議に✨\n#トレカ #トレカ初心者\n参照先👇\nhttps://www.pokemon-card.com/howtoplay/",
         "assets": [
           {
             "mimeType": "image/png",
-            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/cd70480c87860d8acff3fb9f5960db73bb321d69/assets/generated/eae875db5607782d5e2a6cd0.png"
-          }
-        ]
-      },
-      {
-        "id": "6b1027a0baad57de51683f42",
-        "text": "🃏 にげる前に、カードの右下を見て👀\n\nバトル場を交代したいときは、今のポケモンの「にげる」と、次に出す子のワザをセットで確認。交代後まで想像すると迷いにくいよ。\n#トレカ #トレカ初心者\n参照先👇\nhttps://www.pokemon-card.com/howtoplay/",
-        "dueAt": "2026-12-04T03:00:00.000Z",
-        "status": "scheduled",
-        "assets": [
-          {
-            "mimeType": "image/png",
-            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/81aaaffa4f9f3333c33234765f84d4a4cd528253/assets/generated/18f700574f2241e7d7597992.png"
-          }
-        ]
-      },
-      {
-        "id": "6b1222c62171fcbd6bfff694",
-        "status": "scheduled",
-        "dueAt": "2026-12-05T23:00:00.000Z",
-        "text": "おはようございます☀️\\n進化先ばかり手札に集合。肝心のたねポケモン、今日は来てくれるかな？🌱\\n#トレカ #トレカ女子",
-        "assets": [
-          {
-            "mimeType": "image/png",
-            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/2e3e4c56c0da4e1bb50f54244c8754da6a536b1f/assets/generated/8facc0d29579c0f7fad1e1ae.png"
-          }
-        ]
-      },
-      {
-        "id": "6b1222d35d26d3b54cf685f9",
-        "status": "scheduled",
-        "dueAt": "2026-12-05T07:00:00.000Z",
-        "text": "🃏 ドン!!をつける前のひと呼吸🏴‍☠️\n\n攻撃に使うドン!!を決める前に、今のターンに登場させたいキャラを1枚選んでみて。やりたいことから逆に数えると考えやすいよ。\n#トレカ #トレカ初心者\n参照先👇\nhttps://www.onepiece-cardgame.com/rules/",
-        "assets": [
-          {
-            "mimeType": "image/png",
-            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/1834167f5c75595b1a44c92d72d097e5c5a3c534/assets/generated/bb048806787919de096e3e73.png"
+            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/14d68570fc1675acd6df2884d57ae33f68380134/assets/generated/b2b74f2268edae201e73de0f.png"
           }
         ]
       }
     ],
-    "shortfall": 0
+    "shortfall": 2
   }
 }
