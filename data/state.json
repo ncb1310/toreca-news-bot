@@ -18803,9 +18803,9 @@
       "buffer_post_id": "6b1222d35d26d3b54cf685f9"
     }
   },
-  "last_checked_at": "2026-12-05T16:00:00+09:00",
+  "last_checked_at": "2026-12-04T11:17:56.415661+09:00",
   "last_reservation_check": {
-    "checked_at": "2026-12-04T04:58:37.637746+09:00",
+    "checked_at": "2026-12-04T11:17:38.934145+09:00",
     "queued": 8,
     "target": 8,
     "posts": [
@@ -18882,26 +18882,26 @@
         ]
       },
       {
-        "id": "6b0fd62b841a104dfb2f288c",
-        "text": "🃏 ベンチに誰を出しておく？🌱\n\nたねポケモンが手札に2枚。どちらを先にベンチへ出す？ 次の番に進化させたい子から考えると、選びやすいよ✨\n#トレカ #トレカ初心者\n参照先👇\nhttps://www.pokemon-card.com/howtoplay/",
-        "dueAt": "2026-12-04T01:00:00.000Z",
+        "id": "6b1222c62171fcbd6bfff694",
         "status": "scheduled",
+        "dueAt": "2026-12-05T23:00:00.000Z",
+        "text": "おはようございます☀️\\n進化先ばかり手札に集合。肝心のたねポケモン、今日は来てくれるかな？🌱\\n#トレカ #トレカ女子",
         "assets": [
           {
             "mimeType": "image/png",
-            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/e53808bdbf2954f8d9d8de379b212d0e49ad0c72/assets/generated/311f54a924c3fc7f432aa2fd.png"
+            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/2e3e4c56c0da4e1bb50f54244c8754da6a536b1f/assets/generated/8facc0d29579c0f7fad1e1ae.png"
           }
         ]
       },
       {
-        "id": "6b0f7cc64d8d8b8a73551435",
-        "text": "おはようございます☀️\\n最初のベンチにどの子を出すか。対戦はあの瞬間から楽しいですよね🌱\\n#トレカ #トレカ女子",
-        "dueAt": "2026-12-03T23:00:00.000Z",
+        "id": "6b1222d35d26d3b54cf685f9",
         "status": "scheduled",
+        "dueAt": "2026-12-05T07:00:00.000Z",
+        "text": "🃏 ドン!!をつける前のひと呼吸🏴‍☠️\n\n攻撃に使うドン!!を決める前に、今のターンに登場させたいキャラを1枚選んでみて。やりたいことから逆に数えると考えやすいよ。\n#トレカ #トレカ初心者\n参照先👇\nhttps://www.onepiece-cardgame.com/rules/",
         "assets": [
           {
             "mimeType": "image/png",
-            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/87a29f259dbbf40e8bca4cd7c52793febaaf5ce3/assets/generated/4d814e22e6cf084650c1280f.png"
+            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/1834167f5c75595b1a44c92d72d097e5c5a3c534/assets/generated/bb048806787919de096e3e73.png"
           }
         ]
       }
