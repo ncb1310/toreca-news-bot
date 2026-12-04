@@ -1594,9 +1594,9 @@
       "post_id": "6b10d2031be418ef027b2d7a",
       "publication_result": {
         "id": "6b10d2031be418ef027b2d7a",
-        "status": "scheduled",
-        "dueAt": "2026-12-03T23:00:00.000Z",
-        "text": "おはようございます！☀️\n今日もキングショットを楽しんでいきましょう。\n育成も攻略も、自分のペースで。仲間との一日が良い時間になりますように⚔️\n#キングショット #Kingshot",
+        "status": "error",
+        "sentAt": null,
+        "externalLink": null,
         "assets": [
           {
             "mimeType": "image/jpeg",
@@ -1618,9 +1618,9 @@
       "post_id": "6b10d206f2ff418fa89fffbb",
       "publication_result": {
         "id": "6b10d206f2ff418fa89fffbb",
-        "status": "scheduled",
-        "dueAt": "2026-12-04T01:00:00.000Z",
-        "text": "【既存機能メモ】\n英雄募集の回数を選びたいとき\n\n米公式の更新説明では、全て使用する操作がMulti Recruitへ変わり、募集回数を選べるようになったと案内されています。確定前に回数を確認しよう。\n出典：米公式10/19更新説明\nhttps://apps.apple.com/us/app/kingshot/id6739554056\n#キングショット #Kingshot",
+        "status": "error",
+        "sentAt": null,
+        "externalLink": null,
         "assets": [
           {
             "mimeType": "image/jpeg",
