@@ -18338,9 +18338,9 @@
       "post_id": "6b0f7cc64d8d8b8a73551435",
       "publication_result": {
         "id": "6b0f7cc64d8d8b8a73551435",
-        "status": "scheduled",
-        "dueAt": "2026-12-03T23:00:00.000Z",
-        "text": "おはようございます☀️\\n最初のベンチにどの子を出すか。対戦はあの瞬間から楽しいですよね🌱\\n#トレカ #トレカ女子",
+        "status": "error",
+        "sentAt": null,
+        "externalLink": null,
         "assets": [
           {
             "mimeType": "image/png",
@@ -18478,9 +18478,9 @@
       "post_id": "6b0fd62b841a104dfb2f288c",
       "publication_result": {
         "id": "6b0fd62b841a104dfb2f288c",
-        "status": "scheduled",
-        "dueAt": "2026-12-04T01:00:00.000Z",
-        "text": "🃏 ベンチに誰を出しておく？🌱\n\nたねポケモンが手札に2枚。どちらを先にベンチへ出す？ 次の番に進化させたい子から考えると、選びやすいよ✨\n#トレカ #トレカ初心者\n参照先👇\nhttps://www.pokemon-card.com/howtoplay/",
+        "status": "error",
+        "sentAt": null,
+        "externalLink": null,
         "assets": [
           {
             "mimeType": "image/png",
