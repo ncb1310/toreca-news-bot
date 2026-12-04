@@ -1775,7 +1775,7 @@
     ],
     "publisher": []
   },
-  "last_checked_at": "2026-12-04T11:17:37.860553+09:00",
+  "last_checked_at": "2026-12-04T16:23:34.140259+09:00",
   "source_errors": {},
   "image_errors": {
     "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/main/assets/kingshot/repertoire/previous-66.jpg": {
@@ -1784,8 +1784,8 @@
     }
   },
   "last_reservation_check": {
-    "checked_at": "2026-12-04T11:17:36.536370+09:00",
-    "queued": 5,
+    "checked_at": "2026-12-04T16:23:32.507524+09:00",
+    "queued": 3,
     "target": 8,
     "posts": [
       {
@@ -1823,32 +1823,8 @@
             "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/main/assets/kingshot/repertoire/previous-3.jpg"
           }
         ]
-      },
-      {
-        "id": "6b1128b7cbc9519dfb779060",
-        "text": "【既存機能メモ】\n戦場に入った後の通知を確認⚔️\n\n米公式は、一部の戦場に入ると王国・同盟のお知らせやチャット放送を自動でミュートする調整を案内しています。重要な指示の確認方法も整えておこう。\n出典：米公式10/19更新説明\nhttps://apps.apple.com/us/app/kingshot/id6739554056\n#キングショット #Kingshot",
-        "dueAt": "2026-12-04T05:00:00.000Z",
-        "status": "scheduled",
-        "assets": [
-          {
-            "mimeType": "image/jpeg",
-            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/main/assets/kingshot/from-x/36-2107718817149587623.jpg"
-          }
-        ]
-      },
-      {
-        "id": "6b1128b4a5705c99c6a8eb2a",
-        "text": "【既存機能メモ】\nチャットの最新位置へ戻りたいとき\n\n過去の会話を見ていて新着がない場合、最新位置へ移動するボタンが表示されると案内されています。流れを追い直すときの確認ポイントに。\n出典：米公式10/19更新説明\nhttps://apps.apple.com/us/app/kingshot/id6739554056\n#キングショット #Kingshot",
-        "dueAt": "2026-12-04T03:00:00.000Z",
-        "status": "scheduled",
-        "assets": [
-          {
-            "mimeType": "image/jpeg",
-            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/main/assets/kingshot/strategy-reference-20261116.jpg"
-          }
-        ]
       }
     ],
-    "shortfall": 3
+    "shortfall": 5
   }
 }
