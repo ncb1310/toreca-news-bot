@@ -1819,10 +1819,23 @@
       "kind": "morning",
       "text": "おはようございます！☀️\n今日もキングショットを楽しんでいきましょう。\n育成も攻略も、自分のペースで。仲間との一日が良い時間になりますように⚔️\n#キングショット #Kingshot",
       "image_url": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/main/assets/kingshot/references/IMG_2757.jpeg",
-      "status": "sending",
+      "status": "accepted",
       "attempt_date": "2026-12-08",
       "attempted_at": "2026-12-06T03:54:31.685050+09:00",
-      "scheduled_at": "2026-12-08T08:00:00+09:00"
+      "scheduled_at": "2026-12-08T08:00:00+09:00",
+      "post_id": "6b145de9b4760ec00e072d70",
+      "publication_result": {
+        "id": "6b145de9b4760ec00e072d70",
+        "status": "scheduled",
+        "dueAt": "2026-12-07T23:00:00.000Z",
+        "text": "おはようございます！☀️\n今日もキングショットを楽しんでいきましょう。\n育成も攻略も、自分のペースで。仲間との一日が良い時間になりますように⚔️\n#キングショット #Kingshot",
+        "assets": [
+          {
+            "mimeType": "image/jpeg",
+            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/main/assets/kingshot/references/IMG_2757.jpeg"
+          }
+        ]
+      }
     }
   },
   "baseline": {
