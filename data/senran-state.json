@@ -1913,10 +1913,23 @@
       "kind": "evening",
       "text": "こんばんは。\n帰り道にも、ひと休みの時間にも。あなたの心に、やさしい余韻が灯りますように。\n\n#こんばんは #創作 #小説",
       "image_url": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/main/assets/senran/scene-2/evening.jpg",
-      "status": "sending",
+      "status": "accepted",
       "attempt_date": "2026-12-07",
       "attempted_at": "2026-12-05T22:03:34.420594+09:00",
-      "scheduled_at": "2026-12-07T18:00:00+09:00"
+      "scheduled_at": "2026-12-07T18:00:00+09:00",
+      "post_id": "6b140baa13cbf22499ecc45d",
+      "publication_result": {
+        "id": "6b140baa13cbf22499ecc45d",
+        "status": "scheduled",
+        "dueAt": "2026-12-07T09:00:00.000Z",
+        "text": "こんばんは。\n帰り道にも、ひと休みの時間にも。あなたの心に、やさしい余韻が灯りますように。\n\n#こんばんは #創作 #小説",
+        "assets": [
+          {
+            "mimeType": "image/jpeg",
+            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/main/assets/senran/scene-2/evening.jpg"
+          }
+        ]
+      }
     }
   },
   "last_checked_at": "2026-12-07T18:00:00+09:00",
