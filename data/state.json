@@ -18790,9 +18790,9 @@
       "post_id": "6b1222d35d26d3b54cf685f9",
       "publication_result": {
         "id": "6b1222d35d26d3b54cf685f9",
-        "status": "scheduled",
-        "dueAt": "2026-12-05T07:00:00.000Z",
-        "text": "🃏 ドン!!をつける前のひと呼吸🏴‍☠️\n\n攻撃に使うドン!!を決める前に、今のターンに登場させたいキャラを1枚選んでみて。やりたいことから逆に数えると考えやすいよ。\n#トレカ #トレカ初心者\n参照先👇\nhttps://www.onepiece-cardgame.com/rules/",
+        "status": "error",
+        "sentAt": null,
+        "externalLink": null,
         "assets": [
           {
             "mimeType": "image/png",
@@ -18825,9 +18825,9 @@
       "post_id": "6b126a7d5735135501380289",
       "publication_result": {
         "id": "6b126a7d5735135501380289",
-        "status": "scheduled",
-        "dueAt": "2026-12-05T03:00:00.000Z",
-        "text": "🃏 初手の写真、何を見返す？📷\n\nひとり練習で最初の手札を撮っておくと、「何を引けたら動けた？」を後から考えられるよ。デッキを組み替える前の小さな作戦会議に✨\n#トレカ #トレカ初心者\n参照先👇\nhttps://www.pokemon-card.com/howtoplay/",
+        "status": "error",
+        "sentAt": null,
+        "externalLink": null,
         "assets": [
           {
             "mimeType": "image/png",
