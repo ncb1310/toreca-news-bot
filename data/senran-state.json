@@ -1736,9 +1736,9 @@
       "post_id": "6b117924a4f6933b6cc2dd96",
       "publication_result": {
         "id": "6b117924a4f6933b6cc2dd96",
-        "status": "scheduled",
-        "dueAt": "2026-12-05T09:00:00.000Z",
-        "text": "こんばんは。\n今日の頁を振り返る、その少しの時間。小さな喜びがひとつでも見つかりますように。\n\n#こんばんは #創作 #小説",
+        "status": "sent",
+        "sentAt": "2026-12-05T09:01:41.805Z",
+        "externalLink": "https://x.com/2098199506550718464/status/2129139132936978919",
         "assets": [
           {
             "mimeType": "image/jpeg",
@@ -1759,9 +1759,9 @@
       "post_id": "6b117928b513ce2087240fca",
       "publication_result": {
         "id": "6b117928b513ce2087240fca",
-        "status": "scheduled",
-        "dueAt": "2026-12-05T13:00:00.000Z",
-        "text": "おやすみなさい。\n本を閉じるように、今日の心にも静かな区切りを。また次の頁で会いましょう。\n\n#おやすみなさい #創作 #小説",
+        "status": "sent",
+        "sentAt": "2026-12-05T13:02:44.156Z",
+        "externalLink": "https://x.com/2098199506550718464/status/2129199792567771416",
         "assets": [
           {
             "mimeType": "image/jpeg",
