@@ -18572,9 +18572,9 @@
       "post_id": "6b10d20c5b599d9cea9d0589",
       "publication_result": {
         "id": "6b10d20c5b599d9cea9d0589",
-        "status": "scheduled",
-        "dueAt": "2026-12-04T23:00:00.000Z",
-        "text": "おはようございます☀️\\n当選メールを待つ日は、つい受信箱を何度も開いちゃいますね📬\\n#トレカ #トレカ女子",
+        "status": "error",
+        "sentAt": null,
+        "externalLink": null,
         "assets": [
           {
             "mimeType": "image/png",
