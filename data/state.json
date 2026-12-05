@@ -18970,9 +18970,9 @@
       "verification_error": "HTTPError"
     }
   },
-  "last_checked_at": "2026-12-05T16:14:01.359981+09:00",
+  "last_checked_at": "2026-12-05T22:03:48.162101+09:00",
   "last_reservation_check": {
-    "checked_at": "2026-12-05T16:13:59.404222+09:00",
+    "checked_at": "2026-12-05T22:03:47.853539+09:00",
     "queued": 2,
     "target": 8,
     "posts": [
