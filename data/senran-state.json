@@ -1936,10 +1936,23 @@
       "kind": "night",
       "text": "おやすみなさい。\n心に残った言葉を、そっと枕元へ。今日を歩いたあなたに、やさしい休息が訪れますように。\n\n#おやすみなさい #創作 #小説",
       "image_url": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/main/assets/senran/scene-2/night.jpg",
-      "status": "sending",
+      "status": "accepted",
       "attempt_date": "2026-12-07",
       "attempted_at": "2026-12-05T22:03:34.420594+09:00",
-      "scheduled_at": "2026-12-07T22:00:00+09:00"
+      "scheduled_at": "2026-12-07T22:00:00+09:00",
+      "post_id": "6b140baeb72dcf877c318ec8",
+      "publication_result": {
+        "id": "6b140baeb72dcf877c318ec8",
+        "status": "scheduled",
+        "dueAt": "2026-12-07T13:00:00.000Z",
+        "text": "おやすみなさい。\n心に残った言葉を、そっと枕元へ。今日を歩いたあなたに、やさしい休息が訪れますように。\n\n#おやすみなさい #創作 #小説",
+        "assets": [
+          {
+            "mimeType": "image/jpeg",
+            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/main/assets/senran/scene-2/night.jpg"
+          }
+        ]
+      }
     }
   },
   "last_checked_at": "2026-12-07T22:00:00+09:00",
