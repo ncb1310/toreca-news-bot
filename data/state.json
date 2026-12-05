@@ -18992,9 +18992,27 @@
         ]
       },
       "buffer_post_id": "6b145df18f3fff7d727b4e34"
+    },
+    "guide-1d4ec0da28b5443331e649d9db5f9638bdbb7a1913c465358d3dfc7569f5047a": {
+      "key": "guide-1d4ec0da28b5443331e649d9db5f9638bdbb7a1913c465358d3dfc7569f5047a",
+      "guide_id": "lottery-result",
+      "kind": "guide",
+      "status": "verification_failed",
+      "source": "guide",
+      "title": "当選発表日の確認ポイント",
+      "bullets": [
+        "どこで結果を見るか",
+        "いつから確認できるか",
+        "購入期限はいつか"
+      ],
+      "body": "結果はメール・アプリ・サイトなど、企画ごとに案内が違う。応募時点で確認方法をメモしておこう。",
+      "url": "https://www.pokemoncenter-online.com/?main_page=lottery",
+      "published": "2026-12-08",
+      "verification_failed_date": "2026-12-08",
+      "verification_error": "HTTPError"
     }
   },
-  "last_checked_at": "2026-12-08T08:00:00+09:00",
+  "last_checked_at": "2026-12-08T10:00:00+09:00",
   "last_reservation_check": {
     "checked_at": "2026-12-05T22:03:47.853539+09:00",
     "queued": 2,
