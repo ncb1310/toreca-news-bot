@@ -18970,10 +18970,10 @@
       "verification_error": "HTTPError"
     }
   },
-  "last_checked_at": "2026-12-05T10:25:21.215674+09:00",
+  "last_checked_at": "2026-12-05T16:14:01.359981+09:00",
   "last_reservation_check": {
-    "checked_at": "2026-12-05T10:25:19.143171+09:00",
-    "queued": 4,
+    "checked_at": "2026-12-05T16:13:59.404222+09:00",
+    "queued": 2,
     "target": 8,
     "posts": [
       {
@@ -18985,30 +18985,6 @@
           {
             "mimeType": "image/png",
             "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/b44ef66fc632827afa9c685f4af69915a09ca878/assets/generated/af49a77931d8f7a985a7b274.png"
-          }
-        ]
-      },
-      {
-        "id": "6b126a7d5735135501380289",
-        "text": "🃏 初手の写真、何を見返す？📷\n\nひとり練習で最初の手札を撮っておくと、「何を引けたら動けた？」を後から考えられるよ。デッキを組み替える前の小さな作戦会議に✨\n#トレカ #トレカ初心者\n参照先👇\nhttps://www.pokemon-card.com/howtoplay/",
-        "dueAt": "2026-12-05T03:00:00.000Z",
-        "status": "scheduled",
-        "assets": [
-          {
-            "mimeType": "image/png",
-            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/14d68570fc1675acd6df2884d57ae33f68380134/assets/generated/b2b74f2268edae201e73de0f.png"
-          }
-        ]
-      },
-      {
-        "id": "6b1222d35d26d3b54cf685f9",
-        "text": "🃏 ドン!!をつける前のひと呼吸🏴‍☠️\n\n攻撃に使うドン!!を決める前に、今のターンに登場させたいキャラを1枚選んでみて。やりたいことから逆に数えると考えやすいよ。\n#トレカ #トレカ初心者\n参照先👇\nhttps://www.onepiece-cardgame.com/rules/",
-        "dueAt": "2026-12-05T07:00:00.000Z",
-        "status": "scheduled",
-        "assets": [
-          {
-            "mimeType": "image/png",
-            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/1834167f5c75595b1a44c92d72d097e5c5a3c534/assets/generated/bb048806787919de096e3e73.png"
           }
         ]
       },
@@ -19025,6 +19001,6 @@
         ]
       }
     ],
-    "shortfall": 4
+    "shortfall": 6
   }
 }
