@@ -1955,12 +1955,24 @@
       }
     }
   },
-  "last_checked_at": "2026-12-07T22:00:00+09:00",
+  "last_checked_at": "2026-12-05T22:03:43.680370+09:00",
   "last_reservation_check": {
-    "checked_at": "2026-12-05T16:13:51.136553+09:00",
+    "checked_at": "2026-12-05T22:03:34.420594+09:00",
     "queued": 8,
     "target": 8,
     "posts": [
+      {
+        "id": "6b13b9b3553e4aa09cf98e26",
+        "text": "こんにちは。\n何気ない言葉が、ふと心に残ることがあります。今日のあなたにも、そんな出会いがありますように。\n\n#こんにちは #創作 #小説",
+        "dueAt": "2026-12-07T03:00:00.000Z",
+        "status": "scheduled",
+        "assets": [
+          {
+            "mimeType": "image/jpeg",
+            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/main/assets/senran/scene-2/noon.jpg"
+          }
+        ]
+      },
       {
         "id": "6b1367f9a9e9f3efc0edd9b9",
         "text": "おはようございます。\n朝の光をひとつ、心の栞に。今日があなたにとって、穏やかな一頁になりますように。\n\n#おはようございます #創作 #小説",
@@ -2022,38 +2034,26 @@
         ]
       },
       {
-        "id": "6b117928b513ce2087240fca",
-        "text": "おやすみなさい。\n本を閉じるように、今日の心にも静かな区切りを。また次の頁で会いましょう。\n\n#おやすみなさい #創作 #小説",
-        "dueAt": "2026-12-05T13:00:00.000Z",
+        "id": "6b140baa13cbf22499ecc45d",
         "status": "scheduled",
+        "dueAt": "2026-12-07T09:00:00.000Z",
+        "text": "こんばんは。\n帰り道にも、ひと休みの時間にも。あなたの心に、やさしい余韻が灯りますように。\n\n#こんばんは #創作 #小説",
         "assets": [
           {
             "mimeType": "image/jpeg",
-            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/main/assets/senran/night.jpg"
+            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/main/assets/senran/scene-2/evening.jpg"
           }
         ]
       },
       {
-        "id": "6b117924a4f6933b6cc2dd96",
-        "text": "こんばんは。\n今日の頁を振り返る、その少しの時間。小さな喜びがひとつでも見つかりますように。\n\n#こんばんは #創作 #小説",
-        "dueAt": "2026-12-05T09:00:00.000Z",
+        "id": "6b140baeb72dcf877c318ec8",
         "status": "scheduled",
+        "dueAt": "2026-12-07T13:00:00.000Z",
+        "text": "おやすみなさい。\n心に残った言葉を、そっと枕元へ。今日を歩いたあなたに、やさしい休息が訪れますように。\n\n#おやすみなさい #創作 #小説",
         "assets": [
           {
             "mimeType": "image/jpeg",
-            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/main/assets/senran/evening.jpg"
-          }
-        ]
-      },
-      {
-        "id": "6b13b9b3553e4aa09cf98e26",
-        "status": "scheduled",
-        "dueAt": "2026-12-07T03:00:00.000Z",
-        "text": "こんにちは。\n何気ない言葉が、ふと心に残ることがあります。今日のあなたにも、そんな出会いがありますように。\n\n#こんにちは #創作 #小説",
-        "assets": [
-          {
-            "mimeType": "image/jpeg",
-            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/main/assets/senran/scene-2/noon.jpg"
+            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/main/assets/senran/scene-2/night.jpg"
           }
         ]
       }
