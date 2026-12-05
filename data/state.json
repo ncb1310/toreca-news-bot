@@ -19010,9 +19010,27 @@
       "published": "2026-12-08",
       "verification_failed_date": "2026-12-08",
       "verification_error": "HTTPError"
+    },
+    "guide-71229355ef36ffbd6de214803853951488b46462a5b2af40fce84c8d977776fe": {
+      "key": "guide-71229355ef36ffbd6de214803853951488b46462a5b2af40fce84c8d977776fe",
+      "guide_id": "online-order",
+      "kind": "guide",
+      "status": "verification_failed",
+      "source": "guide",
+      "title": "通販の注文前、ここを見直す",
+      "bullets": [
+        "商品の正式名称と数量",
+        "配送・受取方法",
+        "送料を含む支払内容"
+      ],
+      "body": "注文確定の前に一度だけ見直そう。パックとBOX、配送と店頭受取など、選択内容を確認しておくと安心。",
+      "url": "https://www.pokemoncenter-online.com/",
+      "published": "2026-12-08",
+      "verification_failed_date": "2026-12-08",
+      "verification_error": "HTTPError"
     }
   },
-  "last_checked_at": "2026-12-08T10:00:00+09:00",
+  "last_checked_at": "2026-12-08T12:00:00+09:00",
   "last_reservation_check": {
     "checked_at": "2026-12-05T22:03:47.853539+09:00",
     "queued": 2,
