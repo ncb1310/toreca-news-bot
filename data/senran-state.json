@@ -1782,9 +1782,9 @@
       "post_id": "6b1222be2171fcbd6bfff35c",
       "publication_result": {
         "id": "6b1222be2171fcbd6bfff35c",
-        "status": "scheduled",
-        "dueAt": "2026-12-05T23:00:00.000Z",
-        "text": "おはようございます。\n新しい一日にも、まだ知らない物語が待っています。今日は自分の歩幅で、ゆっくりと。\n\n#おはようございます #創作 #小説",
+        "status": "sent",
+        "sentAt": "2026-12-05T23:01:19.086Z",
+        "externalLink": "https://x.com/2098199506550718464/status/2129350430798852495",
         "assets": [
           {
             "mimeType": "image/jpeg",
