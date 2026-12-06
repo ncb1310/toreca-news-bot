@@ -1851,9 +1851,9 @@
       "post_id": "6b12bf1bb8335b08b402ee55",
       "publication_result": {
         "id": "6b12bf1bb8335b08b402ee55",
-        "status": "scheduled",
-        "dueAt": "2026-12-06T13:00:00.000Z",
-        "text": "おやすみなさい。\n今日の物語はいったんここまで。続きは、また明日のあなたの歩幅で。どうか穏やかな夢を。\n\n#おやすみなさい #創作 #小説",
+        "status": "sent",
+        "sentAt": "2026-12-06T13:02:34.402Z",
+        "externalLink": "https://x.com/2098199506550718464/status/2129562140096794702",
         "assets": [
           {
             "mimeType": "image/jpeg",
