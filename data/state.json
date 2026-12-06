@@ -18701,9 +18701,9 @@
       "post_id": "6b1222c62171fcbd6bfff694",
       "publication_result": {
         "id": "6b1222c62171fcbd6bfff694",
-        "status": "scheduled",
-        "dueAt": "2026-12-05T23:00:00.000Z",
-        "text": "おはようございます☀️\\n進化先ばかり手札に集合。肝心のたねポケモン、今日は来てくれるかな？🌱\\n#トレカ #トレカ女子",
+        "status": "error",
+        "sentAt": null,
+        "externalLink": null,
         "assets": [
           {
             "mimeType": "image/png",
