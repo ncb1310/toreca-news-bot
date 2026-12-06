@@ -19126,10 +19126,10 @@
       "verification_error": "HTTPError"
     }
   },
-  "last_checked_at": "2026-12-09T14:00:00+09:00",
+  "last_checked_at": "2026-12-07T03:53:54.508431+09:00",
   "last_reservation_check": {
-    "checked_at": "2026-12-06T21:59:18.850223+09:00",
-    "queued": 2,
+    "checked_at": "2026-12-07T03:53:42.600499+09:00",
+    "queued": 3,
     "target": 8,
     "posts": [
       {
@@ -19155,8 +19155,20 @@
             "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/b44ef66fc632827afa9c685f4af69915a09ca878/assets/generated/af49a77931d8f7a985a7b274.png"
           }
         ]
+      },
+      {
+        "id": "6b15af38b623788d98cc67bb",
+        "status": "scheduled",
+        "dueAt": "2026-12-08T23:00:00.000Z",
+        "text": "おはようございます☀️\\n気になる抽選は、締切と当選発表をセットでメモ。朝のうちに見ると安心です🗓️\\n#トレカ #トレカ女子",
+        "assets": [
+          {
+            "mimeType": "image/png",
+            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/532261fc837cb0737d0b1d887c3dd8052d640919/assets/generated/4c88943677c6beb91e09bc0a.png"
+          }
+        ]
       }
     ],
-    "shortfall": 6
+    "shortfall": 5
   }
 }
