@@ -19052,10 +19052,24 @@
       "kind": "morning",
       "image_url": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/532261fc837cb0737d0b1d887c3dd8052d640919/assets/generated/4c88943677c6beb91e09bc0a.png",
       "text": "おはようございます☀️\\n気になる抽選は、締切と当選発表をセットでメモ。朝のうちに見ると安心です🗓️\\n#トレカ #トレカ女子",
-      "status": "sending",
+      "status": "accepted",
       "attempt_date": "2026-12-09",
       "attempted_at": "2026-12-07T03:53:42.600499+09:00",
-      "scheduled_at": "2026-12-09T08:00:00+09:00"
+      "scheduled_at": "2026-12-09T08:00:00+09:00",
+      "post_id": "6b15af38b623788d98cc67bb",
+      "publication_result": {
+        "id": "6b15af38b623788d98cc67bb",
+        "status": "scheduled",
+        "dueAt": "2026-12-08T23:00:00.000Z",
+        "text": "おはようございます☀️\\n気になる抽選は、締切と当選発表をセットでメモ。朝のうちに見ると安心です🗓️\\n#トレカ #トレカ女子",
+        "assets": [
+          {
+            "mimeType": "image/png",
+            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/532261fc837cb0737d0b1d887c3dd8052d640919/assets/generated/4c88943677c6beb91e09bc0a.png"
+          }
+        ]
+      },
+      "buffer_post_id": "6b15af38b623788d98cc67bb"
     }
   },
   "last_checked_at": "2026-12-09T08:00:00+09:00",
