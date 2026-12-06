@@ -2022,9 +2022,19 @@
           }
         ]
       }
+    },
+    "2026-12-08-night": {
+      "key": "2026-12-08-night",
+      "kind": "night",
+      "text": "おやすみなさい。\nうまくいかなかった頁も、あなたの物語の一部。今夜はゆっくり、心を休めてくださいね。\n\n#おやすみなさい #創作 #小説",
+      "image_url": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/main/assets/senran/scene-3/night.jpg",
+      "status": "sending",
+      "attempt_date": "2026-12-08",
+      "attempted_at": "2026-12-07T03:53:27.957365+09:00",
+      "scheduled_at": "2026-12-08T22:00:00+09:00"
     }
   },
-  "last_checked_at": "2026-12-06T21:59:16.059432+09:00",
+  "last_checked_at": "2026-12-08T22:00:00+09:00",
   "last_reservation_check": {
     "checked_at": "2026-12-06T21:59:10.720793+09:00",
     "queued": 8,
