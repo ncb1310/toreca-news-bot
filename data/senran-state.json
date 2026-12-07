@@ -1874,9 +1874,9 @@
       "post_id": "6b1367f9a9e9f3efc0edd9b9",
       "publication_result": {
         "id": "6b1367f9a9e9f3efc0edd9b9",
-        "status": "scheduled",
-        "dueAt": "2026-12-06T23:00:00.000Z",
-        "text": "おはようございます。\n朝の光をひとつ、心の栞に。今日があなたにとって、穏やかな一頁になりますように。\n\n#おはようございます #創作 #小説",
+        "status": "sent",
+        "sentAt": "2026-12-06T23:01:32.314Z",
+        "externalLink": "https://x.com/2098199506550718464/status/2129712874289328360",
         "assets": [
           {
             "mimeType": "image/jpeg",
