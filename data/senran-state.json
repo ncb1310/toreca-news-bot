@@ -2120,10 +2120,23 @@
       "kind": "night",
       "text": "おやすみなさい。\n本を閉じるように、今日の心にも静かな区切りを。また次の頁で会いましょう。\n\n#おやすみなさい #創作 #小説",
       "image_url": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/main/assets/senran/scene-4/night.jpg",
-      "status": "sending",
+      "status": "accepted",
       "attempt_date": "2026-12-09",
       "attempted_at": "2026-12-07T22:22:20.704386+09:00",
-      "scheduled_at": "2026-12-09T22:00:00+09:00"
+      "scheduled_at": "2026-12-09T22:00:00+09:00",
+      "post_id": "6b16b31467b5bdf13536dbac",
+      "publication_result": {
+        "id": "6b16b31467b5bdf13536dbac",
+        "status": "scheduled",
+        "dueAt": "2026-12-09T13:00:00.000Z",
+        "text": "おやすみなさい。\n本を閉じるように、今日の心にも静かな区切りを。また次の頁で会いましょう。\n\n#おやすみなさい #創作 #小説",
+        "assets": [
+          {
+            "mimeType": "image/jpeg",
+            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/main/assets/senran/scene-4/night.jpg"
+          }
+        ]
+      }
     }
   },
   "last_checked_at": "2026-12-09T22:00:00+09:00",
