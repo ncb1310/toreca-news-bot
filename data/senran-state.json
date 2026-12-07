@@ -1920,9 +1920,9 @@
       "post_id": "6b140baa13cbf22499ecc45d",
       "publication_result": {
         "id": "6b140baa13cbf22499ecc45d",
-        "status": "scheduled",
-        "dueAt": "2026-12-07T09:00:00.000Z",
-        "text": "こんばんは。\n帰り道にも、ひと休みの時間にも。あなたの心に、やさしい余韻が灯りますように。\n\n#こんばんは #創作 #小説",
+        "status": "sent",
+        "sentAt": "2026-12-07T09:02:05.846Z",
+        "externalLink": "https://x.com/2098199506550718464/status/2129864010170319074",
         "assets": [
           {
             "mimeType": "image/jpeg",
@@ -1943,9 +1943,9 @@
       "post_id": "6b140baeb72dcf877c318ec8",
       "publication_result": {
         "id": "6b140baeb72dcf877c318ec8",
-        "status": "scheduled",
-        "dueAt": "2026-12-07T13:00:00.000Z",
-        "text": "おやすみなさい。\n心に残った言葉を、そっと枕元へ。今日を歩いたあなたに、やさしい休息が訪れますように。\n\n#おやすみなさい #創作 #小説",
+        "status": "sent",
+        "sentAt": "2026-12-07T13:03:38.781Z",
+        "externalLink": "https://x.com/2098199506550718464/status/2129924797769326933",
         "assets": [
           {
             "mimeType": "image/jpeg",
