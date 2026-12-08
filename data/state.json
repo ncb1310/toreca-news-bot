@@ -19223,7 +19223,7 @@
       "key": "guide-71cb40ada09909dcbb87363f5c47c3670c656af4b5fc24f0293bf51b98877204",
       "guide_id": "lottery-calendar",
       "kind": "guide",
-      "status": "sending",
+      "status": "accepted",
       "source": "guide",
       "title": "抽選管理は1件1メモで",
       "bullets": [
@@ -19238,7 +19238,21 @@
       "text": "🃏 抽選管理は1件1メモで\n\n抽選を複数追うなら、1件ずつ記録。別の商品の購入期限と取り違えないよう、店名も一緒に残そう。\n#トレカ #トレカ初心者\n参照先👇\nhttps://www.pokemoncenter-online.com/?main_page=lottery",
       "attempt_date": "2026-12-10",
       "attempted_at": "2026-12-08T10:17:48.352817+09:00",
-      "scheduled_at": "2026-12-10T14:00:00+09:00"
+      "scheduled_at": "2026-12-10T14:00:00+09:00",
+      "post_id": "6b175acea74ac76df79b6039",
+      "publication_result": {
+        "id": "6b175acea74ac76df79b6039",
+        "status": "scheduled",
+        "dueAt": "2026-12-10T05:00:00.000Z",
+        "text": "🃏 抽選管理は1件1メモで\n\n抽選を複数追うなら、1件ずつ記録。別の商品の購入期限と取り違えないよう、店名も一緒に残そう。\n#トレカ #トレカ初心者\n参照先👇\nhttps://www.pokemoncenter-online.com/?main_page=lottery",
+        "assets": [
+          {
+            "mimeType": "image/png",
+            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/5d753506ebc4eb4c3d5f76c19e19b77c524384d9/assets/generated/0c955516c153026f2f3ad7bf.png"
+          }
+        ]
+      },
+      "buffer_post_id": "6b175acea74ac76df79b6039"
     }
   },
   "last_checked_at": "2026-12-10T14:00:00+09:00",
