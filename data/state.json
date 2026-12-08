@@ -19188,7 +19188,7 @@
       "key": "guide-3469993dd27aa115ecbfa3414dce4a279694d34c0eb02b60dc9ce1220e074622",
       "guide_id": "online-order",
       "kind": "guide",
-      "status": "sending",
+      "status": "accepted",
       "source": "guide",
       "title": "通販の注文前、ここを見直す",
       "bullets": [
@@ -19203,7 +19203,21 @@
       "text": "🃏 通販の注文前、ここを見直す\n\n注文確定の前に一度だけ見直そう。パックとBOX、配送と店頭受取など、選択内容を確認しておくと安心。\n#トレカ #トレカ初心者\n参照先👇\nhttps://www.pokemoncenter-online.com/",
       "attempt_date": "2026-12-10",
       "attempted_at": "2026-12-08T10:17:48.352817+09:00",
-      "scheduled_at": "2026-12-10T12:00:00+09:00"
+      "scheduled_at": "2026-12-10T12:00:00+09:00",
+      "post_id": "6b175ac9a8ee5de04692d833",
+      "publication_result": {
+        "id": "6b175ac9a8ee5de04692d833",
+        "status": "scheduled",
+        "dueAt": "2026-12-10T03:00:00.000Z",
+        "text": "🃏 通販の注文前、ここを見直す\n\n注文確定の前に一度だけ見直そう。パックとBOX、配送と店頭受取など、選択内容を確認しておくと安心。\n#トレカ #トレカ初心者\n参照先👇\nhttps://www.pokemoncenter-online.com/",
+        "assets": [
+          {
+            "mimeType": "image/png",
+            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/a8760f6eb620568b9528476a45ba1c59198c6f65/assets/generated/72a0a40fc572878b4809141f.png"
+          }
+        ]
+      },
+      "buffer_post_id": "6b175ac9a8ee5de04692d833"
     }
   },
   "last_checked_at": "2026-12-10T12:00:00+09:00",
