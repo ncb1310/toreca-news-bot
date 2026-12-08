@@ -19255,9 +19255,9 @@
       "buffer_post_id": "6b175acea74ac76df79b6039"
     }
   },
-  "last_checked_at": "2026-12-08T16:22:32.180824+09:00",
+  "last_checked_at": "2026-12-08T22:21:41.257960+09:00",
   "last_reservation_check": {
-    "checked_at": "2026-12-08T16:22:31.875045+09:00",
+    "checked_at": "2026-12-08T22:21:41.010253+09:00",
     "queued": 5,
     "target": 8,
     "posts": [
