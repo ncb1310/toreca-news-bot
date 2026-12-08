@@ -2160,9 +2160,19 @@
           }
         ]
       }
+    },
+    "2026-12-10-noon": {
+      "key": "2026-12-10-noon",
+      "kind": "noon",
+      "text": "こんにちは。\n忙しい時間の合間にも、心に余白を少しだけ。物語をめくるように、ゆっくり息をついていきましょう。\n\n#こんにちは #創作 #小説",
+      "image_url": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/main/assets/senran/scene-5/noon.jpg",
+      "status": "sending",
+      "attempt_date": "2026-12-10",
+      "attempted_at": "2026-12-08T16:22:24.653758+09:00",
+      "scheduled_at": "2026-12-10T12:00:00+09:00"
     }
   },
-  "last_checked_at": "2026-12-08T10:17:40.916322+09:00",
+  "last_checked_at": "2026-12-10T12:00:00+09:00",
   "last_reservation_check": {
     "checked_at": "2026-12-08T10:17:35.977836+09:00",
     "queued": 8,
