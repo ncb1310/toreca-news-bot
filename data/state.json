@@ -19153,7 +19153,7 @@
       "key": "guide-157eccf5b34518e8fb6a457993eded5843794c6c8daff553a8015646eb54ea45",
       "guide_id": "lottery-result",
       "kind": "guide",
-      "status": "sending",
+      "status": "accepted",
       "source": "guide",
       "title": "当選発表日の確認ポイント",
       "bullets": [
@@ -19168,7 +19168,21 @@
       "text": "🃏 当選発表日の確認ポイント\n\n結果はメール・アプリ・サイトなど、企画ごとに案内が違う。応募時点で確認方法をメモしておこう。\n#トレカ #トレカ初心者\n参照先👇\nhttps://www.pokemoncenter-online.com/?main_page=lottery",
       "attempt_date": "2026-12-10",
       "attempted_at": "2026-12-08T10:17:48.352817+09:00",
-      "scheduled_at": "2026-12-10T10:00:00+09:00"
+      "scheduled_at": "2026-12-10T10:00:00+09:00",
+      "post_id": "6b175ac40fb5237c3f1550ab",
+      "publication_result": {
+        "id": "6b175ac40fb5237c3f1550ab",
+        "status": "scheduled",
+        "dueAt": "2026-12-10T01:00:00.000Z",
+        "text": "🃏 当選発表日の確認ポイント\n\n結果はメール・アプリ・サイトなど、企画ごとに案内が違う。応募時点で確認方法をメモしておこう。\n#トレカ #トレカ初心者\n参照先👇\nhttps://www.pokemoncenter-online.com/?main_page=lottery",
+        "assets": [
+          {
+            "mimeType": "image/png",
+            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/6d096b8cccb98addc81a4bf10e9569b04a6207b6/assets/generated/9fc59d19f20486a050d20087.png"
+          }
+        ]
+      },
+      "buffer_post_id": "6b175ac40fb5237c3f1550ab"
     }
   },
   "last_checked_at": "2026-12-10T10:00:00+09:00",
