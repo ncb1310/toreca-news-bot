@@ -1826,9 +1826,9 @@
       "post_id": "6b145de9b4760ec00e072d70",
       "publication_result": {
         "id": "6b145de9b4760ec00e072d70",
-        "status": "scheduled",
-        "dueAt": "2026-12-07T23:00:00.000Z",
-        "text": "おはようございます！☀️\n今日もキングショットを楽しんでいきましょう。\n育成も攻略も、自分のペースで。仲間との一日が良い時間になりますように⚔️\n#キングショット #Kingshot",
+        "status": "error",
+        "sentAt": null,
+        "externalLink": null,
         "assets": [
           {
             "mimeType": "image/jpeg",
