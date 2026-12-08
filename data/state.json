@@ -19255,10 +19255,10 @@
       "buffer_post_id": "6b175acea74ac76df79b6039"
     }
   },
-  "last_checked_at": "2026-12-10T14:00:00+09:00",
+  "last_checked_at": "2026-12-08T10:18:07.850066+09:00",
   "last_reservation_check": {
-    "checked_at": "2026-12-07T22:22:34.749241+09:00",
-    "queued": 2,
+    "checked_at": "2026-12-08T10:17:48.352817+09:00",
+    "queued": 5,
     "target": 8,
     "posts": [
       {
@@ -19274,18 +19274,54 @@
         ]
       },
       {
-        "id": "6b145df18f3fff7d727b4e34",
-        "text": "おはようございます☀️\\n初手がきれいにそろった日は、思わず写真を撮りたくなりますね📷\\n#トレカ #トレカ女子",
-        "dueAt": "2026-12-07T23:00:00.000Z",
+        "id": "6b175abf429d6af6aa18b17a",
         "status": "scheduled",
+        "dueAt": "2026-12-09T23:00:00.000Z",
+        "text": "おはようございます☀️\\n最後まで手札に残して助かったカウンター、みんなは覚えてますか？🃏\\n#トレカ #トレカ女子",
         "assets": [
           {
             "mimeType": "image/png",
-            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/6f7687cf4c8d226f49027292b8ffa3ac05ffeecb/assets/generated/601b530889921c7164ca62f6.png"
+            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/a9029d3a9fdf782f2a3efb6cd070fb00732eb274/assets/generated/da836cf9feb8dcd3394b2beb.png"
+          }
+        ]
+      },
+      {
+        "id": "6b175ac40fb5237c3f1550ab",
+        "status": "scheduled",
+        "dueAt": "2026-12-10T01:00:00.000Z",
+        "text": "🃏 当選発表日の確認ポイント\n\n結果はメール・アプリ・サイトなど、企画ごとに案内が違う。応募時点で確認方法をメモしておこう。\n#トレカ #トレカ初心者\n参照先👇\nhttps://www.pokemoncenter-online.com/?main_page=lottery",
+        "assets": [
+          {
+            "mimeType": "image/png",
+            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/6d096b8cccb98addc81a4bf10e9569b04a6207b6/assets/generated/9fc59d19f20486a050d20087.png"
+          }
+        ]
+      },
+      {
+        "id": "6b175ac9a8ee5de04692d833",
+        "status": "scheduled",
+        "dueAt": "2026-12-10T03:00:00.000Z",
+        "text": "🃏 通販の注文前、ここを見直す\n\n注文確定の前に一度だけ見直そう。パックとBOX、配送と店頭受取など、選択内容を確認しておくと安心。\n#トレカ #トレカ初心者\n参照先👇\nhttps://www.pokemoncenter-online.com/",
+        "assets": [
+          {
+            "mimeType": "image/png",
+            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/a8760f6eb620568b9528476a45ba1c59198c6f65/assets/generated/72a0a40fc572878b4809141f.png"
+          }
+        ]
+      },
+      {
+        "id": "6b175acea74ac76df79b6039",
+        "status": "scheduled",
+        "dueAt": "2026-12-10T05:00:00.000Z",
+        "text": "🃏 抽選管理は1件1メモで\n\n抽選を複数追うなら、1件ずつ記録。別の商品の購入期限と取り違えないよう、店名も一緒に残そう。\n#トレカ #トレカ初心者\n参照先👇\nhttps://www.pokemoncenter-online.com/?main_page=lottery",
+        "assets": [
+          {
+            "mimeType": "image/png",
+            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/5d753506ebc4eb4c3d5f76c19e19b77c524384d9/assets/generated/0c955516c153026f2f3ad7bf.png"
           }
         ]
       }
     ],
-    "shortfall": 6
+    "shortfall": 3
   }
 }
