@@ -19259,10 +19259,24 @@
       "kind": "morning",
       "image_url": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/87a29f259dbbf40e8bca4cd7c52793febaaf5ce3/assets/generated/4d814e22e6cf084650c1280f.png",
       "text": "おはようございます☀️\\n最初のベンチにどの子を出すか。対戦はあの瞬間から楽しいですよね🌱\\n#トレカ #トレカ女子",
-      "status": "sending",
+      "status": "accepted",
       "attempt_date": "2026-12-11",
       "attempted_at": "2026-12-09T04:02:22.742910+09:00",
-      "scheduled_at": "2026-12-11T08:00:00+09:00"
+      "scheduled_at": "2026-12-11T08:00:00+09:00",
+      "post_id": "6b1854417c0d254cb1252c8c",
+      "publication_result": {
+        "id": "6b1854417c0d254cb1252c8c",
+        "status": "scheduled",
+        "dueAt": "2026-12-10T23:00:00.000Z",
+        "text": "おはようございます☀️\\n最初のベンチにどの子を出すか。対戦はあの瞬間から楽しいですよね🌱\\n#トレカ #トレカ女子",
+        "assets": [
+          {
+            "mimeType": "image/png",
+            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/87a29f259dbbf40e8bca4cd7c52793febaaf5ce3/assets/generated/4d814e22e6cf084650c1280f.png"
+          }
+        ]
+      },
+      "buffer_post_id": "6b1854417c0d254cb1252c8c"
     }
   },
   "last_checked_at": "2026-12-11T08:00:00+09:00",
