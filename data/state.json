@@ -19218,9 +19218,30 @@
         ]
       },
       "buffer_post_id": "6b175ac9a8ee5de04692d833"
+    },
+    "guide-71cb40ada09909dcbb87363f5c47c3670c656af4b5fc24f0293bf51b98877204": {
+      "key": "guide-71cb40ada09909dcbb87363f5c47c3670c656af4b5fc24f0293bf51b98877204",
+      "guide_id": "lottery-calendar",
+      "kind": "guide",
+      "status": "sending",
+      "source": "guide",
+      "title": "抽選管理は1件1メモで",
+      "bullets": [
+        "商品名・店舗名",
+        "応募締切と発表日",
+        "当選後の購入期限"
+      ],
+      "body": "抽選を複数追うなら、1件ずつ記録。別の商品の購入期限と取り違えないよう、店名も一緒に残そう。",
+      "url": "https://www.pokemoncenter-online.com/?main_page=lottery",
+      "published": "2026-12-10",
+      "image_url": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/5d753506ebc4eb4c3d5f76c19e19b77c524384d9/assets/generated/0c955516c153026f2f3ad7bf.png",
+      "text": "🃏 抽選管理は1件1メモで\n\n抽選を複数追うなら、1件ずつ記録。別の商品の購入期限と取り違えないよう、店名も一緒に残そう。\n#トレカ #トレカ初心者\n参照先👇\nhttps://www.pokemoncenter-online.com/?main_page=lottery",
+      "attempt_date": "2026-12-10",
+      "attempted_at": "2026-12-08T10:17:48.352817+09:00",
+      "scheduled_at": "2026-12-10T14:00:00+09:00"
     }
   },
-  "last_checked_at": "2026-12-10T12:00:00+09:00",
+  "last_checked_at": "2026-12-10T14:00:00+09:00",
   "last_reservation_check": {
     "checked_at": "2026-12-07T22:22:34.749241+09:00",
     "queued": 2,
