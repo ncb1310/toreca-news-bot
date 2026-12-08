@@ -18981,9 +18981,9 @@
       "post_id": "6b145df18f3fff7d727b4e34",
       "publication_result": {
         "id": "6b145df18f3fff7d727b4e34",
-        "status": "scheduled",
-        "dueAt": "2026-12-07T23:00:00.000Z",
-        "text": "おはようございます☀️\\n初手がきれいにそろった日は、思わず写真を撮りたくなりますね📷\\n#トレカ #トレカ女子",
+        "status": "error",
+        "sentAt": null,
+        "externalLink": null,
         "assets": [
           {
             "mimeType": "image/png",
