@@ -1935,7 +1935,7 @@
     ],
     "publisher": []
   },
-  "last_checked_at": "2026-12-10T22:00:00+09:00",
+  "last_checked_at": "2026-12-08T16:22:30.721424+09:00",
   "source_errors": {},
   "image_errors": {
     "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/main/assets/kingshot/repertoire/previous-66.jpg": {
@@ -1944,10 +1944,22 @@
     }
   },
   "last_reservation_check": {
-    "checked_at": "2026-12-07T22:22:31.575628+09:00",
+    "checked_at": "2026-12-08T16:22:30.557883+09:00",
     "queued": 3,
     "target": 8,
     "posts": [
+      {
+        "id": "6b175ab8a8ee5de04692d34f",
+        "text": "おはようございます！☀️\n今日もキングショットを楽しんでいきましょう。\n育成も攻略も、自分のペースで。仲間との一日が良い時間になりますように⚔️\n#キングショット #Kingshot",
+        "dueAt": "2026-12-09T23:00:00.000Z",
+        "status": "scheduled",
+        "assets": [
+          {
+            "mimeType": "image/jpeg",
+            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/main/assets/kingshot/references/IMG_2758.jpeg"
+          }
+        ]
+      },
       {
         "id": "6b15af33b623788d98cc65ee",
         "text": "今日もおつかれさまでした🌙\nキングショットも、休む時間を大切に。\n仲間との続きは、また明日。おやすみなさい。\n#キングショット #Kingshot",
@@ -1969,18 +1981,6 @@
           {
             "mimeType": "image/jpeg",
             "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/main/assets/kingshot/references/IMG_2759.jpeg"
-          }
-        ]
-      },
-      {
-        "id": "6b145de9b4760ec00e072d70",
-        "text": "おはようございます！☀️\n今日もキングショットを楽しんでいきましょう。\n育成も攻略も、自分のペースで。仲間との一日が良い時間になりますように⚔️\n#キングショット #Kingshot",
-        "dueAt": "2026-12-07T23:00:00.000Z",
-        "status": "scheduled",
-        "assets": [
-          {
-            "mimeType": "image/jpeg",
-            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/main/assets/kingshot/references/IMG_2757.jpeg"
           }
         ]
       }
