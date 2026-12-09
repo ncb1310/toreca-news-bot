@@ -19279,12 +19279,24 @@
       "buffer_post_id": "6b1854417c0d254cb1252c8c"
     }
   },
-  "last_checked_at": "2026-12-09T04:02:27.158362+09:00",
+  "last_checked_at": "2026-12-09T10:24:15.087813+09:00",
   "last_reservation_check": {
-    "checked_at": "2026-12-09T04:02:22.742910+09:00",
-    "queued": 6,
+    "checked_at": "2026-12-09T10:24:13.043524+09:00",
+    "queued": 5,
     "target": 8,
     "posts": [
+      {
+        "id": "6b1854417c0d254cb1252c8c",
+        "text": "おはようございます☀️\\n最初のベンチにどの子を出すか。対戦はあの瞬間から楽しいですよね🌱\\n#トレカ #トレカ女子",
+        "dueAt": "2026-12-10T23:00:00.000Z",
+        "status": "scheduled",
+        "assets": [
+          {
+            "mimeType": "image/png",
+            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/87a29f259dbbf40e8bca4cd7c52793febaaf5ce3/assets/generated/4d814e22e6cf084650c1280f.png"
+          }
+        ]
+      },
       {
         "id": "6b175acea74ac76df79b6039",
         "text": "🃏 抽選管理は1件1メモで\n\n抽選を複数追うなら、1件ずつ記録。別の商品の購入期限と取り違えないよう、店名も一緒に残そう。\n#トレカ #トレカ初心者\n参照先👇\nhttps://www.pokemoncenter-online.com/?main_page=lottery",
@@ -19332,32 +19344,8 @@
             "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/a9029d3a9fdf782f2a3efb6cd070fb00732eb274/assets/generated/da836cf9feb8dcd3394b2beb.png"
           }
         ]
-      },
-      {
-        "id": "6b15af38b623788d98cc67bb",
-        "text": "おはようございます☀️\\n気になる抽選は、締切と当選発表をセットでメモ。朝のうちに見ると安心です🗓️\\n#トレカ #トレカ女子",
-        "dueAt": "2026-12-08T23:00:00.000Z",
-        "status": "scheduled",
-        "assets": [
-          {
-            "mimeType": "image/png",
-            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/532261fc837cb0737d0b1d887c3dd8052d640919/assets/generated/4c88943677c6beb91e09bc0a.png"
-          }
-        ]
-      },
-      {
-        "id": "6b1854417c0d254cb1252c8c",
-        "status": "scheduled",
-        "dueAt": "2026-12-10T23:00:00.000Z",
-        "text": "おはようございます☀️\\n最初のベンチにどの子を出すか。対戦はあの瞬間から楽しいですよね🌱\\n#トレカ #トレカ女子",
-        "assets": [
-          {
-            "mimeType": "image/png",
-            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/87a29f259dbbf40e8bca4cd7c52793febaaf5ce3/assets/generated/4d814e22e6cf084650c1280f.png"
-          }
-        ]
       }
     ],
-    "shortfall": 2
+    "shortfall": 3
   }
 }
