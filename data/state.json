@@ -19303,10 +19303,10 @@
       "buffer_post_id": "6b19a6265a3ac088e65ccb03"
     }
   },
-  "last_checked_at": "2026-12-12T08:00:00+09:00",
+  "last_checked_at": "2026-12-10T04:04:08.779105+09:00",
   "last_reservation_check": {
-    "checked_at": "2026-12-09T22:38:56.542292+09:00",
-    "queued": 5,
+    "checked_at": "2026-12-10T04:04:03.822930+09:00",
+    "queued": 6,
     "target": 8,
     "posts": [
       {
@@ -19368,8 +19368,20 @@
             "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/a9029d3a9fdf782f2a3efb6cd070fb00732eb274/assets/generated/da836cf9feb8dcd3394b2beb.png"
           }
         ]
+      },
+      {
+        "id": "6b19a6265a3ac088e65ccb03",
+        "status": "scheduled",
+        "dueAt": "2026-12-11T23:00:00.000Z",
+        "text": "おはようございます☀️\\n当選メールを待つ日は、つい受信箱を何度も開いちゃいますね📬\\n#トレカ #トレカ女子",
+        "assets": [
+          {
+            "mimeType": "image/png",
+            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/2ac709f8a0870028eae8a8f8f0e8297b7c8cdf4c/assets/generated/3ea578977fddb5d009d59155.png"
+          }
+        ]
       }
     ],
-    "shortfall": 3
+    "shortfall": 2
   }
 }
