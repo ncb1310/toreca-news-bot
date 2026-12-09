@@ -19283,10 +19283,24 @@
       "kind": "morning",
       "image_url": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/2ac709f8a0870028eae8a8f8f0e8297b7c8cdf4c/assets/generated/3ea578977fddb5d009d59155.png",
       "text": "おはようございます☀️\\n当選メールを待つ日は、つい受信箱を何度も開いちゃいますね📬\\n#トレカ #トレカ女子",
-      "status": "sending",
+      "status": "accepted",
       "attempt_date": "2026-12-12",
       "attempted_at": "2026-12-10T04:04:03.822930+09:00",
-      "scheduled_at": "2026-12-12T08:00:00+09:00"
+      "scheduled_at": "2026-12-12T08:00:00+09:00",
+      "post_id": "6b19a6265a3ac088e65ccb03",
+      "publication_result": {
+        "id": "6b19a6265a3ac088e65ccb03",
+        "status": "scheduled",
+        "dueAt": "2026-12-11T23:00:00.000Z",
+        "text": "おはようございます☀️\\n当選メールを待つ日は、つい受信箱を何度も開いちゃいますね📬\\n#トレカ #トレカ女子",
+        "assets": [
+          {
+            "mimeType": "image/png",
+            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/2ac709f8a0870028eae8a8f8f0e8297b7c8cdf4c/assets/generated/3ea578977fddb5d009d59155.png"
+          }
+        ]
+      },
+      "buffer_post_id": "6b19a6265a3ac088e65ccb03"
     }
   },
   "last_checked_at": "2026-12-12T08:00:00+09:00",
