@@ -2252,9 +2252,19 @@
           }
         ]
       }
+    },
+    "2026-12-11-noon": {
+      "key": "2026-12-11-noon",
+      "kind": "noon",
+      "text": "こんにちは。\n何気ない言葉が、ふと心に残ることがあります。今日のあなたにも、そんな出会いがありますように。\n\n#こんにちは #創作 #小説",
+      "image_url": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/main/assets/senran/scene-6/noon.jpg",
+      "status": "sending",
+      "attempt_date": "2026-12-11",
+      "attempted_at": "2026-12-09T16:50:37.060041+09:00",
+      "scheduled_at": "2026-12-11T12:00:00+09:00"
     }
   },
-  "last_checked_at": "2026-12-09T10:24:08.530859+09:00",
+  "last_checked_at": "2026-12-11T12:00:00+09:00",
   "last_reservation_check": {
     "checked_at": "2026-12-09T10:24:01.456294+09:00",
     "queued": 8,
