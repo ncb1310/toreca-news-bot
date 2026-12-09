@@ -19277,9 +19277,19 @@
         ]
       },
       "buffer_post_id": "6b1854417c0d254cb1252c8c"
+    },
+    "toreca-morning-2026-12-12": {
+      "key": "toreca-morning-2026-12-12",
+      "kind": "morning",
+      "image_url": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/2ac709f8a0870028eae8a8f8f0e8297b7c8cdf4c/assets/generated/3ea578977fddb5d009d59155.png",
+      "text": "おはようございます☀️\\n当選メールを待つ日は、つい受信箱を何度も開いちゃいますね📬\\n#トレカ #トレカ女子",
+      "status": "sending",
+      "attempt_date": "2026-12-12",
+      "attempted_at": "2026-12-10T04:04:03.822930+09:00",
+      "scheduled_at": "2026-12-12T08:00:00+09:00"
     }
   },
-  "last_checked_at": "2026-12-09T22:38:56.801312+09:00",
+  "last_checked_at": "2026-12-12T08:00:00+09:00",
   "last_reservation_check": {
     "checked_at": "2026-12-09T22:38:56.542292+09:00",
     "queued": 5,
