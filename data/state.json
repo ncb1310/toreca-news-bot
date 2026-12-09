@@ -19059,9 +19059,9 @@
       "post_id": "6b15af38b623788d98cc67bb",
       "publication_result": {
         "id": "6b15af38b623788d98cc67bb",
-        "status": "scheduled",
-        "dueAt": "2026-12-08T23:00:00.000Z",
-        "text": "おはようございます☀️\\n気になる抽選は、締切と当選発表をセットでメモ。朝のうちに見ると安心です🗓️\\n#トレカ #トレカ女子",
+        "status": "error",
+        "sentAt": null,
+        "externalLink": null,
         "assets": [
           {
             "mimeType": "image/png",
