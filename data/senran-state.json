@@ -2254,9 +2254,9 @@
       }
     }
   },
-  "last_checked_at": "2026-12-11T08:00:00+09:00",
+  "last_checked_at": "2026-12-09T10:24:08.530859+09:00",
   "last_reservation_check": {
-    "checked_at": "2026-12-09T04:02:12.610511+09:00",
+    "checked_at": "2026-12-09T10:24:01.456294+09:00",
     "queued": 8,
     "target": 8,
     "posts": [
@@ -2345,14 +2345,14 @@
         ]
       },
       {
-        "id": "6b16085ce64ea5ccb4fdc985",
-        "text": "おはようございます。\n遠くまで急がなくても、今日の一歩には意味がある。どうぞ、あなたらしい一日を。\n\n#おはようございます #創作 #小説",
-        "dueAt": "2026-12-08T23:00:00.000Z",
+        "id": "6b18adb6e1411cd08761d087",
         "status": "scheduled",
+        "dueAt": "2026-12-10T23:00:00.000Z",
+        "text": "おはようございます。\n朝の光をひとつ、心の栞に。今日があなたにとって、穏やかな一頁になりますように。\n\n#おはようございます #創作 #小説",
         "assets": [
           {
             "mimeType": "image/jpeg",
-            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/main/assets/senran/scene-3/morning.jpg"
+            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/main/assets/senran/scene-5/morning.jpg"
           }
         ]
       }
