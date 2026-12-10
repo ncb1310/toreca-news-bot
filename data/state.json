@@ -19307,10 +19307,24 @@
       "kind": "morning",
       "image_url": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/2e3e4c56c0da4e1bb50f54244c8754da6a536b1f/assets/generated/8facc0d29579c0f7fad1e1ae.png",
       "text": "おはようございます☀️\\n進化先ばかり手札に集合。肝心のたねポケモン、今日は来てくれるかな？🌱\\n#トレカ #トレカ女子",
-      "status": "sending",
+      "status": "accepted",
       "attempt_date": "2026-12-13",
       "attempted_at": "2026-12-11T04:27:11.527103+09:00",
-      "scheduled_at": "2026-12-13T08:00:00+09:00"
+      "scheduled_at": "2026-12-13T08:00:00+09:00",
+      "post_id": "6b1afd11625585b8a1c8c3d7",
+      "publication_result": {
+        "id": "6b1afd11625585b8a1c8c3d7",
+        "status": "scheduled",
+        "dueAt": "2026-12-12T23:00:00.000Z",
+        "text": "おはようございます☀️\\n進化先ばかり手札に集合。肝心のたねポケモン、今日は来てくれるかな？🌱\\n#トレカ #トレカ女子",
+        "assets": [
+          {
+            "mimeType": "image/png",
+            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/2e3e4c56c0da4e1bb50f54244c8754da6a536b1f/assets/generated/8facc0d29579c0f7fad1e1ae.png"
+          }
+        ]
+      },
+      "buffer_post_id": "6b1afd11625585b8a1c8c3d7"
     }
   },
   "last_checked_at": "2026-12-13T08:00:00+09:00",
