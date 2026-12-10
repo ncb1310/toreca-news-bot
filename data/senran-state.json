@@ -2367,9 +2367,19 @@
           }
         ]
       }
+    },
+    "2026-12-12-evening": {
+      "key": "2026-12-12-evening",
+      "kind": "evening",
+      "text": "こんばんは。\n言葉にならなかった気持ちも、今夜はそっと栞に挟んで。穏やかな時間を過ごせますように。\n\n#こんばんは #創作 #小説",
+      "image_url": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/main/assets/senran/evening.jpg",
+      "status": "sending",
+      "attempt_date": "2026-12-12",
+      "attempted_at": "2026-12-10T22:50:20.967012+09:00",
+      "scheduled_at": "2026-12-12T18:00:00+09:00"
     }
   },
-  "last_checked_at": "2026-12-10T16:58:32.274790+09:00",
+  "last_checked_at": "2026-12-12T18:00:00+09:00",
   "last_reservation_check": {
     "checked_at": "2026-12-10T16:58:27.030992+09:00",
     "queued": 8,
