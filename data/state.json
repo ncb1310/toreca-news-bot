@@ -19207,9 +19207,9 @@
       "post_id": "6b175ac9a8ee5de04692d833",
       "publication_result": {
         "id": "6b175ac9a8ee5de04692d833",
-        "status": "scheduled",
-        "dueAt": "2026-12-10T03:00:00.000Z",
-        "text": "🃏 通販の注文前、ここを見直す\n\n注文確定の前に一度だけ見直そう。パックとBOX、配送と店頭受取など、選択内容を確認しておくと安心。\n#トレカ #トレカ初心者\n参照先👇\nhttps://www.pokemoncenter-online.com/",
+        "status": "error",
+        "sentAt": null,
+        "externalLink": null,
         "assets": [
           {
             "mimeType": "image/png",
@@ -19242,9 +19242,9 @@
       "post_id": "6b175acea74ac76df79b6039",
       "publication_result": {
         "id": "6b175acea74ac76df79b6039",
-        "status": "scheduled",
-        "dueAt": "2026-12-10T05:00:00.000Z",
-        "text": "🃏 抽選管理は1件1メモで\n\n抽選を複数追うなら、1件ずつ記録。別の商品の購入期限と取り違えないよう、店名も一緒に残そう。\n#トレカ #トレカ初心者\n参照先👇\nhttps://www.pokemoncenter-online.com/?main_page=lottery",
+        "status": "error",
+        "sentAt": null,
+        "externalLink": null,
         "assets": [
           {
             "mimeType": "image/png",
