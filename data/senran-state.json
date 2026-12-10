@@ -2346,9 +2346,9 @@
       }
     }
   },
-  "last_checked_at": "2026-12-12T08:00:00+09:00",
+  "last_checked_at": "2026-12-10T10:41:46.515951+09:00",
   "last_reservation_check": {
-    "checked_at": "2026-12-10T04:03:51.875197+09:00",
+    "checked_at": "2026-12-10T10:41:40.393004+09:00",
     "queued": 8,
     "target": 8,
     "posts": [
@@ -2437,14 +2437,14 @@
         ]
       },
       {
-        "id": "6b175ab38146f41ca3b5c1b3",
-        "text": "おはようございます。\n新しい一日にも、まだ知らない物語が待っています。今日は自分の歩幅で、ゆっくりと。\n\n#おはようございます #創作 #小説",
-        "dueAt": "2026-12-09T23:00:00.000Z",
+        "id": "6b1a035959e95c301962478d",
         "status": "scheduled",
+        "dueAt": "2026-12-11T23:00:00.000Z",
+        "text": "おはようございます。\n始まりの朝は、白い頁に似ています。小さな楽しみをひとつ見つけられますように。\n\n#おはようございます #創作 #小説",
         "assets": [
           {
             "mimeType": "image/jpeg",
-            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/main/assets/senran/scene-4/morning.jpg"
+            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/main/assets/senran/scene-6/morning.jpg"
           }
         ]
       }
