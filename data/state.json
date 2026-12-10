@@ -19360,9 +19360,30 @@
         ]
       },
       "buffer_post_id": "6b1afd18affe20aa213a7631"
+    },
+    "guide-4078b9829005eb920812de844cf787d9fc667b32401998a6af746d3324f95c07": {
+      "key": "guide-4078b9829005eb920812de844cf787d9fc667b32401998a6af746d3324f95c07",
+      "guide_id": "lottery-store",
+      "kind": "guide",
+      "status": "sending",
+      "source": "guide",
+      "title": "抽選は「どの店舗か」まで確認",
+      "bullets": [
+        "応募する店舗",
+        "受け取る店舗",
+        "来店が必要か"
+      ],
+      "body": "チェーン店の告知でも店舗限定の場合がある。店名と受取方法まで確認してから応募しよう。",
+      "url": "https://www.c-labo.jp/blog/",
+      "published": "2026-12-13",
+      "image_url": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/9043454e0988a89554c5fff9cbe55bdf2850b2a2/assets/generated/82685be87c8c8b39b0c306dd.png",
+      "text": "🃏 抽選は「どの店舗か」まで確認\n\nチェーン店の告知でも店舗限定の場合がある。店名と受取方法まで確認してから応募しよう。\n#トレカ #トレカ初心者\n参照先👇\nhttps://www.c-labo.jp/blog/",
+      "attempt_date": "2026-12-13",
+      "attempted_at": "2026-12-11T04:27:11.527103+09:00",
+      "scheduled_at": "2026-12-13T12:00:00+09:00"
     }
   },
-  "last_checked_at": "2026-12-13T10:00:00+09:00",
+  "last_checked_at": "2026-12-13T12:00:00+09:00",
   "last_reservation_check": {
     "checked_at": "2026-12-10T22:50:34.006547+09:00",
     "queued": 2,
