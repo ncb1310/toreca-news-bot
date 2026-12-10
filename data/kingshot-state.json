@@ -2007,6 +2007,16 @@
       "attempted_at": "2026-12-10T04:03:54.399146+09:00",
       "scheduled_at": "2026-12-12T22:00:00+09:00",
       "error": "Invalid post: A post with the same content is already scheduled or was sent on this channel within 24 hours of this one. Edit the post, or schedule it more than 24 hours apart."
+    },
+    "morning-2026-12-13": {
+      "key": "morning-2026-12-13",
+      "kind": "morning",
+      "text": "おはようございます！☀️\n今日もキングショットを楽しんでいきましょう。\n育成も攻略も、自分のペースで。仲間との一日が良い時間になりますように⚔️\n#キングショット #Kingshot",
+      "image_url": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/main/assets/kingshot/repertoire/previous-72.jpg",
+      "status": "sending",
+      "attempt_date": "2026-12-13",
+      "attempted_at": "2026-12-11T04:27:03.212724+09:00",
+      "scheduled_at": "2026-12-13T08:00:00+09:00"
     }
   },
   "baseline": {
@@ -2015,7 +2025,7 @@
     ],
     "publisher": []
   },
-  "last_checked_at": "2026-12-10T22:50:32.614835+09:00",
+  "last_checked_at": "2026-12-13T08:00:00+09:00",
   "source_errors": {},
   "image_errors": {
     "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/main/assets/kingshot/repertoire/previous-66.jpg": {
