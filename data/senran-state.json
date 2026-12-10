@@ -2396,10 +2396,23 @@
       "kind": "night",
       "text": "おやすみなさい。\nうまくいかなかった頁も、あなたの物語の一部。今夜はゆっくり、心を休めてくださいね。\n\n#おやすみなさい #創作 #小説",
       "image_url": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/main/assets/senran/night.jpg",
-      "status": "sending",
+      "status": "accepted",
       "attempt_date": "2026-12-12",
       "attempted_at": "2026-12-10T22:50:20.967012+09:00",
-      "scheduled_at": "2026-12-12T22:00:00+09:00"
+      "scheduled_at": "2026-12-12T22:00:00+09:00",
+      "post_id": "6b1aae25c25757311ffd64f2",
+      "publication_result": {
+        "id": "6b1aae25c25757311ffd64f2",
+        "status": "scheduled",
+        "dueAt": "2026-12-12T13:00:00.000Z",
+        "text": "おやすみなさい。\nうまくいかなかった頁も、あなたの物語の一部。今夜はゆっくり、心を休めてくださいね。\n\n#おやすみなさい #創作 #小説",
+        "assets": [
+          {
+            "mimeType": "image/jpeg",
+            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/main/assets/senran/night.jpg"
+          }
+        ]
+      }
     }
   },
   "last_checked_at": "2026-12-12T22:00:00+09:00",
