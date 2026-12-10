@@ -19330,7 +19330,7 @@
       "key": "guide-dd0949360b038b81f2e19052af979fa352dfd711b7cdf05e1c54f27d03665f9e",
       "guide_id": "lottery-dates",
       "kind": "guide",
-      "status": "sending",
+      "status": "accepted",
       "source": "guide",
       "title": "抽選の締切、3つを分けよう",
       "bullets": [
@@ -19345,7 +19345,21 @@
       "text": "🃏 抽選の締切、3つを分けよう\n\n応募できても、購入期限を過ぎると買えない場合がある。告知を見たら3つの日付を別々にメモしておこう。\n#トレカ #トレカ初心者\n参照先👇\nhttps://www.pokemoncenter-online.com/?main_page=lottery",
       "attempt_date": "2026-12-13",
       "attempted_at": "2026-12-11T04:27:11.527103+09:00",
-      "scheduled_at": "2026-12-13T10:00:00+09:00"
+      "scheduled_at": "2026-12-13T10:00:00+09:00",
+      "post_id": "6b1afd18affe20aa213a7631",
+      "publication_result": {
+        "id": "6b1afd18affe20aa213a7631",
+        "status": "scheduled",
+        "dueAt": "2026-12-13T01:00:00.000Z",
+        "text": "🃏 抽選の締切、3つを分けよう\n\n応募できても、購入期限を過ぎると買えない場合がある。告知を見たら3つの日付を別々にメモしておこう。\n#トレカ #トレカ初心者\n参照先👇\nhttps://www.pokemoncenter-online.com/?main_page=lottery",
+        "assets": [
+          {
+            "mimeType": "image/png",
+            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/1c450a92fcc1cc997f7d142dda9e9f15cc8d45e2/assets/generated/d6c7cff01ba3e990eeca13e7.png"
+          }
+        ]
+      },
+      "buffer_post_id": "6b1afd18affe20aa213a7631"
     }
   },
   "last_checked_at": "2026-12-13T10:00:00+09:00",
