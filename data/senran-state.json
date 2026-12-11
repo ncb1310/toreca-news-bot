@@ -2436,9 +2436,19 @@
           }
         ]
       }
+    },
+    "2026-12-13-noon": {
+      "key": "2026-12-13-noon",
+      "kind": "noon",
+      "text": "こんにちは。\n少し立ち止まる時間も、大切な一頁。午後もどうぞ、無理のない歩幅で。\n\n#こんにちは #創作 #小説",
+      "image_url": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/main/assets/senran/scene-1/noon.jpg",
+      "status": "sending",
+      "attempt_date": "2026-12-13",
+      "attempted_at": "2026-12-11T16:51:16.287084+09:00",
+      "scheduled_at": "2026-12-13T12:00:00+09:00"
     }
   },
-  "last_checked_at": "2026-12-11T10:38:59.467762+09:00",
+  "last_checked_at": "2026-12-13T12:00:00+09:00",
   "last_reservation_check": {
     "checked_at": "2026-12-11T10:38:54.210924+09:00",
     "queued": 8,
