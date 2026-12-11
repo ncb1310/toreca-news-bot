@@ -19397,12 +19397,48 @@
       "buffer_post_id": "6b1afd21affe20aa213a7660"
     }
   },
-  "last_checked_at": "2026-12-11T04:27:31.151991+09:00",
+  "last_checked_at": "2026-12-11T10:39:05.403940+09:00",
   "last_reservation_check": {
-    "checked_at": "2026-12-11T04:27:11.527103+09:00",
-    "queued": 5,
+    "checked_at": "2026-12-11T10:39:03.556763+09:00",
+    "queued": 4,
     "target": 8,
     "posts": [
+      {
+        "id": "6b1afd21affe20aa213a7660",
+        "text": "🃏 抽選は「どの店舗か」まで確認\n\nチェーン店の告知でも店舗限定の場合がある。店名と受取方法まで確認してから応募しよう。\n#トレカ #トレカ初心者\n参照先👇\nhttps://www.c-labo.jp/blog/",
+        "dueAt": "2026-12-13T03:00:00.000Z",
+        "status": "scheduled",
+        "assets": [
+          {
+            "mimeType": "image/png",
+            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/9043454e0988a89554c5fff9cbe55bdf2850b2a2/assets/generated/82685be87c8c8b39b0c306dd.png"
+          }
+        ]
+      },
+      {
+        "id": "6b1afd18affe20aa213a7631",
+        "text": "🃏 抽選の締切、3つを分けよう\n\n応募できても、購入期限を過ぎると買えない場合がある。告知を見たら3つの日付を別々にメモしておこう。\n#トレカ #トレカ初心者\n参照先👇\nhttps://www.pokemoncenter-online.com/?main_page=lottery",
+        "dueAt": "2026-12-13T01:00:00.000Z",
+        "status": "scheduled",
+        "assets": [
+          {
+            "mimeType": "image/png",
+            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/1c450a92fcc1cc997f7d142dda9e9f15cc8d45e2/assets/generated/d6c7cff01ba3e990eeca13e7.png"
+          }
+        ]
+      },
+      {
+        "id": "6b1afd11625585b8a1c8c3d7",
+        "text": "おはようございます☀️\\n進化先ばかり手札に集合。肝心のたねポケモン、今日は来てくれるかな？🌱\\n#トレカ #トレカ女子",
+        "dueAt": "2026-12-12T23:00:00.000Z",
+        "status": "scheduled",
+        "assets": [
+          {
+            "mimeType": "image/png",
+            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/2e3e4c56c0da4e1bb50f54244c8754da6a536b1f/assets/generated/8facc0d29579c0f7fad1e1ae.png"
+          }
+        ]
+      },
       {
         "id": "6b19a6265a3ac088e65ccb03",
         "text": "おはようございます☀️\\n当選メールを待つ日は、つい受信箱を何度も開いちゃいますね📬\\n#トレカ #トレカ女子",
@@ -19414,56 +19450,8 @@
             "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/2ac709f8a0870028eae8a8f8f0e8297b7c8cdf4c/assets/generated/3ea578977fddb5d009d59155.png"
           }
         ]
-      },
-      {
-        "id": "6b1854417c0d254cb1252c8c",
-        "text": "おはようございます☀️\\n最初のベンチにどの子を出すか。対戦はあの瞬間から楽しいですよね🌱\\n#トレカ #トレカ女子",
-        "dueAt": "2026-12-10T23:00:00.000Z",
-        "status": "scheduled",
-        "assets": [
-          {
-            "mimeType": "image/png",
-            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/87a29f259dbbf40e8bca4cd7c52793febaaf5ce3/assets/generated/4d814e22e6cf084650c1280f.png"
-          }
-        ]
-      },
-      {
-        "id": "6b1afd11625585b8a1c8c3d7",
-        "status": "scheduled",
-        "dueAt": "2026-12-12T23:00:00.000Z",
-        "text": "おはようございます☀️\\n進化先ばかり手札に集合。肝心のたねポケモン、今日は来てくれるかな？🌱\\n#トレカ #トレカ女子",
-        "assets": [
-          {
-            "mimeType": "image/png",
-            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/2e3e4c56c0da4e1bb50f54244c8754da6a536b1f/assets/generated/8facc0d29579c0f7fad1e1ae.png"
-          }
-        ]
-      },
-      {
-        "id": "6b1afd18affe20aa213a7631",
-        "status": "scheduled",
-        "dueAt": "2026-12-13T01:00:00.000Z",
-        "text": "🃏 抽選の締切、3つを分けよう\n\n応募できても、購入期限を過ぎると買えない場合がある。告知を見たら3つの日付を別々にメモしておこう。\n#トレカ #トレカ初心者\n参照先👇\nhttps://www.pokemoncenter-online.com/?main_page=lottery",
-        "assets": [
-          {
-            "mimeType": "image/png",
-            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/1c450a92fcc1cc997f7d142dda9e9f15cc8d45e2/assets/generated/d6c7cff01ba3e990eeca13e7.png"
-          }
-        ]
-      },
-      {
-        "id": "6b1afd21affe20aa213a7660",
-        "status": "scheduled",
-        "dueAt": "2026-12-13T03:00:00.000Z",
-        "text": "🃏 抽選は「どの店舗か」まで確認\n\nチェーン店の告知でも店舗限定の場合がある。店名と受取方法まで確認してから応募しよう。\n#トレカ #トレカ初心者\n参照先👇\nhttps://www.c-labo.jp/blog/",
-        "assets": [
-          {
-            "mimeType": "image/png",
-            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/9043454e0988a89554c5fff9cbe55bdf2850b2a2/assets/generated/82685be87c8c8b39b0c306dd.png"
-          }
-        ]
       }
     ],
-    "shortfall": 3
+    "shortfall": 4
   }
 }
