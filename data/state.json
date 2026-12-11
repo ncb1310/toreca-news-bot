@@ -19454,9 +19454,30 @@
         ]
       },
       "buffer_post_id": "6b1c4dcfb64bd9c0f1e10a62"
+    },
+    "guide-4a1cbba2d3d188c6ba04b860e830a7ce5a73a6ae1d0eae75ff2ab2a69b19f496": {
+      "key": "guide-4a1cbba2d3d188c6ba04b860e830a7ce5a73a6ae1d0eae75ff2ab2a69b19f496",
+      "guide_id": "lottery-entry",
+      "kind": "guide",
+      "status": "sending",
+      "source": "guide",
+      "title": "「応募完了」と「購入完了」は別",
+      "bullets": [
+        "応募を受け付けたか",
+        "当選しているか",
+        "購入手続きが終わったか"
+      ],
+      "body": "抽選は段階ごとに確認しよう。メールが届いたら、何の完了通知なのかまで読んでおくと安心。",
+      "url": "https://www.pokemoncenter-online.com/?main_page=lottery",
+      "published": "2026-12-14",
+      "image_url": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/e47070df1a9355566abba474807dda86c3ba3cdf/assets/generated/f21d7b59888af05aff6d18d2.png",
+      "text": "🃏 「応募完了」と「購入完了」は別\n\n抽選は段階ごとに確認しよう。メールが届いたら、何の完了通知なのかまで読んでおくと安心。\n#トレカ #トレカ初心者\n参照先👇\nhttps://www.pokemoncenter-online.com/?main_page=lottery",
+      "attempt_date": "2026-12-14",
+      "attempted_at": "2026-12-12T04:23:50.838588+09:00",
+      "scheduled_at": "2026-12-14T12:00:00+09:00"
     }
   },
-  "last_checked_at": "2026-12-14T10:00:00+09:00",
+  "last_checked_at": "2026-12-14T12:00:00+09:00",
   "last_reservation_check": {
     "checked_at": "2026-12-11T22:39:52.970225+09:00",
     "queued": 4,
