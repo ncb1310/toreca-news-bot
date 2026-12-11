@@ -2061,7 +2061,7 @@
     ],
     "publisher": []
   },
-  "last_checked_at": "2026-12-11T16:51:22.336164+09:00",
+  "last_checked_at": "2026-12-11T22:39:51.606094+09:00",
   "source_errors": {},
   "image_errors": {
     "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/main/assets/kingshot/repertoire/previous-66.jpg": {
@@ -2070,8 +2070,8 @@
     }
   },
   "last_reservation_check": {
-    "checked_at": "2026-12-11T16:51:22.241337+09:00",
-    "queued": 4,
+    "checked_at": "2026-12-11T22:39:49.924460+09:00",
+    "queued": 3,
     "target": 8,
     "posts": [
       {
@@ -2109,20 +2109,8 @@
             "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/main/assets/kingshot/repertoire/previous-3.jpg"
           }
         ]
-      },
-      {
-        "id": "6b18543b92559be292941354",
-        "text": "今日もおつかれさまでした🌙\nキングショットも、休む時間を大切に。\n仲間との続きは、また明日。おやすみなさい。\n#キングショット #Kingshot",
-        "dueAt": "2026-12-11T13:00:00.000Z",
-        "status": "scheduled",
-        "assets": [
-          {
-            "mimeType": "image/jpeg",
-            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/main/assets/kingshot/from-x/31-2108221095975453034.jpg"
-          }
-        ]
       }
     ],
-    "shortfall": 4
+    "shortfall": 5
   }
 }
