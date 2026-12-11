@@ -19489,9 +19489,30 @@
         ]
       },
       "buffer_post_id": "6b1c4dd5a005c256b60b5116"
+    },
+    "guide-ecdfbc2e2efde0155bd208c657dfe7ec1f70abc1326f8e19a000573dacdd028d": {
+      "key": "guide-ecdfbc2e2efde0155bd208c657dfe7ec1f70abc1326f8e19a000573dacdd028d",
+      "guide_id": "retail-status",
+      "kind": "guide",
+      "status": "sending",
+      "source": "guide",
+      "title": "「再販告知」だけで急がない",
+      "bullets": [
+        "告知された日付",
+        "販売開始の日時",
+        "今の受付状況"
+      ],
+      "body": "過去の再販記事が流れてくることもある。リンク先の日付と受付状況を見てから動こう。",
+      "url": "https://www.furu1.net/news/",
+      "published": "2026-12-14",
+      "image_url": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/c8f7a23d3a8f728505dccb52572a9f9f1d736f20/assets/generated/0492e2646c1090b2a6b631f6.png",
+      "text": "🃏 「再販告知」だけで急がない\n\n過去の再販記事が流れてくることもある。リンク先の日付と受付状況を見てから動こう。\n#トレカ #トレカ初心者\n参照先👇\nhttps://www.furu1.net/news/",
+      "attempt_date": "2026-12-14",
+      "attempted_at": "2026-12-12T04:23:50.838588+09:00",
+      "scheduled_at": "2026-12-14T14:00:00+09:00"
     }
   },
-  "last_checked_at": "2026-12-14T12:00:00+09:00",
+  "last_checked_at": "2026-12-14T14:00:00+09:00",
   "last_reservation_check": {
     "checked_at": "2026-12-11T22:39:52.970225+09:00",
     "queued": 4,
