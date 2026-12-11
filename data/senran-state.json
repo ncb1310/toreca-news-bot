@@ -2265,9 +2265,9 @@
       "post_id": "6b1908513b428e50b405ef21",
       "publication_result": {
         "id": "6b1908513b428e50b405ef21",
-        "status": "scheduled",
-        "dueAt": "2026-12-11T03:00:00.000Z",
-        "text": "こんにちは。\n何気ない言葉が、ふと心に残ることがあります。今日のあなたにも、そんな出会いがありますように。\n\n#こんにちは #創作 #小説",
+        "status": "sent",
+        "sentAt": "2026-12-11T03:01:18.438Z",
+        "externalLink": "https://x.com/2098199506550718464/status/2131222765847916611",
         "assets": [
           {
             "mimeType": "image/jpeg",
