@@ -2107,10 +2107,23 @@
       "kind": "guide",
       "text": "【既存機能メモ】\n釣り大会の収集要素もチェック🎣\n\n条件達成で海藻の図鑑が解放され、収集の進み具合に応じた報酬が案内されています。詳細な条件は大会画面で確認を。\n出典：米公式10/19更新説明\nhttps://apps.apple.com/us/app/kingshot/id6739554056\n#キングショット #Kingshot",
       "image_url": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/main/assets/kingshot/from-x/23-2108974591993692602.jpg",
-      "status": "sending",
+      "status": "accepted",
       "attempt_date": "2026-12-14",
       "attempted_at": "2026-12-12T04:23:35.251407+09:00",
-      "scheduled_at": "2026-12-14T12:00:00+09:00"
+      "scheduled_at": "2026-12-14T12:00:00+09:00",
+      "post_id": "6b1c4dc1f0acc85baddc4cd4",
+      "publication_result": {
+        "id": "6b1c4dc1f0acc85baddc4cd4",
+        "status": "scheduled",
+        "dueAt": "2026-12-14T03:00:00.000Z",
+        "text": "【既存機能メモ】\n釣り大会の収集要素もチェック🎣\n\n条件達成で海藻の図鑑が解放され、収集の進み具合に応じた報酬が案内されています。詳細な条件は大会画面で確認を。\n出典：米公式10/19更新説明\nhttps://apps.apple.com/us/app/kingshot/id6739554056\n#キングショット #Kingshot",
+        "assets": [
+          {
+            "mimeType": "image/jpeg",
+            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/main/assets/kingshot/from-x/23-2108974591993692602.jpg"
+          }
+        ]
+      }
     }
   },
   "baseline": {
