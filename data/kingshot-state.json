@@ -2130,10 +2130,11 @@
       "kind": "night",
       "text": "今日もおつかれさまでした🌙\nキングショットも、休む時間を大切に。\n仲間との続きは、また明日。おやすみなさい。\n#キングショット #Kingshot",
       "image_url": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/main/assets/kingshot/from-x/31-2108221095975453034.jpg",
-      "status": "sending",
+      "status": "rejected",
       "attempt_date": "2026-12-14",
       "attempted_at": "2026-12-12T04:23:35.251407+09:00",
-      "scheduled_at": "2026-12-14T22:00:00+09:00"
+      "scheduled_at": "2026-12-14T22:00:00+09:00",
+      "error": "Invalid post: A post with the same content is already scheduled or was sent on this channel within 24 hours of this one. Edit the post, or schedule it more than 24 hours apart."
     }
   },
   "baseline": {
