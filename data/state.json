@@ -19266,9 +19266,9 @@
       "post_id": "6b1854417c0d254cb1252c8c",
       "publication_result": {
         "id": "6b1854417c0d254cb1252c8c",
-        "status": "scheduled",
-        "dueAt": "2026-12-10T23:00:00.000Z",
-        "text": "おはようございます☀️\\n最初のベンチにどの子を出すか。対戦はあの瞬間から楽しいですよね🌱\\n#トレカ #トレカ女子",
+        "status": "error",
+        "sentAt": null,
+        "externalLink": null,
         "assets": [
           {
             "mimeType": "image/png",
