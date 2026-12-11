@@ -19424,7 +19424,7 @@
       "key": "guide-ef206490690d3422be29e46ff3b44a49061e7125efa0452dc556cf961026e9fd",
       "guide_id": "lottery-conditions",
       "kind": "guide",
-      "status": "sending",
+      "status": "accepted",
       "source": "guide",
       "title": "応募前のチェックリスト",
       "bullets": [
@@ -19439,7 +19439,21 @@
       "text": "🃏 応募前のチェックリスト\n\n応募フォームを開く前に、公式告知の条件を読む。購入履歴や会員登録などの条件は、企画ごとに確認しよう。\n#トレカ #トレカ初心者\n参照先👇\nhttps://www.pokemoncenter-online.com/?main_page=lottery",
       "attempt_date": "2026-12-14",
       "attempted_at": "2026-12-12T04:23:50.838588+09:00",
-      "scheduled_at": "2026-12-14T10:00:00+09:00"
+      "scheduled_at": "2026-12-14T10:00:00+09:00",
+      "post_id": "6b1c4dcfb64bd9c0f1e10a62",
+      "publication_result": {
+        "id": "6b1c4dcfb64bd9c0f1e10a62",
+        "status": "scheduled",
+        "dueAt": "2026-12-14T01:00:00.000Z",
+        "text": "🃏 応募前のチェックリスト\n\n応募フォームを開く前に、公式告知の条件を読む。購入履歴や会員登録などの条件は、企画ごとに確認しよう。\n#トレカ #トレカ初心者\n参照先👇\nhttps://www.pokemoncenter-online.com/?main_page=lottery",
+        "assets": [
+          {
+            "mimeType": "image/png",
+            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/aa020ea863c7731567003d564af76db4dd5d1f93/assets/generated/a702ad33d3137f20a36b5e42.png"
+          }
+        ]
+      },
+      "buffer_post_id": "6b1c4dcfb64bd9c0f1e10a62"
     }
   },
   "last_checked_at": "2026-12-14T10:00:00+09:00",
