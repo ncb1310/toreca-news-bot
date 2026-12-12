@@ -19524,9 +19524,19 @@
         ]
       },
       "buffer_post_id": "6b1c4dddf0acc85baddc53f4"
+    },
+    "toreca-morning-2026-12-15": {
+      "key": "toreca-morning-2026-12-15",
+      "kind": "morning",
+      "image_url": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/6f7687cf4c8d226f49027292b8ffa3ac05ffeecb/assets/generated/601b530889921c7164ca62f6.png",
+      "text": "おはようございます☀️\\n初手がきれいにそろった日は、思わず写真を撮りたくなりますね📷\\n#トレカ #トレカ女子",
+      "status": "sending",
+      "attempt_date": "2026-12-15",
+      "attempted_at": "2026-12-13T04:12:31.034653+09:00",
+      "scheduled_at": "2026-12-15T08:00:00+09:00"
     }
   },
-  "last_checked_at": "2026-12-12T22:20:13.020002+09:00",
+  "last_checked_at": "2026-12-15T08:00:00+09:00",
   "last_reservation_check": {
     "checked_at": "2026-12-12T22:20:12.800065+09:00",
     "queued": 7,
