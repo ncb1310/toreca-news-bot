@@ -2505,9 +2505,19 @@
           }
         ]
       }
+    },
+    "2026-12-14-morning": {
+      "key": "2026-12-14-morning",
+      "kind": "morning",
+      "text": "おはようございます。\n新しい一日にも、まだ知らない物語が待っています。今日は自分の歩幅で、ゆっくりと。\n\n#おはようございます #創作 #小説",
+      "image_url": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/main/assets/senran/scene-1/morning.jpg",
+      "status": "sending",
+      "attempt_date": "2026-12-14",
+      "attempted_at": "2026-12-12T10:36:14.553291+09:00",
+      "scheduled_at": "2026-12-14T08:00:00+09:00"
     }
   },
-  "last_checked_at": "2026-12-12T04:23:33.482405+09:00",
+  "last_checked_at": "2026-12-14T08:00:00+09:00",
   "last_reservation_check": {
     "checked_at": "2026-12-12T04:23:32.918185+09:00",
     "queued": 8,
