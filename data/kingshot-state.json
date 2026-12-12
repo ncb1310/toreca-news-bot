@@ -2143,7 +2143,7 @@
     ],
     "publisher": []
   },
-  "last_checked_at": "2026-12-14T22:00:00+09:00",
+  "last_checked_at": "2026-12-12T10:36:21.547571+09:00",
   "source_errors": {},
   "image_errors": {
     "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/main/assets/kingshot/repertoire/previous-66.jpg": {
@@ -2152,10 +2152,46 @@
     }
   },
   "last_reservation_check": {
-    "checked_at": "2026-12-11T22:39:49.924460+09:00",
-    "queued": 3,
+    "checked_at": "2026-12-12T10:36:20.194409+09:00",
+    "queued": 5,
     "target": 8,
     "posts": [
+      {
+        "id": "6b1c4dc1f0acc85baddc4cd4",
+        "text": "【既存機能メモ】\n釣り大会の収集要素もチェック🎣\n\n条件達成で海藻の図鑑が解放され、収集の進み具合に応じた報酬が案内されています。詳細な条件は大会画面で確認を。\n出典：米公式10/19更新説明\nhttps://apps.apple.com/us/app/kingshot/id6739554056\n#キングショット #Kingshot",
+        "dueAt": "2026-12-14T03:00:00.000Z",
+        "status": "scheduled",
+        "assets": [
+          {
+            "mimeType": "image/jpeg",
+            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/main/assets/kingshot/from-x/23-2108974591993692602.jpg"
+          }
+        ]
+      },
+      {
+        "id": "6b1c4dbda005c256b60b4a1d",
+        "text": "【既存機能メモ】\n編成を組み直すときの小ワザ⚔️\n\n編成画面では、先頭の英雄だけを個別に外せるようになっています。毎回全員を入れ替える前に確認してみて。\n出典：米公式10/19更新説明\nhttps://apps.apple.com/us/app/kingshot/id6739554056\n#キングショット #Kingshot",
+        "dueAt": "2026-12-14T01:00:00.000Z",
+        "status": "scheduled",
+        "assets": [
+          {
+            "mimeType": "image/jpeg",
+            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/main/assets/kingshot/from-x/33-2108014518534348828.jpg"
+          }
+        ]
+      },
+      {
+        "id": "6b1c4db9f0acc85baddc4a88",
+        "text": "おはようございます！☀️\n今日もキングショットを楽しんでいきましょう。\n育成も攻略も、自分のペースで。仲間との一日が良い時間になりますように⚔️\n#キングショット #Kingshot",
+        "dueAt": "2026-12-13T23:00:00.000Z",
+        "status": "scheduled",
+        "assets": [
+          {
+            "mimeType": "image/jpeg",
+            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/main/assets/kingshot/from-x/11-2111215906907140460.jpg"
+          }
+        ]
+      },
       {
         "id": "6b1afd0c4095f34b45927e85",
         "text": "今日もおつかれさまでした🌙\nキングショットも、休む時間を大切に。\n仲間との続きは、また明日。おやすみなさい。\n#キングショット #Kingshot",
@@ -2179,20 +2215,8 @@
             "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/main/assets/kingshot/repertoire/previous-72.jpg"
           }
         ]
-      },
-      {
-        "id": "6b19a61d3c728527582c4399",
-        "text": "おはようございます！☀️\n今日もキングショットを楽しんでいきましょう。\n育成も攻略も、自分のペースで。仲間との一日が良い時間になりますように⚔️\n#キングショット #Kingshot",
-        "dueAt": "2026-12-11T23:00:00.000Z",
-        "status": "scheduled",
-        "assets": [
-          {
-            "mimeType": "image/jpeg",
-            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/main/assets/kingshot/repertoire/previous-3.jpg"
-          }
-        ]
       }
     ],
-    "shortfall": 5
+    "shortfall": 3
   }
 }
