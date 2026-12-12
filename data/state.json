@@ -19530,10 +19530,24 @@
       "kind": "morning",
       "image_url": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/6f7687cf4c8d226f49027292b8ffa3ac05ffeecb/assets/generated/601b530889921c7164ca62f6.png",
       "text": "おはようございます☀️\\n初手がきれいにそろった日は、思わず写真を撮りたくなりますね📷\\n#トレカ #トレカ女子",
-      "status": "sending",
+      "status": "accepted",
       "attempt_date": "2026-12-15",
       "attempted_at": "2026-12-13T04:12:31.034653+09:00",
-      "scheduled_at": "2026-12-15T08:00:00+09:00"
+      "scheduled_at": "2026-12-15T08:00:00+09:00",
+      "post_id": "6b1d9ca1bc9ba00e3282f04f",
+      "publication_result": {
+        "id": "6b1d9ca1bc9ba00e3282f04f",
+        "status": "scheduled",
+        "dueAt": "2026-12-14T23:00:00.000Z",
+        "text": "おはようございます☀️\\n初手がきれいにそろった日は、思わず写真を撮りたくなりますね📷\\n#トレカ #トレカ女子",
+        "assets": [
+          {
+            "mimeType": "image/png",
+            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/6f7687cf4c8d226f49027292b8ffa3ac05ffeecb/assets/generated/601b530889921c7164ca62f6.png"
+          }
+        ]
+      },
+      "buffer_post_id": "6b1d9ca1bc9ba00e3282f04f"
     }
   },
   "last_checked_at": "2026-12-15T08:00:00+09:00",
