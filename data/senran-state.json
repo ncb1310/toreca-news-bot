@@ -2511,10 +2511,23 @@
       "kind": "morning",
       "text": "おはようございます。\n新しい一日にも、まだ知らない物語が待っています。今日は自分の歩幅で、ゆっくりと。\n\n#おはようございます #創作 #小説",
       "image_url": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/main/assets/senran/scene-1/morning.jpg",
-      "status": "sending",
+      "status": "accepted",
       "attempt_date": "2026-12-14",
       "attempted_at": "2026-12-12T10:36:14.553291+09:00",
-      "scheduled_at": "2026-12-14T08:00:00+09:00"
+      "scheduled_at": "2026-12-14T08:00:00+09:00",
+      "post_id": "6b1ca5126424bceeb2ef1bae",
+      "publication_result": {
+        "id": "6b1ca5126424bceeb2ef1bae",
+        "status": "scheduled",
+        "dueAt": "2026-12-13T23:00:00.000Z",
+        "text": "おはようございます。\n新しい一日にも、まだ知らない物語が待っています。今日は自分の歩幅で、ゆっくりと。\n\n#おはようございます #創作 #小説",
+        "assets": [
+          {
+            "mimeType": "image/jpeg",
+            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/main/assets/senran/scene-1/morning.jpg"
+          }
+        ]
+      }
     }
   },
   "last_checked_at": "2026-12-14T08:00:00+09:00",
