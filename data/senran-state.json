@@ -2357,9 +2357,9 @@
       "post_id": "6b1a5ba6ea9a707d394feaed",
       "publication_result": {
         "id": "6b1a5ba6ea9a707d394feaed",
-        "status": "scheduled",
-        "dueAt": "2026-12-12T03:00:00.000Z",
-        "text": "こんにちは。\n頁を閉じたあとにも残る景色。そんな物語の余韻を、午後のひと休みに。\n\n#こんにちは #創作 #小説",
+        "status": "sent",
+        "sentAt": "2026-12-12T03:01:33.698Z",
+        "externalLink": "https://x.com/2098199506550718464/status/2131585216581890064",
         "assets": [
           {
             "mimeType": "image/jpeg",
