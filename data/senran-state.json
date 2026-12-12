@@ -2557,10 +2557,23 @@
       "kind": "evening",
       "text": "こんばんは。\n一日の終わりに、心をほどく時間を。今日という物語に、小さな安らぎが残りますように。\n\n#こんばんは #創作 #小説",
       "image_url": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/main/assets/senran/scene-2/evening.jpg",
-      "status": "sending",
+      "status": "accepted",
       "attempt_date": "2026-12-14",
       "attempted_at": "2026-12-12T22:20:01.632117+09:00",
-      "scheduled_at": "2026-12-14T18:00:00+09:00"
+      "scheduled_at": "2026-12-14T18:00:00+09:00",
+      "post_id": "6b1d4a05f30f22d706ca1ffb",
+      "publication_result": {
+        "id": "6b1d4a05f30f22d706ca1ffb",
+        "status": "scheduled",
+        "dueAt": "2026-12-14T09:00:00.000Z",
+        "text": "こんばんは。\n一日の終わりに、心をほどく時間を。今日という物語に、小さな安らぎが残りますように。\n\n#こんばんは #創作 #小説",
+        "assets": [
+          {
+            "mimeType": "image/jpeg",
+            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/main/assets/senran/scene-2/evening.jpg"
+          }
+        ]
+      }
     }
   },
   "last_checked_at": "2026-12-14T18:00:00+09:00",
