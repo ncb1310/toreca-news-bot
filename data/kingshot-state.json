@@ -2182,6 +2182,17 @@
           }
         ]
       }
+    },
+    "guide-fishing-cast-2026-12-15": {
+      "key": "guide-fishing-cast-2026-12-15",
+      "guide_id": "fishing-cast",
+      "kind": "guide",
+      "text": "【既存機能メモ】\n釣り大会の投げ方を確認🎣\n\n米公式の更新説明には、進行条件を満たすとPower Castに10倍の選択肢が追加されるとあります。常に全員が使えるとは限らないので画面で確認しよう。\n出典：米公式10/19更新説明\nhttps://apps.apple.com/us/app/kingshot/id6739554056\n#キングショット #Kingshot",
+      "image_url": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/main/assets/kingshot/from-x/15-2110566343728615537.jpg",
+      "status": "sending",
+      "attempt_date": "2026-12-15",
+      "attempted_at": "2026-12-13T04:12:18.153665+09:00",
+      "scheduled_at": "2026-12-15T12:00:00+09:00"
     }
   },
   "baseline": {
@@ -2190,7 +2201,7 @@
     ],
     "publisher": []
   },
-  "last_checked_at": "2026-12-15T10:00:00+09:00",
+  "last_checked_at": "2026-12-15T12:00:00+09:00",
   "source_errors": {},
   "image_errors": {
     "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/main/assets/kingshot/repertoire/previous-66.jpg": {
