@@ -2380,9 +2380,9 @@
       "post_id": "6b1aae21619aa8b764fe3689",
       "publication_result": {
         "id": "6b1aae21619aa8b764fe3689",
-        "status": "scheduled",
-        "dueAt": "2026-12-12T09:00:00.000Z",
-        "text": "こんばんは。\n言葉にならなかった気持ちも、今夜はそっと栞に挟んで。穏やかな時間を過ごせますように。\n\n#こんばんは #創作 #小説",
+        "status": "sent",
+        "sentAt": "2026-12-12T09:01:41.188Z",
+        "externalLink": "https://x.com/2098199506550718464/status/2131675845525659654",
         "assets": [
           {
             "mimeType": "image/jpeg",
@@ -2403,9 +2403,9 @@
       "post_id": "6b1aae25c25757311ffd64f2",
       "publication_result": {
         "id": "6b1aae25c25757311ffd64f2",
-        "status": "scheduled",
-        "dueAt": "2026-12-12T13:00:00.000Z",
-        "text": "おやすみなさい。\nうまくいかなかった頁も、あなたの物語の一部。今夜はゆっくり、心を休めてくださいね。\n\n#おやすみなさい #創作 #小説",
+        "status": "sent",
+        "sentAt": "2026-12-12T13:03:00.320Z",
+        "externalLink": "https://x.com/2098199506550718464/status/2131736575373386097",
         "assets": [
           {
             "mimeType": "image/jpeg",
