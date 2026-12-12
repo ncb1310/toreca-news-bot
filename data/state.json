@@ -19550,10 +19550,10 @@
       "buffer_post_id": "6b1d9ca1bc9ba00e3282f04f"
     }
   },
-  "last_checked_at": "2026-12-15T08:00:00+09:00",
+  "last_checked_at": "2026-12-13T04:12:35.174682+09:00",
   "last_reservation_check": {
-    "checked_at": "2026-12-12T22:20:12.800065+09:00",
-    "queued": 7,
+    "checked_at": "2026-12-13T04:12:31.034653+09:00",
+    "queued": 8,
     "target": 8,
     "posts": [
       {
@@ -19639,8 +19639,20 @@
             "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/2e3e4c56c0da4e1bb50f54244c8754da6a536b1f/assets/generated/8facc0d29579c0f7fad1e1ae.png"
           }
         ]
+      },
+      {
+        "id": "6b1d9ca1bc9ba00e3282f04f",
+        "status": "scheduled",
+        "dueAt": "2026-12-14T23:00:00.000Z",
+        "text": "おはようございます☀️\\n初手がきれいにそろった日は、思わず写真を撮りたくなりますね📷\\n#トレカ #トレカ女子",
+        "assets": [
+          {
+            "mimeType": "image/png",
+            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/6f7687cf4c8d226f49027292b8ffa3ac05ffeecb/assets/generated/601b530889921c7164ca62f6.png"
+          }
+        ]
       }
     ],
-    "shortfall": 1
+    "shortfall": 0
   }
 }
