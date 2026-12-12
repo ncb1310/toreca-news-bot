@@ -2214,7 +2214,7 @@
     ],
     "publisher": []
   },
-  "last_checked_at": "2026-12-15T12:00:00+09:00",
+  "last_checked_at": "2026-12-13T04:12:29.523939+09:00",
   "source_errors": {},
   "image_errors": {
     "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/main/assets/kingshot/repertoire/previous-66.jpg": {
@@ -2223,8 +2223,8 @@
     }
   },
   "last_reservation_check": {
-    "checked_at": "2026-12-12T22:20:11.487189+09:00",
-    "queued": 5,
+    "checked_at": "2026-12-13T04:12:18.153665+09:00",
+    "queued": 8,
     "target": 8,
     "posts": [
       {
@@ -2286,8 +2286,44 @@
             "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/main/assets/kingshot/repertoire/previous-72.jpg"
           }
         ]
+      },
+      {
+        "id": "6b1d9c94e4127730e17b27f2",
+        "status": "scheduled",
+        "dueAt": "2026-12-14T23:00:00.000Z",
+        "text": "おはようございます！☀️\n今日もキングショットを楽しんでいきましょう。\n育成も攻略も、自分のペースで。仲間との一日が良い時間になりますように⚔️\n#キングショット #Kingshot",
+        "assets": [
+          {
+            "mimeType": "image/jpeg",
+            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/main/assets/kingshot/references/IMG_2757.jpeg"
+          }
+        ]
+      },
+      {
+        "id": "6b1d9c98f30f22d706e321bb",
+        "status": "scheduled",
+        "dueAt": "2026-12-15T01:00:00.000Z",
+        "text": "【既存機能メモ】\n編成の選択肢、見直してる？\n\n米公式の更新説明では、都市センターのレベルに応じて追加の編成が解放されると案内されています。自分の画面で解放状況を確認しよう。\n出典：米公式10/19更新説明\nhttps://apps.apple.com/us/app/kingshot/id6739554056\n#キングショット #Kingshot",
+        "assets": [
+          {
+            "mimeType": "image/jpeg",
+            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/main/assets/kingshot/repertoire/previous-56.jpg"
+          }
+        ]
+      },
+      {
+        "id": "6b1d9c9be4127730e17b2a61",
+        "status": "scheduled",
+        "dueAt": "2026-12-15T03:00:00.000Z",
+        "text": "【既存機能メモ】\n釣り大会の投げ方を確認🎣\n\n米公式の更新説明には、進行条件を満たすとPower Castに10倍の選択肢が追加されるとあります。常に全員が使えるとは限らないので画面で確認しよう。\n出典：米公式10/19更新説明\nhttps://apps.apple.com/us/app/kingshot/id6739554056\n#キングショット #Kingshot",
+        "assets": [
+          {
+            "mimeType": "image/jpeg",
+            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/main/assets/kingshot/from-x/15-2110566343728615537.jpg"
+          }
+        ]
       }
     ],
-    "shortfall": 3
+    "shortfall": 0
   }
 }
