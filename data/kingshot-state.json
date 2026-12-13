@@ -2238,7 +2238,7 @@
     ],
     "publisher": []
   },
-  "last_checked_at": "2026-12-15T14:00:00+09:00",
+  "last_checked_at": "2026-12-13T10:45:36.928495+09:00",
   "source_errors": {},
   "image_errors": {
     "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/main/assets/kingshot/repertoire/previous-66.jpg": {
@@ -2247,10 +2247,46 @@
     }
   },
   "last_reservation_check": {
-    "checked_at": "2026-12-13T04:12:18.153665+09:00",
+    "checked_at": "2026-12-13T10:45:32.413924+09:00",
     "queued": 8,
     "target": 8,
     "posts": [
+      {
+        "id": "6b1d9c9be4127730e17b2a61",
+        "text": "【既存機能メモ】\n釣り大会の投げ方を確認🎣\n\n米公式の更新説明には、進行条件を満たすとPower Castに10倍の選択肢が追加されるとあります。常に全員が使えるとは限らないので画面で確認しよう。\n出典：米公式10/19更新説明\nhttps://apps.apple.com/us/app/kingshot/id6739554056\n#キングショット #Kingshot",
+        "dueAt": "2026-12-15T03:00:00.000Z",
+        "status": "scheduled",
+        "assets": [
+          {
+            "mimeType": "image/jpeg",
+            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/main/assets/kingshot/from-x/15-2110566343728615537.jpg"
+          }
+        ]
+      },
+      {
+        "id": "6b1d9c98f30f22d706e321bb",
+        "text": "【既存機能メモ】\n編成の選択肢、見直してる？\n\n米公式の更新説明では、都市センターのレベルに応じて追加の編成が解放されると案内されています。自分の画面で解放状況を確認しよう。\n出典：米公式10/19更新説明\nhttps://apps.apple.com/us/app/kingshot/id6739554056\n#キングショット #Kingshot",
+        "dueAt": "2026-12-15T01:00:00.000Z",
+        "status": "scheduled",
+        "assets": [
+          {
+            "mimeType": "image/jpeg",
+            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/main/assets/kingshot/repertoire/previous-56.jpg"
+          }
+        ]
+      },
+      {
+        "id": "6b1d9c94e4127730e17b27f2",
+        "text": "おはようございます！☀️\n今日もキングショットを楽しんでいきましょう。\n育成も攻略も、自分のペースで。仲間との一日が良い時間になりますように⚔️\n#キングショット #Kingshot",
+        "dueAt": "2026-12-14T23:00:00.000Z",
+        "status": "scheduled",
+        "assets": [
+          {
+            "mimeType": "image/jpeg",
+            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/main/assets/kingshot/references/IMG_2757.jpeg"
+          }
+        ]
+      },
       {
         "id": "6b1c4dc1f0acc85baddc4cd4",
         "text": "【既存機能メモ】\n釣り大会の収集要素もチェック🎣\n\n条件達成で海藻の図鑑が解放され、収集の進み具合に応じた報酬が案内されています。詳細な条件は大会画面で確認を。\n出典：米公式10/19更新説明\nhttps://apps.apple.com/us/app/kingshot/id6739554056\n#キングショット #Kingshot",
@@ -2300,50 +2336,14 @@
         ]
       },
       {
-        "id": "6b1afd094095f34b45927e79",
-        "text": "おはようございます！☀️\n今日もキングショットを楽しんでいきましょう。\n育成も攻略も、自分のペースで。仲間との一日が良い時間になりますように⚔️\n#キングショット #Kingshot",
-        "dueAt": "2026-12-12T23:00:00.000Z",
+        "id": "6b1df8bf2efac0defced438d",
         "status": "scheduled",
+        "dueAt": "2026-12-15T05:00:00.000Z",
+        "text": "【既存機能メモ】\n高解像度アバターの表示を見直そう\n\nほかの領主に高解像度の画像を見せたくない場合、設定のアバター項目で変更できます。米公式の更新説明に記載された機能です。\n出典：米公式10/19更新説明\nhttps://apps.apple.com/us/app/kingshot/id6739554056\n#キングショット #Kingshot",
         "assets": [
           {
             "mimeType": "image/jpeg",
-            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/main/assets/kingshot/repertoire/previous-72.jpg"
-          }
-        ]
-      },
-      {
-        "id": "6b1d9c94e4127730e17b27f2",
-        "status": "scheduled",
-        "dueAt": "2026-12-14T23:00:00.000Z",
-        "text": "おはようございます！☀️\n今日もキングショットを楽しんでいきましょう。\n育成も攻略も、自分のペースで。仲間との一日が良い時間になりますように⚔️\n#キングショット #Kingshot",
-        "assets": [
-          {
-            "mimeType": "image/jpeg",
-            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/main/assets/kingshot/references/IMG_2757.jpeg"
-          }
-        ]
-      },
-      {
-        "id": "6b1d9c98f30f22d706e321bb",
-        "status": "scheduled",
-        "dueAt": "2026-12-15T01:00:00.000Z",
-        "text": "【既存機能メモ】\n編成の選択肢、見直してる？\n\n米公式の更新説明では、都市センターのレベルに応じて追加の編成が解放されると案内されています。自分の画面で解放状況を確認しよう。\n出典：米公式10/19更新説明\nhttps://apps.apple.com/us/app/kingshot/id6739554056\n#キングショット #Kingshot",
-        "assets": [
-          {
-            "mimeType": "image/jpeg",
-            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/main/assets/kingshot/repertoire/previous-56.jpg"
-          }
-        ]
-      },
-      {
-        "id": "6b1d9c9be4127730e17b2a61",
-        "status": "scheduled",
-        "dueAt": "2026-12-15T03:00:00.000Z",
-        "text": "【既存機能メモ】\n釣り大会の投げ方を確認🎣\n\n米公式の更新説明には、進行条件を満たすとPower Castに10倍の選択肢が追加されるとあります。常に全員が使えるとは限らないので画面で確認しよう。\n出典：米公式10/19更新説明\nhttps://apps.apple.com/us/app/kingshot/id6739554056\n#キングショット #Kingshot",
-        "assets": [
-          {
-            "mimeType": "image/jpeg",
-            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/main/assets/kingshot/from-x/15-2110566343728615537.jpg"
+            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/main/assets/kingshot/repertoire/previous-59.jpg"
           }
         ]
       }
