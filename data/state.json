@@ -19314,9 +19314,9 @@
       "post_id": "6b1afd11625585b8a1c8c3d7",
       "publication_result": {
         "id": "6b1afd11625585b8a1c8c3d7",
-        "status": "scheduled",
-        "dueAt": "2026-12-12T23:00:00.000Z",
-        "text": "おはようございます☀️\\n進化先ばかり手札に集合。肝心のたねポケモン、今日は来てくれるかな？🌱\\n#トレカ #トレカ女子",
+        "status": "error",
+        "sentAt": null,
+        "externalLink": null,
         "assets": [
           {
             "mimeType": "image/png",
@@ -19349,9 +19349,9 @@
       "post_id": "6b1afd18affe20aa213a7631",
       "publication_result": {
         "id": "6b1afd18affe20aa213a7631",
-        "status": "scheduled",
-        "dueAt": "2026-12-13T01:00:00.000Z",
-        "text": "🃏 抽選の締切、3つを分けよう\n\n応募できても、購入期限を過ぎると買えない場合がある。告知を見たら3つの日付を別々にメモしておこう。\n#トレカ #トレカ初心者\n参照先👇\nhttps://www.pokemoncenter-online.com/?main_page=lottery",
+        "status": "error",
+        "sentAt": null,
+        "externalLink": null,
         "assets": [
           {
             "mimeType": "image/png",
