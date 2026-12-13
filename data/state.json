@@ -19384,9 +19384,9 @@
       "post_id": "6b1afd21affe20aa213a7660",
       "publication_result": {
         "id": "6b1afd21affe20aa213a7660",
-        "status": "scheduled",
-        "dueAt": "2026-12-13T03:00:00.000Z",
-        "text": "🃏 抽選は「どの店舗か」まで確認\n\nチェーン店の告知でも店舗限定の場合がある。店名と受取方法まで確認してから応募しよう。\n#トレカ #トレカ初心者\n参照先👇\nhttps://www.c-labo.jp/blog/",
+        "status": "error",
+        "sentAt": null,
+        "externalLink": null,
         "assets": [
           {
             "mimeType": "image/png",
