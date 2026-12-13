@@ -19620,12 +19620,24 @@
       "buffer_post_id": "6b1df8cc57640054284d65b9"
     }
   },
-  "last_checked_at": "2026-12-15T12:00:00+09:00",
+  "last_checked_at": "2026-12-13T10:45:50.255593+09:00",
   "last_reservation_check": {
-    "checked_at": "2026-12-13T04:12:31.034653+09:00",
+    "checked_at": "2026-12-13T10:45:37.940164+09:00",
     "queued": 8,
     "target": 8,
     "posts": [
+      {
+        "id": "6b1d9ca1bc9ba00e3282f04f",
+        "text": "おはようございます☀️\\n初手がきれいにそろった日は、思わず写真を撮りたくなりますね📷\\n#トレカ #トレカ女子",
+        "dueAt": "2026-12-14T23:00:00.000Z",
+        "status": "scheduled",
+        "assets": [
+          {
+            "mimeType": "image/png",
+            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/6f7687cf4c8d226f49027292b8ffa3ac05ffeecb/assets/generated/601b530889921c7164ca62f6.png"
+          }
+        ]
+      },
       {
         "id": "6b1c4dddf0acc85baddc53f4",
         "text": "🃏 「再販告知」だけで急がない\n\n過去の再販記事が流れてくることもある。リンク先の日付と受付状況を見てから動こう。\n#トレカ #トレカ初心者\n参照先👇\nhttps://www.furu1.net/news/",
@@ -19687,38 +19699,26 @@
         ]
       },
       {
-        "id": "6b1afd18affe20aa213a7631",
-        "text": "🃏 抽選の締切、3つを分けよう\n\n応募できても、購入期限を過ぎると買えない場合がある。告知を見たら3つの日付を別々にメモしておこう。\n#トレカ #トレカ初心者\n参照先👇\nhttps://www.pokemoncenter-online.com/?main_page=lottery",
-        "dueAt": "2026-12-13T01:00:00.000Z",
+        "id": "6b1df8c757640054284d64e2",
         "status": "scheduled",
+        "dueAt": "2026-12-15T01:00:00.000Z",
+        "text": "🃏 同じシリーズでも商品を確認\n\n名前が似ている商品は、正式名称と内容を並べて確認。欲しいものと注文するものが同じか、最後に見直そう。\n#トレカ #トレカ初心者\n参照先👇\nhttps://www.pokemon-card.com/products/",
         "assets": [
           {
             "mimeType": "image/png",
-            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/1c450a92fcc1cc997f7d142dda9e9f15cc8d45e2/assets/generated/d6c7cff01ba3e990eeca13e7.png"
+            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/c8eae2af71f49b424c0f74bbca137a319ec62c8f/assets/generated/5fedb538d9b035f437d5f904.png"
           }
         ]
       },
       {
-        "id": "6b1afd11625585b8a1c8c3d7",
-        "text": "おはようございます☀️\\n進化先ばかり手札に集合。肝心のたねポケモン、今日は来てくれるかな？🌱\\n#トレカ #トレカ女子",
-        "dueAt": "2026-12-12T23:00:00.000Z",
+        "id": "6b1df8cc57640054284d65b9",
         "status": "scheduled",
+        "dueAt": "2026-12-15T03:00:00.000Z",
+        "text": "🃏 ポケカの60枚デッキ入門\n\n60枚デッキを作るときは、枚数とレギュレーションをセットで確認。最初は公式の「あそびかた」が入口になるよ。\n#トレカ #ポケカ #トレカ初心者\n参照先👇\nhttps://www.pokemon-card.com/howtoplay/",
         "assets": [
           {
             "mimeType": "image/png",
-            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/2e3e4c56c0da4e1bb50f54244c8754da6a536b1f/assets/generated/8facc0d29579c0f7fad1e1ae.png"
-          }
-        ]
-      },
-      {
-        "id": "6b1d9ca1bc9ba00e3282f04f",
-        "status": "scheduled",
-        "dueAt": "2026-12-14T23:00:00.000Z",
-        "text": "おはようございます☀️\\n初手がきれいにそろった日は、思わず写真を撮りたくなりますね📷\\n#トレカ #トレカ女子",
-        "assets": [
-          {
-            "mimeType": "image/png",
-            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/6f7687cf4c8d226f49027292b8ffa3ac05ffeecb/assets/generated/601b530889921c7164ca62f6.png"
+            "source": "https://raw.githubusercontent.com/ncb1310/toreca-news-bot/958dc22fcbf8290ab08eae8d27cae03aa61b4df0/assets/generated/d974a338aeb096f7fd6c0c30.png"
           }
         ]
       }
