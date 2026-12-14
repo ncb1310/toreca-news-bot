@@ -2,32 +2,32 @@
   "version": 1,
   "sources": {
     "pokemon": {
-      "checked_at": "2026-12-14T19:16:41.406909+09:00",
+      "checked_at": "2026-12-15T06:42:32.966248+09:00",
       "count": 188,
       "latest_date": "2026-12-11"
     },
     "onepiece": {
-      "checked_at": "2026-12-14T19:16:41.406909+09:00",
+      "checked_at": "2026-12-15T06:42:32.966248+09:00",
       "count": 1226,
       "latest_date": "2026-03-19"
     },
     "labo": {
-      "checked_at": "2026-12-14T19:16:41.406909+09:00",
+      "checked_at": "2026-12-15T06:42:32.966248+09:00",
       "count": 15,
-      "latest_date": "2026-12-13"
+      "latest_date": "2026-12-14"
     },
     "hobby": {
-      "checked_at": "2026-12-14T19:16:41.406909+09:00",
+      "checked_at": "2026-12-15T06:42:32.966248+09:00",
       "count": 3,
       "latest_date": "2026-11-30"
     },
     "pcstore": {
-      "checked_at": "2026-12-14T19:16:41.406909+09:00",
-      "count": 19,
+      "checked_at": "2026-12-15T06:42:32.966248+09:00",
+      "count": 18,
       "latest_date": "2026-12-08"
     },
     "furu": {
-      "checked_at": "2026-12-14T19:16:41.406909+09:00",
+      "checked_at": "2026-12-15T06:42:32.966248+09:00",
       "count": 60,
       "latest_date": "2026-12-11"
     }
@@ -16132,7 +16132,7 @@
       "category": "ポケモンカードゲーム",
       "store": "高崎店",
       "closed": false,
-      "status": "ready",
+      "status": "expired",
       "discovered_at": "2026-12-14T19:16:41.406909+09:00"
     },
     "03e3171fa4dc753981684fda011ac37fade9c070de00a5c843462e57e45f1cc4": {
@@ -16506,6 +16506,30 @@
       "closed": false,
       "status": "ignored",
       "discovered_at": "2026-12-14T19:16:41.406909+09:00"
+    },
+    "be4f3bbd856587f08d5493a699ed4854cd43c4284ec28fa06d4c1a87277ff4d4": {
+      "key": "be4f3bbd856587f08d5493a699ed4854cd43c4284ec28fa06d4c1a87277ff4d4",
+      "source": "labo",
+      "title": "【抽選販売】『 ポケモンカードゲーム MEGA 拡張パック「インフェルノX」』抽選販売のお知らせ",
+      "published": "2026-12-14",
+      "url": "https://www.c-labo.jp/shop/namba2nd/blog/628951/",
+      "category": "ポケモンカードゲーム",
+      "store": "販売買取センターNAMBA",
+      "closed": false,
+      "status": "ready",
+      "discovered_at": "2026-12-15T06:42:32.966248+09:00"
+    },
+    "7a9fe758c216d809d694987a7726446fb1ca0f272e080eed1f891bd378fc62e7": {
+      "key": "7a9fe758c216d809d694987a7726446fb1ca0f272e080eed1f891bd378fc62e7",
+      "source": "labo",
+      "title": "【抽選販売】『 ポケモンカードゲーム MEGA ハイクラスパック 「MEGAドリームex」』抽選販売のお知らせ",
+      "published": "2026-12-14",
+      "url": "https://www.c-labo.jp/shop/namba2nd/blog/628949/",
+      "category": "ポケモンカードゲーム",
+      "store": "販売買取センターNAMBA",
+      "closed": false,
+      "status": "ready",
+      "discovered_at": "2026-12-15T06:42:32.966248+09:00"
     }
   },
   "channel_check": {
@@ -19863,7 +19887,7 @@
         ]
       },
       "buffer_post_id": "6b1c4dc92db604a5089a5f7d",
-      "publication_checks": 1,
+      "publication_checks": 2,
       "publication_read_error": true
     },
     "guide-ef206490690d3422be29e46ff3b44a49061e7125efa0452dc556cf961026e9fd": {
@@ -19900,7 +19924,7 @@
         ]
       },
       "buffer_post_id": "6b1c4dcfb64bd9c0f1e10a62",
-      "publication_checks": 1,
+      "publication_checks": 2,
       "publication_read_error": true
     },
     "guide-4a1cbba2d3d188c6ba04b860e830a7ce5a73a6ae1d0eae75ff2ab2a69b19f496": {
@@ -19937,7 +19961,7 @@
         ]
       },
       "buffer_post_id": "6b1c4dd5a005c256b60b5116",
-      "publication_checks": 1,
+      "publication_checks": 2,
       "publication_read_error": true
     },
     "guide-ecdfbc2e2efde0155bd208c657dfe7ec1f70abc1326f8e19a000573dacdd028d": {
