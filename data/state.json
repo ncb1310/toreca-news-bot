@@ -2,34 +2,34 @@
   "version": 1,
   "sources": {
     "pokemon": {
-      "checked_at": "2026-11-24T23:02:43.147740+09:00",
-      "count": 182,
-      "latest_date": "2026-11-20"
+      "checked_at": "2026-12-14T19:16:41.406909+09:00",
+      "count": 188,
+      "latest_date": "2026-12-11"
     },
     "onepiece": {
-      "checked_at": "2026-11-24T23:02:43.147740+09:00",
+      "checked_at": "2026-12-14T19:16:41.406909+09:00",
       "count": 1226,
       "latest_date": "2026-03-19"
     },
     "labo": {
-      "checked_at": "2026-11-24T23:02:43.147740+09:00",
+      "checked_at": "2026-12-14T19:16:41.406909+09:00",
       "count": 15,
-      "latest_date": "2026-11-23"
+      "latest_date": "2026-12-13"
     },
     "hobby": {
-      "checked_at": "2026-11-24T23:02:43.147740+09:00",
+      "checked_at": "2026-12-14T19:16:41.406909+09:00",
       "count": 3,
-      "latest_date": "2026-11-24"
+      "latest_date": "2026-11-30"
     },
     "pcstore": {
-      "checked_at": "2026-11-24T23:02:43.147740+09:00",
-      "count": 16,
-      "latest_date": "2026-11-24"
+      "checked_at": "2026-12-14T19:16:41.406909+09:00",
+      "count": 19,
+      "latest_date": "2026-12-08"
     },
     "furu": {
-      "checked_at": "2026-11-24T23:02:43.147740+09:00",
-      "count": 59,
-      "latest_date": "2026-11-20"
+      "checked_at": "2026-12-14T19:16:41.406909+09:00",
+      "count": 60,
+      "latest_date": "2026-12-11"
     }
   },
   "items": {
@@ -16062,6 +16062,450 @@
       "closed": false,
       "status": "ignored",
       "discovered_at": "2026-11-24T17:06:54.407202+09:00"
+    },
+    "bb51bc5b1da992ca23a353eee69cc374a09332978cd5dcf2ccbb529868d668f0": {
+      "key": "bb51bc5b1da992ca23a353eee69cc374a09332978cd5dcf2ccbb529868d668f0",
+      "source": "pokemon",
+      "title": "「シティリーグ2027 シーズン3」がポケモンカードジムでスタート！",
+      "url": "https://www.pokemon-card.com/info/005816.html",
+      "published": "2026-12-11",
+      "category": "イベント",
+      "status": "ignored",
+      "discovered_at": "2026-12-14T19:16:41.406909+09:00"
+    },
+    "81ee0fff557058bb051cb31d92a20ad4535191d840855bcb8255bdb37ae7d30a": {
+      "key": "81ee0fff557058bb051cb31d92a20ad4535191d840855bcb8255bdb37ae7d30a",
+      "source": "pokemon",
+      "title": "無料シャトルバスとサイトイベントについて",
+      "url": "https://www.pokemon-card.com/info/005740.html",
+      "published": "2026-12-11",
+      "category": "イベント",
+      "status": "ignored",
+      "discovered_at": "2026-12-14T19:16:41.406909+09:00"
+    },
+    "e900dd52035d2ff1bd397d6124b59cc83500ea841f491936f69fa9a405fc226d": {
+      "key": "e900dd52035d2ff1bd397d6124b59cc83500ea841f491936f69fa9a405fc226d",
+      "source": "pokemon",
+      "title": "「ここからデビュー！はじめてポケカ体験会」開催！",
+      "url": "https://www.pokemon-card.com/info/005559.html",
+      "published": "2026-12-11",
+      "category": "イベント",
+      "status": "ignored",
+      "discovered_at": "2026-12-14T19:16:41.406909+09:00"
+    },
+    "ccc0dcfb04f3dcb92ffc7c401da8bd4417e15427a546478ccd565bdef415bb23": {
+      "key": "ccc0dcfb04f3dcb92ffc7c401da8bd4417e15427a546478ccd565bdef415bb23",
+      "source": "pokemon",
+      "title": "拡張パック「ハドウシーカー」のカードを使ったデッキレシピを公開！",
+      "url": "https://www.pokemon-card.com/info/005783.html",
+      "published": "2026-11-27",
+      "category": "コラム",
+      "status": "ignored",
+      "discovered_at": "2026-12-14T19:16:41.406909+09:00"
+    },
+    "9c636f6b5f5c0c80bdc53471565f4ad8188a785d2b51e250bc53f97759bc6946": {
+      "key": "9c636f6b5f5c0c80bdc53471565f4ad8188a785d2b51e250bc53f97759bc6946",
+      "source": "pokemon",
+      "title": "「チャンピオンズリーグ2027 千葉」優勝者インタビュー",
+      "url": "https://www.pokemon-card.com/info/005786.html",
+      "published": "2026-11-27",
+      "category": "イベント",
+      "status": "ignored",
+      "discovered_at": "2026-12-14T19:16:41.406909+09:00"
+    },
+    "9efadc9a1b38141ff5cd8cb711b9ebaba5db363e84ad1b8fcc11cae0682d2b96": {
+      "key": "9efadc9a1b38141ff5cd8cb711b9ebaba5db363e84ad1b8fcc11cae0682d2b96",
+      "source": "pokemon",
+      "title": "追加応募とその他コーナーを追加！",
+      "url": "https://www.pokemon-card.com/info/005740.html",
+      "published": "2026-11-27",
+      "category": "イベント",
+      "status": "ignored",
+      "discovered_at": "2026-12-14T19:16:41.406909+09:00"
+    },
+    "86573952b4df7e11a3d711c758d8913ae12c9d850e7b79a7a8ec9ce656aa9f6b": {
+      "key": "86573952b4df7e11a3d711c758d8913ae12c9d850e7b79a7a8ec9ce656aa9f6b",
+      "source": "labo",
+      "title": "【再発売】『ポケモンカードゲーム MEGA 拡張パック「30th CELEBRATION」』再販分の抽選販売のお知らせ",
+      "published": "2026-12-13",
+      "url": "https://www.c-labo.jp/shop/takasaki/blog/628936/",
+      "category": "ポケモンカードゲーム",
+      "store": "高崎店",
+      "closed": false,
+      "status": "ready",
+      "discovered_at": "2026-12-14T19:16:41.406909+09:00"
+    },
+    "03e3171fa4dc753981684fda011ac37fade9c070de00a5c843462e57e45f1cc4": {
+      "key": "03e3171fa4dc753981684fda011ac37fade9c070de00a5c843462e57e45f1cc4",
+      "source": "labo",
+      "title": "【遊戯王RD】押し通す！千年原人の力",
+      "published": "2026-12-13",
+      "url": "https://www.c-labo.jp/shop/stakihabara/blog/628565/",
+      "category": "遊戯王ラッシュデュエル",
+      "store": "サテライトショップTOKYO 秋葉原店",
+      "closed": false,
+      "status": "ignored",
+      "discovered_at": "2026-12-14T19:16:41.406909+09:00"
+    },
+    "9875224a3edc5a70224906fb571bb7b8e6e5f712a38df30b64bc66635b7996b3": {
+      "key": "9875224a3edc5a70224906fb571bb7b8e6e5f712a38df30b64bc66635b7996b3",
+      "source": "labo",
+      "title": "【買取情報】ポケモンカードゲーム 買取情報 カードラボ津田沼店 1213",
+      "published": "2026-12-13",
+      "url": "https://www.c-labo.jp/shop/tsudanuma/blog/581202/",
+      "category": "ポケモンカードゲーム",
+      "store": "津田沼店",
+      "closed": false,
+      "status": "ignored",
+      "discovered_at": "2026-12-14T19:16:41.406909+09:00"
+    },
+    "b2c99f3ba4c7b34db04e502a7e5a5e5dd9dc33b201471e66280d10f191df2cfa": {
+      "key": "b2c99f3ba4c7b34db04e502a7e5a5e5dd9dc33b201471e66280d10f191df2cfa",
+      "source": "labo",
+      "title": "【再発売】『ポケモンカードゲーム MEGA 拡張パック「30th CELEBRATION」』再販分の抽選販売のお知らせ",
+      "published": "2026-12-11",
+      "url": "https://www.c-labo.jp/shop/niigata/blog/628869/",
+      "category": "ポケモンカードゲーム",
+      "store": "新潟店",
+      "closed": false,
+      "status": "ignored",
+      "discovered_at": "2026-12-14T19:16:41.406909+09:00"
+    },
+    "7993d325d4a539ca7c86358d09f236833d1aa11f50b6580c4f7eab603167d3de": {
+      "key": "7993d325d4a539ca7c86358d09f236833d1aa11f50b6580c4f7eab603167d3de",
+      "source": "labo",
+      "title": "【ポケモンカードゲーム】「拡張パック 30th CELEBRATION」抽選販売のお知らせ",
+      "published": "2026-12-10",
+      "url": "https://www.c-labo.jp/shop/mito/blog/628863/",
+      "category": "ポケモンカードゲーム",
+      "store": "水戸店",
+      "closed": false,
+      "status": "ignored",
+      "discovered_at": "2026-12-14T19:16:41.406909+09:00"
+    },
+    "311591328fae8f54816ee4b6bb0bf8a11e33e9c8ff98eb42d28bfbaa686f7233": {
+      "key": "311591328fae8f54816ee4b6bb0bf8a11e33e9c8ff98eb42d28bfbaa686f7233",
+      "source": "labo",
+      "title": "【遊戯王RD】今週のレギュラートーナメント優勝デッキまとめ！（12/3～12/9）",
+      "published": "2026-12-10",
+      "url": "https://www.c-labo.jp/shop/stakihabara/blog/628780/",
+      "category": "遊戯王ラッシュデュエル",
+      "store": "サテライトショップTOKYO 秋葉原店",
+      "closed": false,
+      "status": "ignored",
+      "discovered_at": "2026-12-14T19:16:41.406909+09:00"
+    },
+    "917439b2486d0a8b798cb9d3df0755ef169808a707d157f47b936c6934526e2a": {
+      "key": "917439b2486d0a8b798cb9d3df0755ef169808a707d157f47b936c6934526e2a",
+      "source": "labo",
+      "title": "【遊戯王OCG】ランキングデュエル（1デュエル戦・マッチ戦）優勝者デッキレシピ (11月30日～12月6日開催分)",
+      "published": "2026-12-09",
+      "url": "https://www.c-labo.jp/shop/chibatyuuou/blog/628809/",
+      "category": "遊戯王OCG",
+      "store": "千葉中央店",
+      "closed": false,
+      "status": "ignored",
+      "discovered_at": "2026-12-14T19:16:41.406909+09:00"
+    },
+    "ff7dd5ecbdc1e22f66d3c43f89b77f3fb01c8e07d6115f03be1862d18dab3a55": {
+      "key": "ff7dd5ecbdc1e22f66d3c43f89b77f3fb01c8e07d6115f03be1862d18dab3a55",
+      "source": "labo",
+      "title": "【NIJISANJI 7 Colors Card Game】「NIJISANJI 7 Colors Card Game ブースターパック COLORS IGNITION 虹の幕開け」抽選予約販売のお知らせ",
+      "published": "2026-12-08",
+      "url": "https://www.c-labo.jp/shop/chibatyuuou/blog/628800/",
+      "category": "NIJISANJI 7 Colors card game",
+      "store": "千葉中央店",
+      "closed": false,
+      "status": "ignored",
+      "discovered_at": "2026-12-14T19:16:41.406909+09:00"
+    },
+    "ec15312fb522c0e25a6a6b0746abc8575903c3b20e9db90d207571f1b7b89278": {
+      "key": "ec15312fb522c0e25a6a6b0746abc8575903c3b20e9db90d207571f1b7b89278",
+      "source": "labo",
+      "title": "【NIJISANJI 7 Colors Card Game】「NIJISANJI 7 Colors Card Game スターターデッキ 葛葉」抽選予約販売のお知らせ",
+      "published": "2026-12-08",
+      "url": "https://www.c-labo.jp/shop/chibatyuuou/blog/628797/",
+      "category": "NIJISANJI 7 Colors card game",
+      "store": "千葉中央店",
+      "closed": false,
+      "status": "ignored",
+      "discovered_at": "2026-12-14T19:16:41.406909+09:00"
+    },
+    "8aa2286427795f759a01560afd1a0399d31dbee66f2484a920f906e2ae64bbce": {
+      "key": "8aa2286427795f759a01560afd1a0399d31dbee66f2484a920f906e2ae64bbce",
+      "source": "labo",
+      "title": "【NIJISANJI 7 Colors Card Game】「NIJISANJI 7 Colors Card Game スターターデッキ 月ノ美兎」抽選予約販売のお知らせ",
+      "published": "2026-12-08",
+      "url": "https://www.c-labo.jp/shop/chibatyuuou/blog/628794/",
+      "category": "NIJISANJI 7 Colors card game",
+      "store": "千葉中央店",
+      "closed": false,
+      "status": "ignored",
+      "discovered_at": "2026-12-14T19:16:41.406909+09:00"
+    },
+    "52de700414664f3164a2bf08f26c2cac6b9f90fee6963e575ddf9fe458786492": {
+      "key": "52de700414664f3164a2bf08f26c2cac6b9f90fee6963e575ddf9fe458786492",
+      "source": "labo",
+      "title": "【NIJISANJI 7 Colors Card Game】「NIJISANJI 7 Colors Card Game スターターデッキ 笹木咲」抽選予約販売のお知らせ",
+      "published": "2026-12-08",
+      "url": "https://www.c-labo.jp/shop/chibatyuuou/blog/628790/",
+      "category": "NIJISANJI 7 Colors card game",
+      "store": "千葉中央店",
+      "closed": false,
+      "status": "ignored",
+      "discovered_at": "2026-12-14T19:16:41.406909+09:00"
+    },
+    "0c6fe0bcfc793eacf63169cbbef8e3d6540fec14e328c5f998e7624e95001062": {
+      "key": "0c6fe0bcfc793eacf63169cbbef8e3d6540fec14e328c5f998e7624e95001062",
+      "source": "labo",
+      "title": "【NIJISANJI 7 Colors Card Game】「NIJISANJI 7 Colors Card Game スターターデッキ 加賀美ハヤト」抽選予約販売のお知らせ",
+      "published": "2026-12-08",
+      "url": "https://www.c-labo.jp/shop/chibatyuuou/blog/628786/",
+      "category": "NIJISANJI 7 Colors card game",
+      "store": "千葉中央店",
+      "closed": false,
+      "status": "ignored",
+      "discovered_at": "2026-12-14T19:16:41.406909+09:00"
+    },
+    "43ae88f8d9622019a53398bbcd09d05e2ca54fff98491b3ace1d2a92fd3e67a4": {
+      "key": "43ae88f8d9622019a53398bbcd09d05e2ca54fff98491b3ace1d2a92fd3e67a4",
+      "source": "labo",
+      "title": "【遊戯王OCG】今週のランキングデュエル優勝デッキまとめ！（11/30～12/6）",
+      "published": "2026-12-07",
+      "url": "https://www.c-labo.jp/shop/stakihabara/blog/628601/",
+      "category": "遊戯王OCG",
+      "store": "サテライトショップTOKYO 秋葉原店",
+      "closed": false,
+      "status": "ignored",
+      "discovered_at": "2026-12-14T19:16:41.406909+09:00"
+    },
+    "ecd3df2a01fb88ebf8173f40722a82bc6e3bdde1d033af8148e84f0dc38502ba": {
+      "key": "ecd3df2a01fb88ebf8173f40722a82bc6e3bdde1d033af8148e84f0dc38502ba",
+      "source": "labo",
+      "title": "ポケモンカードゲーム『MEGA 拡張パック 30th CELEBRATION』抽選販売",
+      "published": "2026-12-06",
+      "url": "https://www.c-labo.jp/shop/kyoto/blog/628572/",
+      "category": "ポケモンカードゲーム",
+      "store": "アバンティ京都店",
+      "closed": false,
+      "status": "ignored",
+      "discovered_at": "2026-12-14T19:16:41.406909+09:00"
+    },
+    "8b19a95fb5600d2eeb362eb064164c51e724e276e0dadc47f7ab581192ea4384": {
+      "key": "8b19a95fb5600d2eeb362eb064164c51e724e276e0dadc47f7ab581192ea4384",
+      "source": "labo",
+      "title": "【ポケモンカードゲーム 30th CELEBRATION プレミアムデッキセット エーフィ・ブラッキー】抽選販売",
+      "published": "2026-12-06",
+      "url": "https://www.c-labo.jp/shop/kyoto/blog/627917/",
+      "category": "ポケモンカードゲーム",
+      "store": "アバンティ京都店",
+      "closed": false,
+      "status": "ignored",
+      "discovered_at": "2026-12-14T19:16:41.406909+09:00"
+    },
+    "a211d96cc86e0d53e4f9766292504735204f67ce712aab11069e246013218d85": {
+      "key": "a211d96cc86e0d53e4f9766292504735204f67ce712aab11069e246013218d85",
+      "source": "hobby",
+      "title": "※応募は終了しました抽選販売「ポケモンカードゲームM ...",
+      "published": "2026-11-30",
+      "url": "https://www.hbst.net/?p=412264",
+      "category": "",
+      "store": "",
+      "closed": true,
+      "status": "ignored",
+      "discovered_at": "2026-12-14T19:16:41.406909+09:00"
+    },
+    "a130fba104d008ceaa5798cab08f4dae0da9d979432d42e3665f11a6c8a9a2de": {
+      "key": "a130fba104d008ceaa5798cab08f4dae0da9d979432d42e3665f11a6c8a9a2de",
+      "source": "hobby",
+      "title": "※応募は終了しました抽選販売「ポケモンカードゲームM ...",
+      "published": "2026-11-24",
+      "url": "https://www.hbst.net/?p=412193",
+      "category": "",
+      "store": "",
+      "closed": true,
+      "status": "ignored",
+      "discovered_at": "2026-12-14T19:16:41.406909+09:00"
+    },
+    "adf33e6e9ef0ad168821bfea712f5b7d9ff1acad4e498933966a1f7527c8249f": {
+      "key": "adf33e6e9ef0ad168821bfea712f5b7d9ff1acad4e498933966a1f7527c8249f",
+      "source": "pcstore",
+      "title": "12月10日（木）におけるサイトの利用制限と、仮想待合室の詳細について",
+      "published": "2026-12-08",
+      "url": "https://www.pokemoncenter-online.com/news/?id=20261208",
+      "category": "",
+      "store": "",
+      "closed": false,
+      "status": "ignored",
+      "discovered_at": "2026-12-14T19:16:41.406909+09:00"
+    },
+    "58f5121ef3f6da48b0a050b0944abeeb1a3da9d4d4e107ff6eb49444d06ad94b": {
+      "key": "58f5121ef3f6da48b0a050b0944abeeb1a3da9d4d4e107ff6eb49444d06ad94b",
+      "source": "pcstore",
+      "title": "ご注文増加に伴う発送遅延のお知らせ",
+      "published": "2026-12-03",
+      "url": "https://www.pokemoncenter-online.com/news/?id=20261203",
+      "category": "",
+      "store": "",
+      "closed": false,
+      "status": "ignored",
+      "discovered_at": "2026-12-14T19:16:41.406909+09:00"
+    },
+    "04c9fffd06cec5f96944a56ab8606f25b3509e0082c35d3f20b28c96e2b61164": {
+      "key": "04c9fffd06cec5f96944a56ab8606f25b3509e0082c35d3f20b28c96e2b61164",
+      "source": "pcstore",
+      "title": "12月23日（水）までに商品のお受け取りを希望されるお客様へのご案内",
+      "published": "2026-12-01",
+      "url": "https://www.pokemoncenter-online.com/news/?id=20261201",
+      "category": "",
+      "store": "",
+      "closed": false,
+      "status": "ignored",
+      "discovered_at": "2026-12-14T19:16:41.406909+09:00"
+    },
+    "1de1334839192dbd709a5ab879320d2410d2cc6d6f01087f8b0c8938d3fafb76": {
+      "key": "1de1334839192dbd709a5ab879320d2410d2cc6d6f01087f8b0c8938d3fafb76",
+      "source": "pcstore",
+      "title": "12月3日（木）におけるサイトの利用制限と、仮想待合室の詳細について",
+      "published": "2026-11-30",
+      "url": "https://www.pokemoncenter-online.com/news/?id=20261130",
+      "category": "",
+      "store": "",
+      "closed": false,
+      "status": "ignored",
+      "discovered_at": "2026-12-14T19:16:41.406909+09:00"
+    },
+    "80417741697aff0ba80578136b1b2746af7b8d3b8ac0057d23e8a58045a17ef0": {
+      "key": "80417741697aff0ba80578136b1b2746af7b8d3b8ac0057d23e8a58045a17ef0",
+      "source": "pcstore",
+      "title": "12月1日（火）～12月7日（月）ポケモンカードゲーム30周年記念商品の抽選販売について",
+      "published": "2026-11-27",
+      "url": "https://www.pokemoncenter-online.com/news/?id=20261127",
+      "category": "",
+      "store": "",
+      "closed": false,
+      "status": "ignored",
+      "discovered_at": "2026-12-14T19:16:41.406909+09:00"
+    },
+    "205d0c8599acc688e8b41eea349e417e4874f7c06383e34b32195c226881a5c7": {
+      "key": "205d0c8599acc688e8b41eea349e417e4874f7c06383e34b32195c226881a5c7",
+      "source": "furu",
+      "title": "The Duskbloods(ダスクブラッド) 予約受付中｜2027年3月18日（木）発売予定",
+      "published": "2026-12-11",
+      "url": "https://www.furu1.net/news/news_newarrivals/td0318",
+      "category": "",
+      "store": "",
+      "closed": false,
+      "status": "ignored",
+      "discovered_at": "2026-12-14T19:16:41.406909+09:00"
+    },
+    "81dcd58b2bd13cc72290cf89ab1b09d016f78c975e70aa1b1f076261aa022efa": {
+      "key": "81dcd58b2bd13cc72290cf89ab1b09d016f78c975e70aa1b1f076261aa022efa",
+      "source": "furu",
+      "title": "ふるいちクリスマスセール開催中｜12月25日（金）まで",
+      "published": "2026-12-10",
+      "url": "https://www.furu1.net/news/news_campaign/sale_1210",
+      "category": "",
+      "store": "",
+      "closed": false,
+      "status": "ignored",
+      "discovered_at": "2026-12-14T19:16:41.406909+09:00"
+    },
+    "493b1962fb19a0cb49867db1aba706a657baaf06672203d1ba09c0a5a561681c": {
+      "key": "493b1962fb19a0cb49867db1aba706a657baaf06672203d1ba09c0a5a561681c",
+      "source": "furu",
+      "title": "ふるいち宅配買取 年末年始の営業について",
+      "published": "2026-12-07",
+      "url": "https://www.furu1.net/news/news_information/2026-2027-mail-in-hours",
+      "category": "",
+      "store": "",
+      "closed": false,
+      "status": "ignored",
+      "discovered_at": "2026-12-14T19:16:41.406909+09:00"
+    },
+    "13e7219c4451c71a56360f395848650b74a0b52250fb7a738ba8da138c90dc16": {
+      "key": "13e7219c4451c71a56360f395848650b74a0b52250fb7a738ba8da138c90dc16",
+      "source": "furu",
+      "title": "PS5乗り換え応援キャンペーン開催中｜2027年1月11日㊊まで",
+      "published": "2026-12-03",
+      "url": "https://www.furu1.net/news/news_campaign/ps5cp202612",
+      "category": "",
+      "store": "",
+      "closed": false,
+      "status": "ignored",
+      "discovered_at": "2026-12-14T19:16:41.406909+09:00"
+    },
+    "75769b48d2b6ec2a1a6bb396f2545d41db61af92bab2c9eff64b9cef2800db5e": {
+      "key": "75769b48d2b6ec2a1a6bb396f2545d41db61af92bab2c9eff64b9cef2800db5e",
+      "source": "furu",
+      "title": "ふるいちイオンモール福津店グランドオープンセール｜12月25日（金）まで",
+      "published": "2026-12-02",
+      "url": "https://www.furu1.net/news/news_campaign/fukutsu",
+      "category": "",
+      "store": "",
+      "closed": false,
+      "status": "ignored",
+      "discovered_at": "2026-12-14T19:16:41.406909+09:00"
+    },
+    "4b56e482f64d4d77d69d1e6c109deb3ebb3211b6a08cd477757eed706ad431bc": {
+      "key": "4b56e482f64d4d77d69d1e6c109deb3ebb3211b6a08cd477757eed706ad431bc",
+      "source": "furu",
+      "title": "星のカービィ ワールドビヨンド 予約受付中｜2027年3月4日（木）発売予定",
+      "published": "2026-12-02",
+      "url": "https://www.furu1.net/news/news_newarrivals/kirby",
+      "category": "",
+      "store": "",
+      "closed": false,
+      "status": "ignored",
+      "discovered_at": "2026-12-14T19:16:41.406909+09:00"
+    },
+    "21f7c84d9eddc2bba93047eb3df901421c25f0271566f3d2f8c2914b2f23afd2": {
+      "key": "21f7c84d9eddc2bba93047eb3df901421c25f0271566f3d2f8c2914b2f23afd2",
+      "source": "furu",
+      "title": "ふるいちイオンモール京都桂川店グランドオープンセール｜12月25日（金）まで",
+      "published": "2026-11-26",
+      "url": "https://www.furu1.net/news/news_campaign/katsura",
+      "category": "",
+      "store": "",
+      "closed": false,
+      "status": "ignored",
+      "discovered_at": "2026-12-14T19:16:41.406909+09:00"
+    },
+    "4ed1ba77ceaefdd7f9c524250a26df6d47fa055ea5a8ef78fd52cede167ca0a4": {
+      "key": "4ed1ba77ceaefdd7f9c524250a26df6d47fa055ea5a8ef78fd52cede167ca0a4",
+      "source": "furu",
+      "title": "レイトン教授と蒸気の新世界 絶賛発売中｜2026年12月10日（木）発売",
+      "published": "2026-09-10",
+      "url": "https://www.furu1.net/news/news_newarrivals/reiton",
+      "category": "",
+      "store": "",
+      "closed": false,
+      "status": "ignored",
+      "discovered_at": "2026-12-14T19:16:41.406909+09:00"
+    },
+    "39489b621f3a6511da73df78adf6969c59976cf41ded78043c0f281b22d00182": {
+      "key": "39489b621f3a6511da73df78adf6969c59976cf41ded78043c0f281b22d00182",
+      "source": "furu",
+      "title": "進撃の巨人３ 絶賛販売中｜2026年12月10日（木）発売",
+      "published": "2026-08-04",
+      "url": "https://www.furu1.net/news/news_newarrivals/shin_a3",
+      "category": "",
+      "store": "",
+      "closed": false,
+      "status": "ignored",
+      "discovered_at": "2026-12-14T19:16:41.406909+09:00"
+    },
+    "ae88d58c98dd0688c8de2bb038cb8cd20956d676fea6749ceff6703da21c852b": {
+      "key": "ae88d58c98dd0688c8de2bb038cb8cd20956d676fea6749ceff6703da21c852b",
+      "source": "furu",
+      "title": "ドラゴンクエストモンスターズ４ 枯れ木の国のビアンカ・フローラ絶賛発売中｜2026年12月3日（木）発売",
+      "published": "2026-06-10",
+      "url": "https://www.furu1.net/news/news_newarrivals/dqm4",
+      "category": "",
+      "store": "",
+      "closed": false,
+      "status": "ignored",
+      "discovered_at": "2026-12-14T19:16:41.406909+09:00"
     }
   },
   "channel_check": {
@@ -19418,7 +19862,9 @@
           }
         ]
       },
-      "buffer_post_id": "6b1c4dc92db604a5089a5f7d"
+      "buffer_post_id": "6b1c4dc92db604a5089a5f7d",
+      "publication_checks": 1,
+      "publication_read_error": true
     },
     "guide-ef206490690d3422be29e46ff3b44a49061e7125efa0452dc556cf961026e9fd": {
       "key": "guide-ef206490690d3422be29e46ff3b44a49061e7125efa0452dc556cf961026e9fd",
@@ -19453,7 +19899,9 @@
           }
         ]
       },
-      "buffer_post_id": "6b1c4dcfb64bd9c0f1e10a62"
+      "buffer_post_id": "6b1c4dcfb64bd9c0f1e10a62",
+      "publication_checks": 1,
+      "publication_read_error": true
     },
     "guide-4a1cbba2d3d188c6ba04b860e830a7ce5a73a6ae1d0eae75ff2ab2a69b19f496": {
       "key": "guide-4a1cbba2d3d188c6ba04b860e830a7ce5a73a6ae1d0eae75ff2ab2a69b19f496",
@@ -19488,7 +19936,9 @@
           }
         ]
       },
-      "buffer_post_id": "6b1c4dd5a005c256b60b5116"
+      "buffer_post_id": "6b1c4dd5a005c256b60b5116",
+      "publication_checks": 1,
+      "publication_read_error": true
     },
     "guide-ecdfbc2e2efde0155bd208c657dfe7ec1f70abc1326f8e19a000573dacdd028d": {
       "key": "guide-ecdfbc2e2efde0155bd208c657dfe7ec1f70abc1326f8e19a000573dacdd028d",
