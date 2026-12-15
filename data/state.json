@@ -2,34 +2,34 @@
   "version": 1,
   "sources": {
     "pokemon": {
-      "checked_at": "2026-12-15T06:42:32.966248+09:00",
+      "checked_at": "2026-12-16T01:50:03.633939+09:00",
       "count": 188,
       "latest_date": "2026-12-11"
     },
     "onepiece": {
-      "checked_at": "2026-12-15T06:42:32.966248+09:00",
+      "checked_at": "2026-12-16T01:50:03.633939+09:00",
       "count": 1226,
       "latest_date": "2026-03-19"
     },
     "labo": {
-      "checked_at": "2026-12-15T06:42:32.966248+09:00",
+      "checked_at": "2026-12-16T01:50:03.633939+09:00",
       "count": 15,
-      "latest_date": "2026-12-14"
+      "latest_date": "2026-12-15"
     },
     "hobby": {
-      "checked_at": "2026-12-15T06:42:32.966248+09:00",
+      "checked_at": "2026-12-16T01:50:03.633939+09:00",
       "count": 3,
-      "latest_date": "2026-11-30"
+      "latest_date": "2026-12-15"
     },
     "pcstore": {
-      "checked_at": "2026-12-15T06:42:32.966248+09:00",
-      "count": 18,
+      "checked_at": "2026-12-16T01:50:03.633939+09:00",
+      "count": 17,
       "latest_date": "2026-12-08"
     },
     "furu": {
-      "checked_at": "2026-12-15T06:42:32.966248+09:00",
-      "count": 60,
-      "latest_date": "2026-12-11"
+      "checked_at": "2026-12-16T01:50:03.633939+09:00",
+      "count": 61,
+      "latest_date": "2026-12-15"
     }
   },
   "items": {
@@ -16516,7 +16516,7 @@
       "category": "ポケモンカードゲーム",
       "store": "販売買取センターNAMBA",
       "closed": false,
-      "status": "ready",
+      "status": "expired",
       "discovered_at": "2026-12-15T06:42:32.966248+09:00"
     },
     "7a9fe758c216d809d694987a7726446fb1ca0f272e080eed1f891bd378fc62e7": {
@@ -16528,8 +16528,44 @@
       "category": "ポケモンカードゲーム",
       "store": "販売買取センターNAMBA",
       "closed": false,
-      "status": "ready",
+      "status": "expired",
       "discovered_at": "2026-12-15T06:42:32.966248+09:00"
+    },
+    "eb6ecacb070f14438f7221552b97b612d44cb3ec12d6bf320ab917ae7dbe7900": {
+      "key": "eb6ecacb070f14438f7221552b97b612d44cb3ec12d6bf320ab917ae7dbe7900",
+      "source": "labo",
+      "title": "【遊戯王OCG】今週のランキングデュエル優勝デッキまとめ！（12/7～12/13）",
+      "published": "2026-12-15",
+      "url": "https://www.c-labo.jp/shop/stakihabara/blog/630181/",
+      "category": "遊戯王OCG",
+      "store": "サテライトショップTOKYO 秋葉原店",
+      "closed": false,
+      "status": "ignored",
+      "discovered_at": "2026-12-16T01:50:03.633939+09:00"
+    },
+    "56e0011a950fd2f8d9ff63880711fc892607600661e5ec04cb74e5042cc4a3be": {
+      "key": "56e0011a950fd2f8d9ff63880711fc892607600661e5ec04cb74e5042cc4a3be",
+      "source": "hobby",
+      "title": "抽選販売「ポケモンカードゲームMEGA 拡張パック3 ...",
+      "published": "2026-12-15",
+      "url": "https://www.hbst.net/?p=412389",
+      "category": "",
+      "store": "",
+      "closed": false,
+      "status": "ready",
+      "discovered_at": "2026-12-16T01:50:03.633939+09:00"
+    },
+    "ae6b725bf119f94daffd1ac6f45640542f00af1dcd8bffb12ef90b66fd02b5d2": {
+      "key": "ae6b725bf119f94daffd1ac6f45640542f00af1dcd8bffb12ef90b66fd02b5d2",
+      "source": "furu",
+      "title": "NIJISANJI 7 Colors Card Gam 抽選受付",
+      "published": "2026-12-15",
+      "url": "https://www.furu1.net/news/news_information/niji20261226",
+      "category": "",
+      "store": "",
+      "closed": false,
+      "status": "ignored",
+      "discovered_at": "2026-12-16T01:50:03.633939+09:00"
     }
   },
   "channel_check": {
@@ -19887,7 +19923,7 @@
         ]
       },
       "buffer_post_id": "6b1c4dc92db604a5089a5f7d",
-      "publication_checks": 2,
+      "publication_checks": 3,
       "publication_read_error": true
     },
     "guide-ef206490690d3422be29e46ff3b44a49061e7125efa0452dc556cf961026e9fd": {
@@ -19924,7 +19960,7 @@
         ]
       },
       "buffer_post_id": "6b1c4dcfb64bd9c0f1e10a62",
-      "publication_checks": 2,
+      "publication_checks": 3,
       "publication_read_error": true
     },
     "guide-4a1cbba2d3d188c6ba04b860e830a7ce5a73a6ae1d0eae75ff2ab2a69b19f496": {
@@ -19961,7 +19997,7 @@
         ]
       },
       "buffer_post_id": "6b1c4dd5a005c256b60b5116",
-      "publication_checks": 2,
+      "publication_checks": 3,
       "publication_read_error": true
     },
     "guide-ecdfbc2e2efde0155bd208c657dfe7ec1f70abc1326f8e19a000573dacdd028d": {
