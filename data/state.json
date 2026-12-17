@@ -2,22 +2,22 @@
   "version": 1,
   "sources": {
     "pokemon": {
-      "checked_at": "2026-12-17T04:55:44.776678+09:00",
+      "checked_at": "2026-12-17T12:15:37.619763+09:00",
       "count": 188,
       "latest_date": "2026-12-11"
     },
     "onepiece": {
-      "checked_at": "2026-12-17T04:55:44.776678+09:00",
+      "checked_at": "2026-12-17T12:15:37.619763+09:00",
       "count": 1226,
       "latest_date": "2026-03-19"
     },
     "labo": {
-      "checked_at": "2026-12-17T04:55:44.776678+09:00",
+      "checked_at": "2026-12-17T12:15:37.619763+09:00",
       "count": 15,
       "latest_date": "2026-12-15"
     },
     "hobby": {
-      "checked_at": "2026-12-17T04:55:44.776678+09:00",
+      "checked_at": "2026-12-17T12:15:37.619763+09:00",
       "count": 3,
       "latest_date": "2026-12-15"
     },
@@ -27,7 +27,7 @@
       "latest_date": "2026-12-08"
     },
     "furu": {
-      "checked_at": "2026-12-17T04:55:44.776678+09:00",
+      "checked_at": "2026-12-17T12:15:37.619763+09:00",
       "count": 61,
       "latest_date": "2026-12-15"
     }
@@ -19923,7 +19923,7 @@
         ]
       },
       "buffer_post_id": "6b1c4dc92db604a5089a5f7d",
-      "publication_checks": 5,
+      "publication_checks": 6,
       "publication_read_error": true
     },
     "guide-ef206490690d3422be29e46ff3b44a49061e7125efa0452dc556cf961026e9fd": {
@@ -19960,7 +19960,7 @@
         ]
       },
       "buffer_post_id": "6b1c4dcfb64bd9c0f1e10a62",
-      "publication_checks": 5,
+      "publication_checks": 6,
       "publication_read_error": true
     },
     "guide-4a1cbba2d3d188c6ba04b860e830a7ce5a73a6ae1d0eae75ff2ab2a69b19f496": {
@@ -19997,7 +19997,7 @@
         ]
       },
       "buffer_post_id": "6b1c4dd5a005c256b60b5116",
-      "publication_checks": 5,
+      "publication_checks": 6,
       "publication_read_error": true
     },
     "guide-ecdfbc2e2efde0155bd208c657dfe7ec1f70abc1326f8e19a000573dacdd028d": {
@@ -20163,6 +20163,16 @@
         ]
       },
       "buffer_post_id": "6b1e505a4e5641fbccab9af7"
+    },
+    "spotlight-d136bca0c17fdffef3eb666c9d0d9403238b1e76152536a99de4ce46de509249": {
+      "key": "spotlight-d136bca0c17fdffef3eb666c9d0d9403238b1e76152536a99de4ce46de509249",
+      "source": "pokemon",
+      "title": "ピカチュウのカードイラストがフィギュアになって登場！",
+      "url": "https://www.pokemon-card.com/info/005764.html",
+      "published": "2026-11-20",
+      "category": "商品",
+      "kind": "spotlight",
+      "status": "ready"
     }
   },
   "last_checked_at": "2026-12-13T16:59:24.220566+09:00",
