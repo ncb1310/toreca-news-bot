@@ -2,22 +2,22 @@
   "version": 1,
   "sources": {
     "pokemon": {
-      "checked_at": "2026-12-17T18:59:10.044358+09:00",
+      "checked_at": "2026-12-18T01:35:29.935511+09:00",
       "count": 188,
       "latest_date": "2026-12-11"
     },
     "onepiece": {
-      "checked_at": "2026-12-17T18:59:10.044358+09:00",
+      "checked_at": "2026-12-18T01:35:29.935511+09:00",
       "count": 1226,
       "latest_date": "2026-03-19"
     },
     "labo": {
-      "checked_at": "2026-12-17T18:59:10.044358+09:00",
+      "checked_at": "2026-12-18T01:35:29.935511+09:00",
       "count": 15,
       "latest_date": "2026-12-17"
     },
     "hobby": {
-      "checked_at": "2026-12-17T18:59:10.044358+09:00",
+      "checked_at": "2026-12-18T01:35:29.935511+09:00",
       "count": 3,
       "latest_date": "2026-12-15"
     },
@@ -27,8 +27,8 @@
       "latest_date": "2026-12-08"
     },
     "furu": {
-      "checked_at": "2026-12-17T18:59:10.044358+09:00",
-      "count": 61,
+      "checked_at": "2026-12-18T01:35:29.935511+09:00",
+      "count": 62,
       "latest_date": "2026-12-15"
     }
   },
@@ -16578,6 +16578,30 @@
       "closed": false,
       "status": "ignored",
       "discovered_at": "2026-12-17T18:59:10.044358+09:00"
+    },
+    "317094ae48dfffe7e733f99615bc54be4d78d8953642111d4e71b0f50dc2f0d3": {
+      "key": "317094ae48dfffe7e733f99615bc54be4d78d8953642111d4e71b0f50dc2f0d3",
+      "source": "labo",
+      "title": "【ポケモンカードゲーム】再入荷商品の抽選販売について",
+      "published": "2026-12-17",
+      "url": "https://www.c-labo.jp/shop/toyohashi/blog/630698/",
+      "category": "ポケモンカードゲーム",
+      "store": "豊橋店",
+      "closed": false,
+      "status": "ready",
+      "discovered_at": "2026-12-18T01:35:29.935511+09:00"
+    },
+    "408748dcda6a00e5306cf0824f08f00efda36a25a4be0a111c938ce567ef59ed": {
+      "key": "408748dcda6a00e5306cf0824f08f00efda36a25a4be0a111c938ce567ef59ed",
+      "source": "furu",
+      "title": "衣料品・服飾品などクリスマスセール開催中｜12月18日～12月25日まで",
+      "published": "2026-11-03",
+      "url": "https://www.furu1.net/news/news_campaign/sellcp_c202611",
+      "category": "",
+      "store": "",
+      "closed": false,
+      "status": "ignored",
+      "discovered_at": "2026-12-18T01:35:29.935511+09:00"
     }
   },
   "channel_check": {
