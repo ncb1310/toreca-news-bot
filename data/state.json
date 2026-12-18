@@ -2,32 +2,32 @@
   "version": 1,
   "sources": {
     "pokemon": {
-      "checked_at": "2026-12-18T11:20:12.049130+09:00",
-      "count": 188,
-      "latest_date": "2026-12-11"
+      "checked_at": "2026-12-18T17:50:32.822662+09:00",
+      "count": 191,
+      "latest_date": "2026-12-18"
     },
     "onepiece": {
-      "checked_at": "2026-12-18T11:20:12.049130+09:00",
+      "checked_at": "2026-12-18T17:50:32.822662+09:00",
       "count": 1226,
       "latest_date": "2026-03-19"
     },
     "labo": {
-      "checked_at": "2026-12-18T11:20:12.049130+09:00",
+      "checked_at": "2026-12-18T17:50:32.822662+09:00",
       "count": 15,
-      "latest_date": "2026-12-17"
+      "latest_date": "2026-12-18"
     },
     "hobby": {
-      "checked_at": "2026-12-18T11:20:12.049130+09:00",
+      "checked_at": "2026-12-18T17:50:32.822662+09:00",
       "count": 3,
-      "latest_date": "2026-12-15"
+      "latest_date": "2026-12-18"
     },
     "pcstore": {
-      "checked_at": "2026-12-16T01:50:03.633939+09:00",
+      "checked_at": "2026-12-18T17:50:32.822662+09:00",
       "count": 17,
       "latest_date": "2026-12-08"
     },
     "furu": {
-      "checked_at": "2026-12-18T11:20:12.049130+09:00",
+      "checked_at": "2026-12-18T17:50:32.822662+09:00",
       "count": 62,
       "latest_date": "2026-12-15"
     }
@@ -16614,6 +16614,60 @@
       "closed": true,
       "status": "ignored",
       "discovered_at": "2026-12-18T11:20:12.049130+09:00"
+    },
+    "2eaffaf12fde7288fad5d7458664b5b7c0645a7784d9453837439a62e4bfc8e3": {
+      "key": "2eaffaf12fde7288fad5d7458664b5b7c0645a7784d9453837439a62e4bfc8e3",
+      "source": "pokemon",
+      "title": "ポケカチャンネルメンバーがオススメする2026年投稿の動画を紹介！",
+      "url": "https://www.pokemon-card.com/info/005815.html",
+      "published": "2026-12-18",
+      "category": "コラム",
+      "status": "ignored",
+      "discovered_at": "2026-12-18T17:50:32.822662+09:00"
+    },
+    "73bd9dd707de2712bae532a13d955f270e6ffdd3606045bd47c2aee38947ae86": {
+      "key": "73bd9dd707de2712bae532a13d955f270e6ffdd3606045bd47c2aee38947ae86",
+      "source": "pokemon",
+      "title": "ポケモンカードストア、新店登場！",
+      "url": "https://www.pokemon-card.com/info/004753.html",
+      "published": "2026-12-18",
+      "category": "イベント",
+      "status": "ignored",
+      "discovered_at": "2026-12-18T17:50:32.822662+09:00"
+    },
+    "0c8bbffeefb4d708a0f764ee2fc245ff95c5fcd319bd1cac50e05edc0460cb82": {
+      "key": "0c8bbffeefb4d708a0f764ee2fc245ff95c5fcd319bd1cac50e05edc0460cb82",
+      "source": "pokemon",
+      "title": "「みんなのポケモンカードユニバース」公開終了について",
+      "url": "https://www.pokemon-card.com/info/005819.html",
+      "published": "2026-12-18",
+      "category": "イベント",
+      "status": "ignored",
+      "discovered_at": "2026-12-18T17:50:32.822662+09:00"
+    },
+    "a0b29c65133ee69cc59665485c46f4cfa2ab35db8229e6176074d223c4525655": {
+      "key": "a0b29c65133ee69cc59665485c46f4cfa2ab35db8229e6176074d223c4525655",
+      "source": "labo",
+      "title": "【ポケモンカードゲーム】再販品 抽選販売について（20261218～）",
+      "published": "2026-12-18",
+      "url": "https://www.c-labo.jp/shop/shizuoka/blog/630717/",
+      "category": "ポケモンカードゲーム",
+      "store": "静岡店",
+      "closed": false,
+      "status": "ready",
+      "discovered_at": "2026-12-18T17:50:32.822662+09:00"
+    },
+    "e08aa5c8e202ac8ef1f7701d6caf360222c644cb5de50100f62d2851df91fadc": {
+      "key": "e08aa5c8e202ac8ef1f7701d6caf360222c644cb5de50100f62d2851df91fadc",
+      "source": "hobby",
+      "title": "抽選販売「ポケモンカードゲームMEGA 拡張パック ...",
+      "published": "2026-12-18",
+      "url": "https://www.hbst.net/?p=412431",
+      "category": "",
+      "store": "",
+      "closed": false,
+      "status": "ready",
+      "discovered_at": "2026-12-18T17:50:32.822662+09:00"
     }
   },
   "channel_check": {
