@@ -2,32 +2,32 @@
   "version": 1,
   "sources": {
     "pokemon": {
-      "checked_at": "2026-12-19T16:55:20.401430+09:00",
+      "checked_at": "2026-12-19T23:11:09.608354+09:00",
       "count": 191,
       "latest_date": "2026-12-18"
     },
     "onepiece": {
-      "checked_at": "2026-12-19T16:55:20.401430+09:00",
+      "checked_at": "2026-12-19T23:11:09.608354+09:00",
       "count": 1226,
       "latest_date": "2026-03-19"
     },
     "labo": {
-      "checked_at": "2026-12-19T16:55:20.401430+09:00",
+      "checked_at": "2026-12-19T23:11:09.608354+09:00",
       "count": 15,
       "latest_date": "2026-12-19"
     },
     "hobby": {
-      "checked_at": "2026-12-19T16:55:20.401430+09:00",
+      "checked_at": "2026-12-19T23:11:09.608354+09:00",
       "count": 3,
       "latest_date": "2026-12-18"
     },
     "pcstore": {
-      "checked_at": "2026-12-19T16:55:20.401430+09:00",
+      "checked_at": "2026-12-19T23:11:09.608354+09:00",
       "count": 17,
       "latest_date": "2026-12-08"
     },
     "furu": {
-      "checked_at": "2026-12-19T16:55:20.401430+09:00",
+      "checked_at": "2026-12-19T23:11:09.608354+09:00",
       "count": 62,
       "latest_date": "2026-12-15"
     }
@@ -16692,6 +16692,30 @@
       "closed": false,
       "status": "ignored",
       "discovered_at": "2026-12-19T16:55:20.401430+09:00"
+    },
+    "3bec26c1ff715293f7a8417548d85bebce87d35a0ad4d84d506b7f351ee385d2": {
+      "key": "3bec26c1ff715293f7a8417548d85bebce87d35a0ad4d84d506b7f351ee385d2",
+      "source": "labo",
+      "title": "【抽選販売】『 ポケモンカードゲーム MEGA 拡張パック「30th CELEBRATION」』抽選販売のお知らせ",
+      "published": "2026-12-19",
+      "url": "https://www.c-labo.jp/shop/namba2nd/blog/615762/",
+      "category": "ポケモンカードゲーム",
+      "store": "販売買取センターNAMBA",
+      "closed": false,
+      "status": "ready",
+      "discovered_at": "2026-12-19T23:11:09.608354+09:00"
+    },
+    "e4069b4af501a701661f305fffbcebe2b3c734c462ec5cca86d20290545f44ed": {
+      "key": "e4069b4af501a701661f305fffbcebe2b3c734c462ec5cca86d20290545f44ed",
+      "source": "labo",
+      "title": "【抽選販売】『 ポケモンカードゲーム スカーレット&バイオレットバイオレット ハイクラスパック 「テラスタルフェスex」』抽選販売のお知らせ",
+      "published": "2026-12-19",
+      "url": "https://www.c-labo.jp/shop/namba2nd/blog/628953/",
+      "category": "ポケモンカードゲーム",
+      "store": "販売買取センターNAMBA",
+      "closed": false,
+      "status": "ready",
+      "discovered_at": "2026-12-19T23:11:09.608354+09:00"
     }
   },
   "channel_check": {
