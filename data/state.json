@@ -2,32 +2,32 @@
   "version": 1,
   "sources": {
     "pokemon": {
-      "checked_at": "2026-12-19T11:11:52.606883+09:00",
+      "checked_at": "2026-12-19T16:55:20.401430+09:00",
       "count": 191,
       "latest_date": "2026-12-18"
     },
     "onepiece": {
-      "checked_at": "2026-12-19T11:11:52.606883+09:00",
+      "checked_at": "2026-12-19T16:55:20.401430+09:00",
       "count": 1226,
       "latest_date": "2026-03-19"
     },
     "labo": {
-      "checked_at": "2026-12-19T00:46:49.934737+09:00",
+      "checked_at": "2026-12-19T16:55:20.401430+09:00",
       "count": 15,
-      "latest_date": "2026-12-18"
+      "latest_date": "2026-12-19"
     },
     "hobby": {
-      "checked_at": "2026-12-19T11:11:52.606883+09:00",
+      "checked_at": "2026-12-19T16:55:20.401430+09:00",
       "count": 3,
       "latest_date": "2026-12-18"
     },
     "pcstore": {
-      "checked_at": "2026-12-19T11:11:52.606883+09:00",
+      "checked_at": "2026-12-19T16:55:20.401430+09:00",
       "count": 17,
       "latest_date": "2026-12-08"
     },
     "furu": {
-      "checked_at": "2026-12-19T11:11:52.606883+09:00",
+      "checked_at": "2026-12-19T16:55:20.401430+09:00",
       "count": 62,
       "latest_date": "2026-12-15"
     }
@@ -16668,6 +16668,30 @@
       "closed": false,
       "status": "ready",
       "discovered_at": "2026-12-18T17:50:32.822662+09:00"
+    },
+    "cad9f0504129dc0729b60ca65998b127ff14356a586b473f9dc6ad4959e526cb": {
+      "key": "cad9f0504129dc0729b60ca65998b127ff14356a586b473f9dc6ad4959e526cb",
+      "source": "labo",
+      "title": "【ポケモンカードゲーム】再入荷商品の抽選販売について",
+      "published": "2026-12-19",
+      "url": "https://www.c-labo.jp/shop/hamamatsu/blog/630757/",
+      "category": "ポケモンカードゲーム",
+      "store": "浜松店",
+      "closed": false,
+      "status": "ready",
+      "discovered_at": "2026-12-19T16:55:20.401430+09:00"
+    },
+    "4744c7ef98bc4749962576530c720d455205379dd4b0cfdc113eb6b4107d4110": {
+      "key": "4744c7ef98bc4749962576530c720d455205379dd4b0cfdc113eb6b4107d4110",
+      "source": "labo",
+      "title": "【買取情報】ポケモンカードゲーム 買取情報 カードラボ津田沼店 1219",
+      "published": "2026-12-19",
+      "url": "https://www.c-labo.jp/shop/tsudanuma/blog/581202/",
+      "category": "ポケモンカードゲーム",
+      "store": "津田沼店",
+      "closed": false,
+      "status": "ignored",
+      "discovered_at": "2026-12-19T16:55:20.401430+09:00"
     }
   },
   "channel_check": {
