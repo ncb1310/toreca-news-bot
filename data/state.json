@@ -2,32 +2,32 @@
   "version": 1,
   "sources": {
     "pokemon": {
-      "checked_at": "2026-12-20T10:56:01.671559+09:00",
+      "checked_at": "2026-12-20T17:10:55.874179+09:00",
       "count": 191,
       "latest_date": "2026-12-18"
     },
     "onepiece": {
-      "checked_at": "2026-12-20T10:56:01.671559+09:00",
+      "checked_at": "2026-12-20T17:10:55.874179+09:00",
       "count": 1226,
       "latest_date": "2026-03-19"
     },
     "labo": {
-      "checked_at": "2026-12-20T10:56:01.671559+09:00",
+      "checked_at": "2026-12-20T17:10:55.874179+09:00",
       "count": 15,
-      "latest_date": "2026-12-19"
+      "latest_date": "2026-12-20"
     },
     "hobby": {
-      "checked_at": "2026-12-20T10:56:01.671559+09:00",
+      "checked_at": "2026-12-20T17:10:55.874179+09:00",
       "count": 3,
       "latest_date": "2026-12-18"
     },
     "pcstore": {
-      "checked_at": "2026-12-20T10:56:01.671559+09:00",
+      "checked_at": "2026-12-20T17:10:55.874179+09:00",
       "count": 17,
       "latest_date": "2026-12-08"
     },
     "furu": {
-      "checked_at": "2026-12-20T10:56:01.671559+09:00",
+      "checked_at": "2026-12-20T17:10:55.874179+09:00",
       "count": 62,
       "latest_date": "2026-12-15"
     }
@@ -16716,6 +16716,18 @@
       "closed": false,
       "status": "ready",
       "discovered_at": "2026-12-19T23:11:09.608354+09:00"
+    },
+    "f84afe3708cdca509c62aa9a8fb41c591db9137a546c7c7ce0a645c15b53035f": {
+      "key": "f84afe3708cdca509c62aa9a8fb41c591db9137a546c7c7ce0a645c15b53035f",
+      "source": "labo",
+      "title": "【買取情報】ポケモンカードゲーム 買取情報 カードラボ津田沼店 1220",
+      "published": "2026-12-20",
+      "url": "https://www.c-labo.jp/shop/tsudanuma/blog/581202/",
+      "category": "ポケモンカードゲーム",
+      "store": "津田沼店",
+      "closed": false,
+      "status": "ignored",
+      "discovered_at": "2026-12-20T17:10:55.874179+09:00"
     }
   },
   "channel_check": {
