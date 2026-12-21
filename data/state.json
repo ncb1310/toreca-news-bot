@@ -2,34 +2,34 @@
   "version": 1,
   "sources": {
     "pokemon": {
-      "checked_at": "2026-12-20T23:33:10.131991+09:00",
+      "checked_at": "2026-12-21T11:05:02.212724+09:00",
       "count": 191,
       "latest_date": "2026-12-18"
     },
     "onepiece": {
-      "checked_at": "2026-12-20T23:33:10.131991+09:00",
+      "checked_at": "2026-12-21T11:05:02.212724+09:00",
       "count": 1226,
       "latest_date": "2026-03-19"
     },
     "labo": {
-      "checked_at": "2026-12-20T23:33:10.131991+09:00",
+      "checked_at": "2026-12-21T11:05:02.212724+09:00",
       "count": 15,
       "latest_date": "2026-12-20"
     },
     "hobby": {
-      "checked_at": "2026-12-20T23:33:10.131991+09:00",
+      "checked_at": "2026-12-21T11:05:02.212724+09:00",
       "count": 3,
       "latest_date": "2026-12-18"
     },
     "pcstore": {
-      "checked_at": "2026-12-20T23:33:10.131991+09:00",
+      "checked_at": "2026-12-21T11:05:02.212724+09:00",
       "count": 17,
       "latest_date": "2026-12-08"
     },
     "furu": {
-      "checked_at": "2026-12-20T23:33:10.131991+09:00",
-      "count": 61,
-      "latest_date": "2026-12-11"
+      "checked_at": "2026-12-21T11:05:02.212724+09:00",
+      "count": 62,
+      "latest_date": "2026-12-21"
     }
   },
   "items": {
@@ -16678,7 +16678,7 @@
       "category": "ポケモンカードゲーム",
       "store": "浜松店",
       "closed": false,
-      "status": "ready",
+      "status": "expired",
       "discovered_at": "2026-12-19T16:55:20.401430+09:00"
     },
     "4744c7ef98bc4749962576530c720d455205379dd4b0cfdc113eb6b4107d4110": {
@@ -16702,7 +16702,7 @@
       "category": "ポケモンカードゲーム",
       "store": "販売買取センターNAMBA",
       "closed": false,
-      "status": "ready",
+      "status": "expired",
       "discovered_at": "2026-12-19T23:11:09.608354+09:00"
     },
     "e4069b4af501a701661f305fffbcebe2b3c734c462ec5cca86d20290545f44ed": {
@@ -16714,7 +16714,7 @@
       "category": "ポケモンカードゲーム",
       "store": "販売買取センターNAMBA",
       "closed": false,
-      "status": "ready",
+      "status": "expired",
       "discovered_at": "2026-12-19T23:11:09.608354+09:00"
     },
     "f84afe3708cdca509c62aa9a8fb41c591db9137a546c7c7ce0a645c15b53035f": {
@@ -16752,6 +16752,18 @@
       "closed": false,
       "status": "ready",
       "discovered_at": "2026-12-20T23:33:10.131991+09:00"
+    },
+    "ee49c17f72d0e61b9a26deb82539fb3811041da39d95c24a63c8fb68a6d6717d": {
+      "key": "ee49c17f72d0e61b9a26deb82539fb3811041da39d95c24a63c8fb68a6d6717d",
+      "source": "furu",
+      "title": "PlayStation 年末年始セール 2026｜2027年01月03日（日）まで",
+      "published": "2026-12-21",
+      "url": "https://www.furu1.net/news/news_campaign/ps-sale202612",
+      "category": "",
+      "store": "",
+      "closed": false,
+      "status": "ignored",
+      "discovered_at": "2026-12-21T11:05:02.212724+09:00"
     }
   },
   "channel_check": {
