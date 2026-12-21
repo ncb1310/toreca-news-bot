@@ -2,33 +2,33 @@
   "version": 1,
   "sources": {
     "pokemon": {
-      "checked_at": "2026-12-21T11:05:02.212724+09:00",
+      "checked_at": "2026-12-21T17:54:46.285956+09:00",
       "count": 191,
       "latest_date": "2026-12-18"
     },
     "onepiece": {
-      "checked_at": "2026-12-21T11:05:02.212724+09:00",
+      "checked_at": "2026-12-21T17:54:46.285956+09:00",
       "count": 1226,
       "latest_date": "2026-03-19"
     },
     "labo": {
-      "checked_at": "2026-12-21T11:05:02.212724+09:00",
+      "checked_at": "2026-12-21T17:54:46.285956+09:00",
       "count": 15,
-      "latest_date": "2026-12-20"
+      "latest_date": "2026-12-21"
     },
     "hobby": {
-      "checked_at": "2026-12-21T11:05:02.212724+09:00",
+      "checked_at": "2026-12-21T17:54:46.285956+09:00",
       "count": 3,
       "latest_date": "2026-12-18"
     },
     "pcstore": {
-      "checked_at": "2026-12-21T11:05:02.212724+09:00",
+      "checked_at": "2026-12-21T17:54:46.285956+09:00",
       "count": 17,
       "latest_date": "2026-12-08"
     },
     "furu": {
-      "checked_at": "2026-12-21T11:05:02.212724+09:00",
-      "count": 62,
+      "checked_at": "2026-12-21T17:54:46.285956+09:00",
+      "count": 63,
       "latest_date": "2026-12-21"
     }
   },
@@ -16764,6 +16764,42 @@
       "closed": false,
       "status": "ignored",
       "discovered_at": "2026-12-21T11:05:02.212724+09:00"
+    },
+    "d1353c3ed8166854d6cbb64964238e80840c20abc134bb94cbbc1714a0156c33": {
+      "key": "d1353c3ed8166854d6cbb64964238e80840c20abc134bb94cbbc1714a0156c33",
+      "source": "labo",
+      "title": "【遊戯王OCG】今週のランキングデュエル優勝デッキまとめ！（12/14～12/20）",
+      "published": "2026-12-21",
+      "url": "https://www.c-labo.jp/shop/stakihabara/blog/632318/",
+      "category": "遊戯王OCG",
+      "store": "サテライトショップTOKYO 秋葉原店",
+      "closed": false,
+      "status": "ignored",
+      "discovered_at": "2026-12-21T17:54:46.285956+09:00"
+    },
+    "6b043ebcda3f3235f5d53a7dbbc66e16d3408d6d244dc3d392dafc430725c2d9": {
+      "key": "6b043ebcda3f3235f5d53a7dbbc66e16d3408d6d244dc3d392dafc430725c2d9",
+      "source": "hobby",
+      "title": "※応募は終了しました抽選販売「ポケモンカードゲームM ...",
+      "published": "2026-12-18",
+      "url": "https://www.hbst.net/?p=412431",
+      "category": "",
+      "store": "",
+      "closed": true,
+      "status": "ignored",
+      "discovered_at": "2026-12-21T17:54:46.285956+09:00"
+    },
+    "b8a3f0fa524df14b551723724702fae8e660693313fb142d41cc10ed7522508c": {
+      "key": "b8a3f0fa524df14b551723724702fae8e660693313fb142d41cc10ed7522508c",
+      "source": "furu",
+      "title": "どうぶつの森アクセサリー 冬休みセール｜2027年01月11日（月）まで",
+      "published": "2026-12-19",
+      "url": "https://www.furu1.net/news/news_campaign/campaign_20261219",
+      "category": "",
+      "store": "",
+      "closed": false,
+      "status": "ignored",
+      "discovered_at": "2026-12-21T17:54:46.285956+09:00"
     }
   },
   "channel_check": {
