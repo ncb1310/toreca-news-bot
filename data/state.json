@@ -2,32 +2,32 @@
   "version": 1,
   "sources": {
     "pokemon": {
-      "checked_at": "2026-12-22T20:37:50.074249+09:00",
+      "checked_at": "2026-12-23T03:18:01.121248+09:00",
       "count": 191,
       "latest_date": "2026-12-18"
     },
     "onepiece": {
-      "checked_at": "2026-12-22T20:37:50.074249+09:00",
+      "checked_at": "2026-12-23T03:18:01.121248+09:00",
       "count": 1226,
       "latest_date": "2026-03-19"
     },
     "labo": {
-      "checked_at": "2026-12-22T20:37:50.074249+09:00",
+      "checked_at": "2026-12-23T03:18:01.121248+09:00",
       "count": 15,
       "latest_date": "2026-12-22"
     },
     "hobby": {
-      "checked_at": "2026-12-22T20:37:50.074249+09:00",
+      "checked_at": "2026-12-23T03:18:01.121248+09:00",
       "count": 3,
       "latest_date": "2026-12-18"
     },
     "pcstore": {
-      "checked_at": "2026-12-22T20:37:50.074249+09:00",
+      "checked_at": "2026-12-23T03:18:01.121248+09:00",
       "count": 16,
       "latest_date": "2026-12-22"
     },
     "furu": {
-      "checked_at": "2026-12-22T20:37:50.074249+09:00",
+      "checked_at": "2026-12-23T03:18:01.121248+09:00",
       "count": 64,
       "latest_date": "2026-12-22"
     }
@@ -16810,7 +16810,7 @@
       "category": "ポケモンカードゲーム",
       "store": "岡山西口店",
       "closed": false,
-      "status": "ready",
+      "status": "expired",
       "discovered_at": "2026-12-22T03:57:57.420611+09:00"
     },
     "9ad4ce38b2862bf226a2f245ff2180e6cc49817a19b1872144260bf5762b6423": {
@@ -16822,7 +16822,7 @@
       "category": "ポケモンカードゲーム",
       "store": "名古屋大須店",
       "closed": false,
-      "status": "ready",
+      "status": "expired",
       "discovered_at": "2026-12-22T03:57:57.420611+09:00"
     },
     "a3b99cabd7b4492f88ea204e20afaa83fe3c55e80b3d6a4f167b8673715c981d": {
@@ -16834,7 +16834,7 @@
       "category": "ポケモンカードゲーム",
       "store": "大分店",
       "closed": false,
-      "status": "ready",
+      "status": "expired",
       "discovered_at": "2026-12-22T03:57:57.420611+09:00"
     },
     "c073028356672e2fbc61f8d45efd3fa4b383cecd860ae026c9332b7701110ebf": {
@@ -16846,7 +16846,7 @@
       "category": "ポケモンカードゲーム",
       "store": "小倉店",
       "closed": false,
-      "status": "ready",
+      "status": "expired",
       "discovered_at": "2026-12-22T03:57:57.420611+09:00"
     },
     "533d45b2ca0928521fbb1c043c44a3ff56e4936d4fe3d28d6155e1381c3faf36": {
@@ -16858,7 +16858,7 @@
       "category": "ポケモンカードゲーム",
       "store": "鹿児島店",
       "closed": false,
-      "status": "ready",
+      "status": "expired",
       "discovered_at": "2026-12-22T03:57:57.420611+09:00"
     },
     "08a5aad0390cac777cf54fa5409aabedb0d09bb46cdab2f9361170f7426c5f09": {
@@ -16870,7 +16870,7 @@
       "category": "ポケモンカードゲーム",
       "store": "広島店",
       "closed": false,
-      "status": "ready",
+      "status": "expired",
       "discovered_at": "2026-12-22T03:57:57.420611+09:00"
     },
     "ef68caeac1775cb818f5e3cd34a41cbccf16b6201b77f44f2f7679d718810f9d": {
@@ -16882,7 +16882,7 @@
       "category": "遊戯王OCG 遊戯王ラッシュデュエル ポケモンカードゲーム ヴァイスシュヴァルツ ヴァイスシュヴァルツロゼ hololive OFFICIAL CARD GAME 五等分の花嫁カードゲーム ヴァンガード シャドウバース エボルヴ プロ野球カードゲーム DREAM ORDER ONE PIECEカードゲーム ユニオンアリーナ バトルスピリッツ デジモンカードゲーム ドラゴンボールスーパーカードゲーム フュージョンワールド デュエル・マスターズ 名探偵コナンカードゲーム Lycee OVERTURE ウルトラマンカードゲーム ディズニー・ロルカナ ラブライブ！シリーズ オフィシャルカードゲーム ゴジラカードゲーム ガンダムカードゲーム ハイキュー!!バボカ!!BREAK Xross Stars ニベルアリーナ ハリー・ポッター カードゲーム パルワールド オフィシャルカードゲーム ビルディバイド -ブライト- OSICA ファイナルファンタジーTCG ウィクロス NIJISANJI 7 Colors card game ホロビートカードゲーム",
       "store": "池袋店",
       "closed": false,
-      "status": "ready",
+      "status": "expired",
       "discovered_at": "2026-12-22T03:57:57.420611+09:00"
     },
     "7095aca4a1cff3ba46c5f422c98fd48e6a7195cf2f80ddfd08e5c7280f484fc0": {
@@ -16894,7 +16894,7 @@
       "category": "ポケモンカードゲーム",
       "store": "熊本店",
       "closed": false,
-      "status": "ready",
+      "status": "expired",
       "discovered_at": "2026-12-22T03:57:57.420611+09:00"
     },
     "b8e2442b1673695d30965fbfe86c6dd5ce7f07da94f2414500fe9484b6809201": {
@@ -16980,6 +16980,30 @@
       "closed": false,
       "status": "ignored",
       "discovered_at": "2026-12-22T20:37:50.074249+09:00"
+    },
+    "7b62a366fcd7b0f280dbccc29e7438fee1a638f1fcd447262700f9e47b3fca20": {
+      "key": "7b62a366fcd7b0f280dbccc29e7438fee1a638f1fcd447262700f9e47b3fca20",
+      "source": "labo",
+      "title": "『ポケモンカードゲーム 30thセレブレーション』再販抽選販売のお知らせ",
+      "published": "2026-12-22",
+      "url": "https://www.c-labo.jp/shop/hakatamarui/blog/634520/",
+      "category": "ポケモンカードゲーム",
+      "store": "博多マルイ店",
+      "closed": false,
+      "status": "ready",
+      "discovered_at": "2026-12-23T03:18:01.121248+09:00"
+    },
+    "3281645bdf1294f4e48888c862272f43b7b87a6381323c39314946a0ae9f51f3": {
+      "key": "3281645bdf1294f4e48888c862272f43b7b87a6381323c39314946a0ae9f51f3",
+      "source": "labo",
+      "title": "『ポケモンカードゲーム 30thセレブレーション』再販抽選販売のお知らせ",
+      "published": "2026-12-22",
+      "url": "https://www.c-labo.jp/shop/fukuokatenjin/blog/634517/",
+      "category": "ポケモンカードゲーム",
+      "store": "福岡天神店",
+      "closed": false,
+      "status": "ready",
+      "discovered_at": "2026-12-23T03:18:01.121248+09:00"
     }
   },
   "channel_check": {
