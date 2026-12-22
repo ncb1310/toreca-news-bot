@@ -2,33 +2,33 @@
   "version": 1,
   "sources": {
     "pokemon": {
-      "checked_at": "2026-12-22T03:57:57.420611+09:00",
+      "checked_at": "2026-12-22T12:56:20.188805+09:00",
       "count": 191,
       "latest_date": "2026-12-18"
     },
     "onepiece": {
-      "checked_at": "2026-12-22T03:57:57.420611+09:00",
+      "checked_at": "2026-12-22T12:56:20.188805+09:00",
       "count": 1226,
       "latest_date": "2026-03-19"
     },
     "labo": {
-      "checked_at": "2026-12-22T03:57:57.420611+09:00",
+      "checked_at": "2026-12-22T12:56:20.188805+09:00",
       "count": 15,
       "latest_date": "2026-12-21"
     },
     "hobby": {
-      "checked_at": "2026-12-22T03:57:57.420611+09:00",
+      "checked_at": "2026-12-22T12:56:20.188805+09:00",
       "count": 3,
       "latest_date": "2026-12-18"
     },
     "pcstore": {
-      "checked_at": "2026-12-22T03:57:57.420611+09:00",
-      "count": 17,
-      "latest_date": "2026-12-08"
+      "checked_at": "2026-12-22T12:56:20.188805+09:00",
+      "count": 16,
+      "latest_date": "2026-12-22"
     },
     "furu": {
-      "checked_at": "2026-12-22T03:57:57.420611+09:00",
-      "count": 63,
+      "checked_at": "2026-12-22T12:56:20.188805+09:00",
+      "count": 64,
       "latest_date": "2026-12-21"
     }
   },
@@ -16896,6 +16896,30 @@
       "closed": false,
       "status": "ready",
       "discovered_at": "2026-12-22T03:57:57.420611+09:00"
+    },
+    "b8e2442b1673695d30965fbfe86c6dd5ce7f07da94f2414500fe9484b6809201": {
+      "key": "b8e2442b1673695d30965fbfe86c6dd5ce7f07da94f2414500fe9484b6809201",
+      "source": "pcstore",
+      "title": "年末年始の営業スケジュールのご案内",
+      "published": "2026-12-22",
+      "url": "https://www.pokemoncenter-online.com/news/?id=20261222",
+      "category": "",
+      "store": "",
+      "closed": false,
+      "status": "ignored",
+      "discovered_at": "2026-12-22T12:56:20.188805+09:00"
+    },
+    "60d31fe870e60ea031ad9a2cd4583dc9321b480b987299b6d111ac5b43f492fe": {
+      "key": "60d31fe870e60ea031ad9a2cd4583dc9321b480b987299b6d111ac5b43f492fe",
+      "source": "furu",
+      "title": "年末年始・店舗営業時間・変更のご案内",
+      "published": "2025-12-24",
+      "url": "https://www.furu1.net/news/news_information/shopinfo-time2025",
+      "category": "",
+      "store": "",
+      "closed": false,
+      "status": "ignored",
+      "discovered_at": "2026-12-22T12:56:20.188805+09:00"
     }
   },
   "channel_check": {
