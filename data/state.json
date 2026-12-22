@@ -2,34 +2,34 @@
   "version": 1,
   "sources": {
     "pokemon": {
-      "checked_at": "2026-12-22T12:56:20.188805+09:00",
+      "checked_at": "2026-12-22T20:37:50.074249+09:00",
       "count": 191,
       "latest_date": "2026-12-18"
     },
     "onepiece": {
-      "checked_at": "2026-12-22T12:56:20.188805+09:00",
+      "checked_at": "2026-12-22T20:37:50.074249+09:00",
       "count": 1226,
       "latest_date": "2026-03-19"
     },
     "labo": {
-      "checked_at": "2026-12-22T12:56:20.188805+09:00",
+      "checked_at": "2026-12-22T20:37:50.074249+09:00",
       "count": 15,
-      "latest_date": "2026-12-21"
+      "latest_date": "2026-12-22"
     },
     "hobby": {
-      "checked_at": "2026-12-22T12:56:20.188805+09:00",
+      "checked_at": "2026-12-22T20:37:50.074249+09:00",
       "count": 3,
       "latest_date": "2026-12-18"
     },
     "pcstore": {
-      "checked_at": "2026-12-22T12:56:20.188805+09:00",
+      "checked_at": "2026-12-22T20:37:50.074249+09:00",
       "count": 16,
       "latest_date": "2026-12-22"
     },
     "furu": {
-      "checked_at": "2026-12-22T12:56:20.188805+09:00",
+      "checked_at": "2026-12-22T20:37:50.074249+09:00",
       "count": 64,
-      "latest_date": "2026-12-21"
+      "latest_date": "2026-12-22"
     }
   },
   "items": {
@@ -16920,6 +16920,66 @@
       "closed": false,
       "status": "ignored",
       "discovered_at": "2026-12-22T12:56:20.188805+09:00"
+    },
+    "9c730ed29485f34f26a46409d036eed5ca92a64220b701d91effde8444ae79b1": {
+      "key": "9c730ed29485f34f26a46409d036eed5ca92a64220b701d91effde8444ae79b1",
+      "source": "labo",
+      "title": "『ポケモンカードゲーム MEGA 拡張パック 30th CELEBRATION』抽選販売のお知らせ",
+      "published": "2026-12-22",
+      "url": "https://www.c-labo.jp/shop/otaro/blog/634512/",
+      "category": "ポケモンカードゲーム",
+      "store": "オタロード本店",
+      "closed": false,
+      "status": "ready",
+      "discovered_at": "2026-12-22T20:37:50.074249+09:00"
+    },
+    "500df70fd9a58fd01f1096a9712d96ee4fed874d62cfadd54f7d6f84fb7ee4e9": {
+      "key": "500df70fd9a58fd01f1096a9712d96ee4fed874d62cfadd54f7d6f84fb7ee4e9",
+      "source": "labo",
+      "title": "【抽選販売】『 ポケモンカードゲーム MEGA「30th CELEBRATION カードセット (9種セット)」』抽選販売のお知らせ",
+      "published": "2026-12-22",
+      "url": "https://www.c-labo.jp/shop/namba2nd/blog/633737/",
+      "category": "ポケモンカードゲーム",
+      "store": "販売買取センターNAMBA",
+      "closed": false,
+      "status": "ready",
+      "discovered_at": "2026-12-22T20:37:50.074249+09:00"
+    },
+    "c936779872d16fbf53cbd6121c4bddb163c3391acffb70141f80aabc5386f2e8": {
+      "key": "c936779872d16fbf53cbd6121c4bddb163c3391acffb70141f80aabc5386f2e8",
+      "source": "labo",
+      "title": "『ポケモンカードゲーム 30thセレブレーション』再販抽選販売のお知らせ",
+      "published": "2026-12-22",
+      "url": "https://www.c-labo.jp/shop/namba/blog/633672/",
+      "category": "ポケモンカードゲーム",
+      "store": "なんば店",
+      "closed": false,
+      "status": "ready",
+      "discovered_at": "2026-12-22T20:37:50.074249+09:00"
+    },
+    "67103915f436a313dd8f231ff8f39df243bbfceffc139508837c6c089f5dc693": {
+      "key": "67103915f436a313dd8f231ff8f39df243bbfceffc139508837c6c089f5dc693",
+      "source": "labo",
+      "title": "【買取情報】ポケモンカードゲーム 買取情報 カードラボ津田沼店 1222",
+      "published": "2026-12-22",
+      "url": "https://www.c-labo.jp/shop/tsudanuma/blog/581202/",
+      "category": "ポケモンカードゲーム",
+      "store": "津田沼店",
+      "closed": false,
+      "status": "ignored",
+      "discovered_at": "2026-12-22T20:37:50.074249+09:00"
+    },
+    "b9735d2c7d22aa222002c8851f08bda554cbd94bdd140f0bcc61dad87f68b244": {
+      "key": "b9735d2c7d22aa222002c8851f08bda554cbd94bdd140f0bcc61dad87f68b244",
+      "source": "furu",
+      "title": "年末年始・店舗営業時間・変更のご案内",
+      "published": "2026-12-22",
+      "url": "https://www.furu1.net/news/news_information/shopinfo-time2025",
+      "category": "",
+      "store": "",
+      "closed": false,
+      "status": "ignored",
+      "discovered_at": "2026-12-22T20:37:50.074249+09:00"
     }
   },
   "channel_check": {
