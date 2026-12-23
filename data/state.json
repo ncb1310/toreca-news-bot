@@ -2,32 +2,32 @@
   "version": 1,
   "sources": {
     "pokemon": {
-      "checked_at": "2026-12-23T03:18:01.121248+09:00",
+      "checked_at": "2026-12-23T12:20:14.729891+09:00",
       "count": 191,
       "latest_date": "2026-12-18"
     },
     "onepiece": {
-      "checked_at": "2026-12-23T03:18:01.121248+09:00",
+      "checked_at": "2026-12-23T12:20:14.729891+09:00",
       "count": 1226,
       "latest_date": "2026-03-19"
     },
     "labo": {
-      "checked_at": "2026-12-23T03:18:01.121248+09:00",
+      "checked_at": "2026-12-23T12:20:14.729891+09:00",
       "count": 15,
-      "latest_date": "2026-12-22"
+      "latest_date": "2026-12-23"
     },
     "hobby": {
-      "checked_at": "2026-12-23T03:18:01.121248+09:00",
+      "checked_at": "2026-12-23T12:20:14.729891+09:00",
       "count": 3,
       "latest_date": "2026-12-18"
     },
     "pcstore": {
-      "checked_at": "2026-12-23T03:18:01.121248+09:00",
+      "checked_at": "2026-12-23T12:20:14.729891+09:00",
       "count": 16,
       "latest_date": "2026-12-22"
     },
     "furu": {
-      "checked_at": "2026-12-23T03:18:01.121248+09:00",
+      "checked_at": "2026-12-23T12:20:14.729891+09:00",
       "count": 64,
       "latest_date": "2026-12-22"
     }
@@ -17004,6 +17004,18 @@
       "closed": false,
       "status": "ready",
       "discovered_at": "2026-12-23T03:18:01.121248+09:00"
+    },
+    "8387e75117f5d273e76f8b1602cbfd3aaad75ce85ab4eec4fc0a64da385d5cc1": {
+      "key": "8387e75117f5d273e76f8b1602cbfd3aaad75ce85ab4eec4fc0a64da385d5cc1",
+      "source": "labo",
+      "title": "【ポケモンカードゲーム】『30thセレブレーション』抽選販売のお知らせ(抽選応募期間:12/23～12/24)",
+      "published": "2026-12-23",
+      "url": "https://www.c-labo.jp/shop/himeji/blog/634525/",
+      "category": "ポケモンカードゲーム",
+      "store": "姫路店",
+      "closed": false,
+      "status": "ready",
+      "discovered_at": "2026-12-23T12:20:14.729891+09:00"
     }
   },
   "channel_check": {
