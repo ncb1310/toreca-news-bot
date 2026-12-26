@@ -2,22 +2,22 @@
   "version": 1,
   "sources": {
     "pokemon": {
-      "checked_at": "2026-12-26T02:24:25.233325+09:00",
+      "checked_at": "2026-12-26T12:00:25.674248+09:00",
       "count": 193,
       "latest_date": "2026-12-25"
     },
     "onepiece": {
-      "checked_at": "2026-12-26T02:24:25.233325+09:00",
+      "checked_at": "2026-12-26T12:00:25.674248+09:00",
       "count": 1226,
       "latest_date": "2026-03-19"
     },
     "labo": {
-      "checked_at": "2026-12-26T02:24:25.233325+09:00",
+      "checked_at": "2026-12-26T12:00:25.674248+09:00",
       "count": 15,
-      "latest_date": "2026-12-25"
+      "latest_date": "2026-12-26"
     },
     "hobby": {
-      "checked_at": "2026-12-26T02:24:25.233325+09:00",
+      "checked_at": "2026-12-26T12:00:25.674248+09:00",
       "count": 3,
       "latest_date": "2026-12-18"
     },
@@ -27,7 +27,7 @@
       "latest_date": "2026-12-22"
     },
     "furu": {
-      "checked_at": "2026-12-26T02:24:25.233325+09:00",
+      "checked_at": "2026-12-26T12:00:25.674248+09:00",
       "count": 62,
       "latest_date": "2026-12-22"
     }
@@ -17132,6 +17132,18 @@
       "closed": false,
       "status": "ready",
       "discovered_at": "2026-12-25T19:33:08.578704+09:00"
+    },
+    "c1bd36e3db4f2e8313e4a017178895dde150db0ba5ca20ce53c3d6ea03a9656d": {
+      "key": "c1bd36e3db4f2e8313e4a017178895dde150db0ba5ca20ce53c3d6ea03a9656d",
+      "source": "labo",
+      "title": "ポケモンカードゲームMEGA『拡張パック 30th CELEBRATION』抽選販売のお知らせ カードラボ甲府店 ポケモンカードゲーム",
+      "published": "2026-12-26",
+      "url": "https://www.c-labo.jp/shop/koufu/blog/634706/",
+      "category": "ポケモンカードゲーム",
+      "store": "甲府店",
+      "closed": false,
+      "status": "ready",
+      "discovered_at": "2026-12-26T12:00:25.674248+09:00"
     }
   },
   "channel_check": {
