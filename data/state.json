@@ -2,22 +2,22 @@
   "version": 1,
   "sources": {
     "pokemon": {
-      "checked_at": "2026-12-28T11:52:22.480533+09:00",
+      "checked_at": "2026-12-28T20:30:17.527629+09:00",
       "count": 193,
       "latest_date": "2026-12-25"
     },
     "onepiece": {
-      "checked_at": "2026-12-28T11:52:22.480533+09:00",
+      "checked_at": "2026-12-28T20:30:17.527629+09:00",
       "count": 1226,
       "latest_date": "2026-03-19"
     },
     "labo": {
-      "checked_at": "2026-12-28T11:52:22.480533+09:00",
+      "checked_at": "2026-12-28T20:30:17.527629+09:00",
       "count": 15,
-      "latest_date": "2026-12-27"
+      "latest_date": "2026-12-28"
     },
     "hobby": {
-      "checked_at": "2026-12-28T11:52:22.480533+09:00",
+      "checked_at": "2026-12-28T20:30:17.527629+09:00",
       "count": 3,
       "latest_date": "2026-12-18"
     },
@@ -27,7 +27,7 @@
       "latest_date": "2026-12-22"
     },
     "furu": {
-      "checked_at": "2026-12-28T11:52:22.480533+09:00",
+      "checked_at": "2026-12-28T20:30:17.527629+09:00",
       "count": 59,
       "latest_date": "2026-12-22"
     }
@@ -17168,6 +17168,18 @@
       "closed": false,
       "status": "ignored",
       "discovered_at": "2026-12-28T11:52:22.480533+09:00"
+    },
+    "9c00c5b73b992f2bf6209437b9bbbd974919b34492d5ffe71e67daaa0eb2c047": {
+      "key": "9c00c5b73b992f2bf6209437b9bbbd974919b34492d5ffe71e67daaa0eb2c047",
+      "source": "labo",
+      "title": "【遊戯王OCG】今週のランキングデュエル優勝デッキまとめ！（12/21～12/27）",
+      "published": "2026-12-28",
+      "url": "https://www.c-labo.jp/shop/stakihabara/blog/634843/",
+      "category": "遊戯王OCG",
+      "store": "サテライトショップTOKYO 秋葉原店",
+      "closed": false,
+      "status": "ignored",
+      "discovered_at": "2026-12-28T20:30:17.527629+09:00"
     }
   },
   "channel_check": {
