@@ -2,22 +2,22 @@
   "version": 1,
   "sources": {
     "pokemon": {
-      "checked_at": "2026-12-28T01:38:55.832194+09:00",
+      "checked_at": "2026-12-28T11:52:22.480533+09:00",
       "count": 193,
       "latest_date": "2026-12-25"
     },
     "onepiece": {
-      "checked_at": "2026-12-28T01:38:55.832194+09:00",
+      "checked_at": "2026-12-28T11:52:22.480533+09:00",
       "count": 1226,
       "latest_date": "2026-03-19"
     },
     "labo": {
-      "checked_at": "2026-12-28T01:38:55.832194+09:00",
+      "checked_at": "2026-12-28T11:52:22.480533+09:00",
       "count": 15,
       "latest_date": "2026-12-27"
     },
     "hobby": {
-      "checked_at": "2026-12-28T01:38:55.832194+09:00",
+      "checked_at": "2026-12-28T11:52:22.480533+09:00",
       "count": 3,
       "latest_date": "2026-12-18"
     },
@@ -27,7 +27,7 @@
       "latest_date": "2026-12-22"
     },
     "furu": {
-      "checked_at": "2026-12-28T01:38:55.832194+09:00",
+      "checked_at": "2026-12-28T11:52:22.480533+09:00",
       "count": 59,
       "latest_date": "2026-12-22"
     }
@@ -17156,6 +17156,18 @@
       "closed": false,
       "status": "ignored",
       "discovered_at": "2026-12-27T18:28:07.165573+09:00"
+    },
+    "138f58a9a8598e3cc26d07a5ad3412d71c702da3a8cb8b4a5cbf57233131e173": {
+      "key": "138f58a9a8598e3cc26d07a5ad3412d71c702da3a8cb8b4a5cbf57233131e173",
+      "source": "furu",
+      "title": "カリアのアトリエ ～夜の王国と追憶の道標～予約受付中｜2027年2月25日（木）発売予定",
+      "published": "2026-09-08",
+      "url": "https://www.furu1.net/news/news_newarrivals/karia",
+      "category": "",
+      "store": "",
+      "closed": false,
+      "status": "ignored",
+      "discovered_at": "2026-12-28T11:52:22.480533+09:00"
     }
   },
   "channel_check": {
@@ -20763,6 +20775,22 @@
       "category": "商品",
       "kind": "spotlight",
       "status": "ready"
+    },
+    "guide-9da709d11eb2e6f7767d14a09c273a4fa741a1e642392af3b38728eb2ef5cd7b": {
+      "key": "guide-9da709d11eb2e6f7767d14a09c273a4fa741a1e642392af3b38728eb2ef5cd7b",
+      "guide_id": "lottery-dates",
+      "kind": "guide",
+      "status": "ready",
+      "source": "guide",
+      "title": "抽選の締切、3つを分けよう",
+      "bullets": [
+        "応募締切",
+        "当選発表日",
+        "当選後の購入期限"
+      ],
+      "body": "応募できても、購入期限を過ぎると買えない場合がある。告知を見たら3つの日付を別々にメモしておこう。",
+      "url": "https://www.pokemoncenter-online.com/?main_page=lottery",
+      "published": "2026-12-28"
     }
   },
   "last_checked_at": "2026-12-13T16:59:24.220566+09:00",
