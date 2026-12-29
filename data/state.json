@@ -2,22 +2,22 @@
   "version": 1,
   "sources": {
     "pokemon": {
-      "checked_at": "2026-12-29T06:42:18.826945+09:00",
+      "checked_at": "2026-12-29T13:45:04.764710+09:00",
       "count": 193,
       "latest_date": "2026-12-25"
     },
     "onepiece": {
-      "checked_at": "2026-12-29T06:42:18.826945+09:00",
+      "checked_at": "2026-12-29T13:45:04.764710+09:00",
       "count": 1226,
       "latest_date": "2026-03-19"
     },
     "labo": {
-      "checked_at": "2026-12-29T06:42:18.826945+09:00",
+      "checked_at": "2026-12-29T13:45:04.764710+09:00",
       "count": 15,
       "latest_date": "2026-12-28"
     },
     "hobby": {
-      "checked_at": "2026-12-29T06:42:18.826945+09:00",
+      "checked_at": "2026-12-29T13:45:04.764710+09:00",
       "count": 3,
       "latest_date": "2026-12-18"
     },
@@ -27,7 +27,7 @@
       "latest_date": "2026-12-22"
     },
     "furu": {
-      "checked_at": "2026-12-29T06:42:18.826945+09:00",
+      "checked_at": "2026-12-29T13:45:04.764710+09:00",
       "count": 59,
       "latest_date": "2026-12-22"
     }
@@ -17180,6 +17180,18 @@
       "closed": false,
       "status": "ignored",
       "discovered_at": "2026-12-28T20:30:17.527629+09:00"
+    },
+    "294642bce943413a625d362fe404015be11d000bf3efcf5b109b57cde3f08233": {
+      "key": "294642bce943413a625d362fe404015be11d000bf3efcf5b109b57cde3f08233",
+      "source": "furu",
+      "title": "年末年始・店舗営業時間・変更のご案内",
+      "published": "2026-12-22",
+      "url": "https://www.furu1.net/news/news_information/shopinfo-time2027",
+      "category": "",
+      "store": "",
+      "closed": false,
+      "status": "ignored",
+      "discovered_at": "2026-12-29T13:45:04.764710+09:00"
     }
   },
   "channel_check": {
@@ -20803,6 +20815,22 @@
       "body": "応募できても、購入期限を過ぎると買えない場合がある。告知を見たら3つの日付を別々にメモしておこう。",
       "url": "https://www.pokemoncenter-online.com/?main_page=lottery",
       "published": "2026-12-28"
+    },
+    "guide-eb92b850a989f1770b1ce85acf9cbb70671612dede22993cae05a4388addd901": {
+      "key": "guide-eb92b850a989f1770b1ce85acf9cbb70671612dede22993cae05a4388addd901",
+      "guide_id": "lottery-dates",
+      "kind": "guide",
+      "status": "ready",
+      "source": "guide",
+      "title": "抽選の締切、3つを分けよう",
+      "bullets": [
+        "応募締切",
+        "当選発表日",
+        "当選後の購入期限"
+      ],
+      "body": "応募できても、購入期限を過ぎると買えない場合がある。告知を見たら3つの日付を別々にメモしておこう。",
+      "url": "https://www.pokemoncenter-online.com/?main_page=lottery",
+      "published": "2026-12-29"
     }
   },
   "last_checked_at": "2026-12-13T16:59:24.220566+09:00",
