@@ -2,22 +2,22 @@
   "version": 1,
   "sources": {
     "pokemon": {
-      "checked_at": "2026-12-29T13:45:04.764710+09:00",
+      "checked_at": "2026-12-29T22:07:19.872320+09:00",
       "count": 193,
       "latest_date": "2026-12-25"
     },
     "onepiece": {
-      "checked_at": "2026-12-29T13:45:04.764710+09:00",
+      "checked_at": "2026-12-29T22:07:19.872320+09:00",
       "count": 1226,
       "latest_date": "2026-03-19"
     },
     "labo": {
-      "checked_at": "2026-12-29T13:45:04.764710+09:00",
+      "checked_at": "2026-12-29T22:07:19.872320+09:00",
       "count": 15,
-      "latest_date": "2026-12-28"
+      "latest_date": "2026-12-29"
     },
     "hobby": {
-      "checked_at": "2026-12-29T13:45:04.764710+09:00",
+      "checked_at": "2026-12-29T22:07:19.872320+09:00",
       "count": 3,
       "latest_date": "2026-12-18"
     },
@@ -27,7 +27,7 @@
       "latest_date": "2026-12-22"
     },
     "furu": {
-      "checked_at": "2026-12-29T13:45:04.764710+09:00",
+      "checked_at": "2026-12-29T22:07:19.872320+09:00",
       "count": 59,
       "latest_date": "2026-12-22"
     }
@@ -17192,6 +17192,30 @@
       "closed": false,
       "status": "ignored",
       "discovered_at": "2026-12-29T13:45:04.764710+09:00"
+    },
+    "07d39e517e7c70ddbe5e18cf0770b10505768f36a9f03ace225c602081092186": {
+      "key": "07d39e517e7c70ddbe5e18cf0770b10505768f36a9f03ace225c602081092186",
+      "source": "labo",
+      "title": "【予約情報】カードラボ池袋店予約受付中商品（12/29更新）",
+      "published": "2026-12-29",
+      "url": "https://www.c-labo.jp/shop/ikebukuro/blog/634954/",
+      "category": "遊戯王OCG 遊戯王ラッシュデュエル ポケモンカードゲーム ヴァイスシュヴァルツ ヴァイスシュヴァルツロゼ hololive OFFICIAL CARD GAME 五等分の花嫁カードゲーム ヴァンガード シャドウバース エボルヴ プロ野球カードゲーム DREAM ORDER ONE PIECEカードゲーム ユニオンアリーナ バトルスピリッツ デジモンカードゲーム ドラゴンボールスーパーカードゲーム フュージョンワールド デュエル・マスターズ 名探偵コナンカードゲーム Lycee OVERTURE ウルトラマンカードゲーム ディズニー・ロルカナ ラブライブ！シリーズ オフィシャルカードゲーム ゴジラカードゲーム ガンダムカードゲーム ハイキュー!!バボカ!!BREAK Xross Stars ニベルアリーナ ハリー・ポッター カードゲーム パルワールド オフィシャルカードゲーム ビルディバイド -ブライト- OSICA ファイナルファンタジーTCG ウィクロス NIJISANJI 7 Colors card game ホロビートカードゲーム",
+      "store": "池袋店",
+      "closed": false,
+      "status": "ready",
+      "discovered_at": "2026-12-29T22:07:19.872320+09:00"
+    },
+    "dff03a57549150ba4c974b9ee2fb58132b05f8c0f9c2d303b394f22aca829409": {
+      "key": "dff03a57549150ba4c974b9ee2fb58132b05f8c0f9c2d303b394f22aca829409",
+      "source": "labo",
+      "title": "【遊戯王OCG】ランキングデュエル（1デュエル戦・マッチ戦）優勝者デッキレシピ (12月21日～12月27日開催分)",
+      "published": "2026-12-29",
+      "url": "https://www.c-labo.jp/shop/chibatyuuou/blog/634934/",
+      "category": "遊戯王OCG",
+      "store": "千葉中央店",
+      "closed": false,
+      "status": "ignored",
+      "discovered_at": "2026-12-29T22:07:19.872320+09:00"
     }
   },
   "channel_check": {
