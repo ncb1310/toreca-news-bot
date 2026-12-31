@@ -2,22 +2,22 @@
   "version": 1,
   "sources": {
     "pokemon": {
-      "checked_at": "2026-12-31T12:42:56.744952+09:00",
+      "checked_at": "2026-12-31T20:37:08.198619+09:00",
       "count": 193,
       "latest_date": "2026-12-25"
     },
     "onepiece": {
-      "checked_at": "2026-12-31T12:42:56.744952+09:00",
+      "checked_at": "2026-12-31T20:37:08.198619+09:00",
       "count": 1226,
       "latest_date": "2026-03-19"
     },
     "labo": {
-      "checked_at": "2026-12-31T12:42:56.744952+09:00",
+      "checked_at": "2026-12-31T20:37:08.198619+09:00",
       "count": 15,
-      "latest_date": "2026-12-29"
+      "latest_date": "2026-12-31"
     },
     "hobby": {
-      "checked_at": "2026-12-31T12:42:56.744952+09:00",
+      "checked_at": "2026-12-31T20:37:08.198619+09:00",
       "count": 3,
       "latest_date": "2026-12-18"
     },
@@ -27,7 +27,7 @@
       "latest_date": "2026-12-22"
     },
     "furu": {
-      "checked_at": "2026-12-31T12:42:56.744952+09:00",
+      "checked_at": "2026-12-31T20:37:08.198619+09:00",
       "count": 59,
       "latest_date": "2026-12-22"
     }
@@ -17216,6 +17216,18 @@
       "closed": false,
       "status": "ignored",
       "discovered_at": "2026-12-29T22:07:19.872320+09:00"
+    },
+    "431b0d722de04393c4eeb2039293cb98fa4f7e94af3b4eddbe4ecdd8d381869a": {
+      "key": "431b0d722de04393c4eeb2039293cb98fa4f7e94af3b4eddbe4ecdd8d381869a",
+      "source": "labo",
+      "title": "【遊戯王RD】今週のレギュラートーナメント優勝デッキまとめ！（12/24～12/30）",
+      "published": "2026-12-31",
+      "url": "https://www.c-labo.jp/shop/stakihabara/blog/635072/",
+      "category": "遊戯王ラッシュデュエル",
+      "store": "サテライトショップTOKYO 秋葉原店",
+      "closed": false,
+      "status": "ignored",
+      "discovered_at": "2026-12-31T20:37:08.198619+09:00"
     }
   },
   "channel_check": {
