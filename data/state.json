@@ -2,22 +2,22 @@
   "version": 1,
   "sources": {
     "pokemon": {
-      "checked_at": "2026-12-31T20:37:08.198619+09:00",
+      "checked_at": "2027-01-01T04:02:04.749695+09:00",
       "count": 193,
       "latest_date": "2026-12-25"
     },
     "onepiece": {
-      "checked_at": "2026-12-31T20:37:08.198619+09:00",
+      "checked_at": "2027-01-01T04:02:04.749695+09:00",
       "count": 1226,
       "latest_date": "2026-03-19"
     },
     "labo": {
-      "checked_at": "2026-12-31T20:37:08.198619+09:00",
+      "checked_at": "2027-01-01T04:02:04.749695+09:00",
       "count": 15,
       "latest_date": "2026-12-31"
     },
     "hobby": {
-      "checked_at": "2026-12-31T20:37:08.198619+09:00",
+      "checked_at": "2027-01-01T04:02:04.749695+09:00",
       "count": 3,
       "latest_date": "2026-12-18"
     },
@@ -27,9 +27,9 @@
       "latest_date": "2026-12-22"
     },
     "furu": {
-      "checked_at": "2026-12-31T20:37:08.198619+09:00",
-      "count": 59,
-      "latest_date": "2026-12-22"
+      "checked_at": "2027-01-01T04:02:04.749695+09:00",
+      "count": 61,
+      "latest_date": "2026-12-31"
     }
   },
   "items": {
@@ -17228,6 +17228,30 @@
       "closed": false,
       "status": "ignored",
       "discovered_at": "2026-12-31T20:37:08.198619+09:00"
+    },
+    "724b6fed9210842f5ee8e96f8c47bfc2b3c4459697fc79ac82ba366941daed48": {
+      "key": "724b6fed9210842f5ee8e96f8c47bfc2b3c4459697fc79ac82ba366941daed48",
+      "source": "furu",
+      "title": "衣料品・服飾品など新春初売りセール開催中｜1月1日～1月7日まで",
+      "published": "2026-12-31",
+      "url": "https://www.furu1.net/news/news_campaign/sellcp_c202701",
+      "category": "",
+      "store": "",
+      "closed": false,
+      "status": "ignored",
+      "discovered_at": "2027-01-01T04:02:04.749695+09:00"
+    },
+    "f2acd4b768a87927cd473ced43ad669f10eaf598f040ab9ce0b689f89d553492": {
+      "key": "f2acd4b768a87927cd473ced43ad669f10eaf598f040ab9ce0b689f89d553492",
+      "source": "furu",
+      "title": "ふるいち新春 初売りセール開催中｜1月7日（木）まで",
+      "published": "2026-12-31",
+      "url": "https://www.furu1.net/news/news_campaign/sale_20270101",
+      "category": "",
+      "store": "",
+      "closed": false,
+      "status": "ignored",
+      "discovered_at": "2027-01-01T04:02:04.749695+09:00"
     }
   },
   "channel_check": {
