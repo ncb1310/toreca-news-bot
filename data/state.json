@@ -2,22 +2,22 @@
   "version": 1,
   "sources": {
     "pokemon": {
-      "checked_at": "2027-01-01T21:50:54.782092+09:00",
+      "checked_at": "2027-01-02T05:52:44.203240+09:00",
       "count": 193,
       "latest_date": "2026-12-25"
     },
     "onepiece": {
-      "checked_at": "2027-01-01T21:50:54.782092+09:00",
+      "checked_at": "2027-01-02T05:52:44.203240+09:00",
       "count": 1226,
       "latest_date": "2026-03-19"
     },
     "labo": {
-      "checked_at": "2027-01-01T21:50:54.782092+09:00",
+      "checked_at": "2027-01-02T05:52:44.203240+09:00",
       "count": 15,
       "latest_date": "2027-01-01"
     },
     "hobby": {
-      "checked_at": "2027-01-01T21:50:54.782092+09:00",
+      "checked_at": "2027-01-02T05:52:44.203240+09:00",
       "count": 3,
       "latest_date": "2027-01-01"
     },
@@ -27,7 +27,7 @@
       "latest_date": "2026-12-22"
     },
     "furu": {
-      "checked_at": "2027-01-01T21:50:54.782092+09:00",
+      "checked_at": "2027-01-02T05:52:44.203240+09:00",
       "count": 61,
       "latest_date": "2026-12-31"
     }
@@ -17312,6 +17312,18 @@
       "closed": false,
       "status": "ready",
       "discovered_at": "2027-01-01T21:50:54.782092+09:00"
+    },
+    "371fa16ec2fec1de0cd26eaa137db4961435c3c9ea30fd4669360b7867577e30": {
+      "key": "371fa16ec2fec1de0cd26eaa137db4961435c3c9ea30fd4669360b7867577e30",
+      "source": "labo",
+      "title": "【ポケモンカードゲーム】『30thCELEBRATION』抽選販売のお知らせ(抽選応募期間:1/1~1/4)",
+      "published": "2027-01-01",
+      "url": "https://www.c-labo.jp/shop/okayamanishi/blog/635139/",
+      "category": "ポケモンカードゲーム",
+      "store": "岡山西口店",
+      "closed": false,
+      "status": "ready",
+      "discovered_at": "2027-01-02T05:52:44.203240+09:00"
     }
   },
   "channel_check": {
