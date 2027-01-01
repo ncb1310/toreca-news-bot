@@ -2,24 +2,24 @@
   "version": 1,
   "sources": {
     "pokemon": {
-      "checked_at": "2027-01-01T04:02:04.749695+09:00",
+      "checked_at": "2027-01-01T12:49:06.675093+09:00",
       "count": 193,
       "latest_date": "2026-12-25"
     },
     "onepiece": {
-      "checked_at": "2027-01-01T04:02:04.749695+09:00",
+      "checked_at": "2027-01-01T12:49:06.675093+09:00",
       "count": 1226,
       "latest_date": "2026-03-19"
     },
     "labo": {
-      "checked_at": "2027-01-01T04:02:04.749695+09:00",
+      "checked_at": "2027-01-01T12:49:06.675093+09:00",
       "count": 15,
       "latest_date": "2026-12-31"
     },
     "hobby": {
-      "checked_at": "2027-01-01T04:02:04.749695+09:00",
+      "checked_at": "2027-01-01T12:49:06.675093+09:00",
       "count": 3,
-      "latest_date": "2026-12-18"
+      "latest_date": "2027-01-01"
     },
     "pcstore": {
       "checked_at": "2026-12-25T12:07:24.236036+09:00",
@@ -27,7 +27,7 @@
       "latest_date": "2026-12-22"
     },
     "furu": {
-      "checked_at": "2027-01-01T04:02:04.749695+09:00",
+      "checked_at": "2027-01-01T12:49:06.675093+09:00",
       "count": 61,
       "latest_date": "2026-12-31"
     }
@@ -17252,6 +17252,18 @@
       "closed": false,
       "status": "ignored",
       "discovered_at": "2027-01-01T04:02:04.749695+09:00"
+    },
+    "9f79c57bc331bb7a96cf44ccfc97f883092602f774b05c811a9ae8e509138daf": {
+      "key": "9f79c57bc331bb7a96cf44ccfc97f883092602f774b05c811a9ae8e509138daf",
+      "source": "hobby",
+      "title": "岸 洋佑さん「ホビーステーション アンバサダー」就任 ...",
+      "published": "2027-01-01",
+      "url": "https://www.hbst.net/?p=412553",
+      "category": "",
+      "store": "",
+      "closed": false,
+      "status": "ignored",
+      "discovered_at": "2027-01-01T12:49:06.675093+09:00"
     }
   },
   "channel_check": {
@@ -20907,6 +20919,22 @@
       "body": "応募できても、購入期限を過ぎると買えない場合がある。告知を見たら3つの日付を別々にメモしておこう。",
       "url": "https://www.pokemoncenter-online.com/?main_page=lottery",
       "published": "2026-12-31"
+    },
+    "guide-f041908a338f2b71f7463adea3a006b2d74954bd96fa2da6228dccf3eda2c978": {
+      "key": "guide-f041908a338f2b71f7463adea3a006b2d74954bd96fa2da6228dccf3eda2c978",
+      "guide_id": "lottery-dates",
+      "kind": "guide",
+      "status": "ready",
+      "source": "guide",
+      "title": "抽選の締切、3つを分けよう",
+      "bullets": [
+        "応募締切",
+        "当選発表日",
+        "当選後の購入期限"
+      ],
+      "body": "応募できても、購入期限を過ぎると買えない場合がある。告知を見たら3つの日付を別々にメモしておこう。",
+      "url": "https://www.pokemoncenter-online.com/?main_page=lottery",
+      "published": "2027-01-01"
     }
   },
   "last_checked_at": "2026-12-13T16:59:24.220566+09:00",
