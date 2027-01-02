@@ -2,22 +2,22 @@
   "version": 1,
   "sources": {
     "pokemon": {
-      "checked_at": "2027-01-02T12:30:50.597480+09:00",
+      "checked_at": "2027-01-02T19:51:36.831899+09:00",
       "count": 193,
       "latest_date": "2026-12-25"
     },
     "onepiece": {
-      "checked_at": "2027-01-02T12:30:50.597480+09:00",
+      "checked_at": "2027-01-02T19:51:36.831899+09:00",
       "count": 1226,
       "latest_date": "2026-03-19"
     },
     "labo": {
-      "checked_at": "2027-01-02T05:52:44.203240+09:00",
+      "checked_at": "2027-01-02T19:51:36.831899+09:00",
       "count": 15,
-      "latest_date": "2027-01-01"
+      "latest_date": "2027-01-02"
     },
     "hobby": {
-      "checked_at": "2027-01-02T12:30:50.597480+09:00",
+      "checked_at": "2027-01-02T19:51:36.831899+09:00",
       "count": 3,
       "latest_date": "2027-01-01"
     },
@@ -27,7 +27,7 @@
       "latest_date": "2026-12-22"
     },
     "furu": {
-      "checked_at": "2027-01-02T12:30:50.597480+09:00",
+      "checked_at": "2027-01-02T19:51:36.831899+09:00",
       "count": 61,
       "latest_date": "2026-12-31"
     }
@@ -17324,6 +17324,66 @@
       "closed": false,
       "status": "ready",
       "discovered_at": "2027-01-02T05:52:44.203240+09:00"
+    },
+    "c193f41295b934e2d0996ed2f7c4bc64fab221f41effca0c2a7bac43c85037d8": {
+      "key": "c193f41295b934e2d0996ed2f7c4bc64fab221f41effca0c2a7bac43c85037d8",
+      "source": "labo",
+      "title": "『ポケモンカードゲームMEGA拡張パック 30thCELEBRATION』 抽選販売のお知らせ",
+      "published": "2027-01-02",
+      "url": "https://www.c-labo.jp/shop/ikebukuro/blog/635165/",
+      "category": "ポケモンカードゲーム",
+      "store": "池袋店",
+      "closed": false,
+      "status": "ready",
+      "discovered_at": "2027-01-02T19:51:36.831899+09:00"
+    },
+    "cda4ee996deee545e0bd3211201cef470556f6c1b7606478cece977c995306ec": {
+      "key": "cda4ee996deee545e0bd3211201cef470556f6c1b7606478cece977c995306ec",
+      "source": "labo",
+      "title": "【ポケモンカードゲーム】『30thセレブレーション』再販抽選販売のお知らせ",
+      "published": "2027-01-02",
+      "url": "https://www.c-labo.jp/shop/kagoshima/blog/635158/",
+      "category": "ポケモンカードゲーム",
+      "store": "鹿児島店",
+      "closed": false,
+      "status": "ready",
+      "discovered_at": "2027-01-02T19:51:36.831899+09:00"
+    },
+    "ff7a3cbb54196cd5dceeec23d95d4348c71587ec2647afa91a0ebc8673a148e2": {
+      "key": "ff7a3cbb54196cd5dceeec23d95d4348c71587ec2647afa91a0ebc8673a148e2",
+      "source": "labo",
+      "title": "『ポケモンカードゲーム 30thセレブレーション』再販抽選販売のお知らせ【2027/1/2】",
+      "published": "2027-01-02",
+      "url": "https://www.c-labo.jp/shop/tennouji/blog/635155/",
+      "category": "ポケモンカードゲーム",
+      "store": "天王寺店",
+      "closed": false,
+      "status": "ready",
+      "discovered_at": "2027-01-02T19:51:36.831899+09:00"
+    },
+    "019708d2684a747ae2f2424d7bc90b2d7c8efabd390a18d5b79777bd8e7badeb": {
+      "key": "019708d2684a747ae2f2424d7bc90b2d7c8efabd390a18d5b79777bd8e7badeb",
+      "source": "labo",
+      "title": "『ポケモンカードゲーム 30thセレブレーション』再販抽選販売のお知らせ",
+      "published": "2027-01-02",
+      "url": "https://www.c-labo.jp/shop/hakatamarui/blog/635151/",
+      "category": "ポケモンカードゲーム",
+      "store": "博多マルイ店",
+      "closed": false,
+      "status": "ready",
+      "discovered_at": "2027-01-02T19:51:36.831899+09:00"
+    },
+    "f5f22244dc4d19eb3c601e92cc74d4f076fc0b68de817cd8e7e3b0c3905aa843": {
+      "key": "f5f22244dc4d19eb3c601e92cc74d4f076fc0b68de817cd8e7e3b0c3905aa843",
+      "source": "labo",
+      "title": "【ポケモンカードゲーム】『30thセレブレーション』再販抽選販売のお知らせ",
+      "published": "2027-01-02",
+      "url": "https://www.c-labo.jp/shop/kumamoto/blog/635147/",
+      "category": "ポケモンカードゲーム",
+      "store": "熊本店",
+      "closed": false,
+      "status": "ready",
+      "discovered_at": "2027-01-02T19:51:36.831899+09:00"
     }
   },
   "channel_check": {
