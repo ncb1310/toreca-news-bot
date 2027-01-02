@@ -2,12 +2,12 @@
   "version": 1,
   "sources": {
     "pokemon": {
-      "checked_at": "2027-01-02T05:52:44.203240+09:00",
+      "checked_at": "2027-01-02T12:30:50.597480+09:00",
       "count": 193,
       "latest_date": "2026-12-25"
     },
     "onepiece": {
-      "checked_at": "2027-01-02T05:52:44.203240+09:00",
+      "checked_at": "2027-01-02T12:30:50.597480+09:00",
       "count": 1226,
       "latest_date": "2026-03-19"
     },
@@ -17,7 +17,7 @@
       "latest_date": "2027-01-01"
     },
     "hobby": {
-      "checked_at": "2027-01-02T05:52:44.203240+09:00",
+      "checked_at": "2027-01-02T12:30:50.597480+09:00",
       "count": 3,
       "latest_date": "2027-01-01"
     },
@@ -27,7 +27,7 @@
       "latest_date": "2026-12-22"
     },
     "furu": {
-      "checked_at": "2027-01-02T05:52:44.203240+09:00",
+      "checked_at": "2027-01-02T12:30:50.597480+09:00",
       "count": 61,
       "latest_date": "2026-12-31"
     }
@@ -20995,6 +20995,22 @@
       "body": "応募できても、購入期限を過ぎると買えない場合がある。告知を見たら3つの日付を別々にメモしておこう。",
       "url": "https://www.pokemoncenter-online.com/?main_page=lottery",
       "published": "2027-01-01"
+    },
+    "guide-269a3bbf2bbe10d1e1ad7dc3c89893c6c2bfc3cd01daab1ee3814a6703950381": {
+      "key": "guide-269a3bbf2bbe10d1e1ad7dc3c89893c6c2bfc3cd01daab1ee3814a6703950381",
+      "guide_id": "lottery-dates",
+      "kind": "guide",
+      "status": "ready",
+      "source": "guide",
+      "title": "抽選の締切、3つを分けよう",
+      "bullets": [
+        "応募締切",
+        "当選発表日",
+        "当選後の購入期限"
+      ],
+      "body": "応募できても、購入期限を過ぎると買えない場合がある。告知を見たら3つの日付を別々にメモしておこう。",
+      "url": "https://www.pokemoncenter-online.com/?main_page=lottery",
+      "published": "2027-01-02"
     }
   },
   "last_checked_at": "2026-12-13T16:59:24.220566+09:00",
